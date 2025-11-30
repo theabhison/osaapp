@@ -1,0 +1,71 @@
+<div class="container-fluid m-auto bg-danger">
+  <div class="row">
+    <div class="col-md m-auto ">
+      <mat-card>
+
+
+        <mat-card-content class="innerFrm">
+          <mat-card-title class="text-dark text-center fs-4 "><mat-icon >add</mat-icon> Add Premium Employers</mat-card-title>
+          <hr>
+
+          <form #packfrm="ngForm" (ngSubmit)="onSubmit(packfrm.value)">
+            <div class="row mt-3 m-auto ">
+              <div class="col-md text-start">
+                <h6 class="">EmployerName</h6>
+                <mat-form-field class="w-100" appearance="outline" required>
+                  <mat-label>Select Employer Name</mat-label>
+                  <input
+                    type="text"
+                    placeholder="Pick an employer email"
+                    aria-label="Employer email..."
+                    matInput
+                    [formControl]="myControl"
+                    [matAutocomplete]="auto"
+                    required
+                  />
+                  <mat-autocomplete #auto="matAutocomplete" (optionSelected)="onOptionSelected($event)">
+                    <mat-option *ngFor="let option of filteredOptions | async" [value]="option">
+                      {{ option }}
+                    </mat-option>
+                  </mat-autocomplete>
+                </mat-form-field>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-md">
+                <h6 class="text-start p-2">Packages</h6>
+                <mat-radio-group aria-label="Select a package" [(ngModel)]="selectedPackage" name="package" required>
+                  <mat-radio-button value="Silver"><span class="text-primary">Silver</span></mat-radio-button>
+                  <mat-radio-button value="Gold"><span class="text-primary">Gold</span></mat-radio-button>
+                  <mat-radio-button value="Platinum"><span class="text-primary">Platinum</span></mat-radio-button>
+                </mat-radio-group>
+              </div>
+            </div>
+
+            <!-- NEW Interview Status Field -->
+            <div class="row mt-3">
+              <div class="col-md">
+                <h6 class="text-start p-2">Interview Status</h6>
+                <mat-form-field class="w-100" appearance="outline" required>
+                  <mat-label>Interview Status</mat-label>
+                  <mat-select [(ngModel)]="interviewStatus" name="interviewStatus" required>
+                    <mat-option value="Pending">Pending</mat-option>
+                    <mat-option value="Scheduled">Scheduled</mat-option>
+                    <mat-option value="Completed">Completed</mat-option>
+                    <mat-option value="Cancelled">Cancelled</mat-option>
+                  </mat-select>
+                </mat-form-field>
+              </div>
+            </div>
+            <!-- End of Interview Status Field -->
+
+            <div class="row mt-3">
+              <button  mat-raised-button  [disabled]="!packfrm.valid"> <mat-icon>send</mat-icon> Submit</button>
+            </div>
+          </form>
+        </mat-card-content>
+      </mat-card>
+    </div>
+  </div>
+</div>

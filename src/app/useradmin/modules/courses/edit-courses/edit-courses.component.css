@@ -1,0 +1,113 @@
+mat-form-field {
+  width: 100%;
+}
+
+button {
+  background-color: #f1e10bf7;
+  color: black;
+}
+
+button:hover {
+  background-color: #ffa200;
+  color: white;
+}
+
+.bottomside {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.card {
+  height: auto;
+}
+
+.alert-success {
+  width: 60%;
+  height: 10vh;
+  margin: auto;
+  position: absolute;
+  top: 12;
+  right: 12%;
+  z-index: 999;
+}
+
+.notifty {
+  position: absolute;
+  top: 80vh;
+  background: -webkit-gradient(linear, left top, right top, from(#020024), color-stop(35%, #090979), to(#00d4ff));
+  background: linear-gradient(90deg, #020024 0%, #090979 35%, #00d4ff 100%);
+  width: 88%;
+  height: 7vh;
+  padding: 14px 0px;
+  bottom: 90vh;
+  z-index: 9999;
+  -webkit-box-shadow: 5px 5px 8px 1px rgba(0, 115, 255, 0.664);
+          box-shadow: 5px 5px 8px 1px rgba(0, 115, 255, 0.664);
+  border-radius: 5px;
+  -webkit-animation: bar 8s linear;
+          animation: bar 8s linear;
+}
+
+.notifty .fa-check {
+  color: green;
+}
+
+.notifty h6 {
+  color: white !important;
+}
+
+div.timebar {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  background-color: rgba(0, 94, 255, 0.958);
+  height: 5px;
+  -webkit-animation: anim 6s linear;
+          animation: anim 6s linear;
+}
+
+@-webkit-keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+@keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+@-webkit-keyframes bar {
+  0% {
+    right: 0;
+  }
+  50% {
+    right: 50px;
+  }
+}
+
+@keyframes bar {
+  0% {
+    right: 0;
+  }
+  50% {
+    right: 50px;
+  }
+}
+
+.hidebar {
+  height: 80vh;
+  position: relative;
+  width: 100%;
+  overflow: scroll;
+}
+
+.hidebar::-webkit-scrollbar {
+  display: none;
+}
+/*# sourceMappingURL=edit-courses.component.css.map */

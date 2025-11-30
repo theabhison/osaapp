@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "",
+    "sources": [
+        "viewprofile.component.scss"
+    ],
+    "names": [],
+    "file": "viewprofile.component.css"
+}

@@ -1,0 +1,104 @@
+mat-form-field{
+  width: 100%;
+
+}
+button {
+  background-color: #002080 ;
+  color: white;
+}
+button:hover{
+  background-color:blue ;
+  color: white;
+}
+.bottomside{
+  display: flex;
+  justify-content: space-between;
+}
+.card{
+  height: auto;
+}
+.alert-success{
+  width: 60%;
+  height: 10vh;
+  margin: auto;
+  position: absolute;
+  top: 12;
+  right: 12%;
+  z-index:9999 ;
+}
+
+
+
+.notifty{
+  position: absolute;
+  background-color: white;
+  width: 28%;
+  height: 50px;
+  padding: 14px 0px;
+  right: 12px;
+  bottom: 85vh;
+  z-index: 999;
+  border: 1px solid lightgreen;
+  box-shadow: 5px 5px 8px 1px rgba(59, 247, 97, 0.971);
+  border-radius: 5px;
+  animation: bar 9s linear;
+
+  .fa-check {
+    color: green;
+  }
+  h6{
+    color: green;
+  }
+
+}
+div.timebar {
+  width: 100%;
+  background-color: rgba(6, 205, 6, 0.981);
+  height: 5px;
+  border-radius: 5px;
+
+  animation: anim 6s linear ;
+}
+
+@keyframes anim {
+   100%{
+     width: 0;
+   }
+
+}
+
+@keyframes bar {
+  0%{
+    right: 0;
+  };
+  50%{
+    right: 50px;
+  };
+
+
+}
+.addCard{
+
+  background-color: #fff;
+  box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+  border-radius: 10px;
+}
+.boxcard{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  // background-color: red;
+  height: 95vh;
+}
+
+
+
+
+::ng-deep.mdc-text-field--filled {
+  background-color: #70707008 !important;
+}
+[mat-fab]{
+  width:10%;
+  background-color: rgb(7, 41, 209);
+  height: 25px;
+}

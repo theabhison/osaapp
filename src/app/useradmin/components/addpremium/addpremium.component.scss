@@ -1,0 +1,24 @@
+
+
+
+.innerFrm{
+
+  padding: 20px 50px;
+  margin: auto;
+  // height: 70vh;
+  box-shadow: 2px 2px 5px 5px rgba(0, 0, 0, 0.103);
+  background-color:transparent;
+  width: 100%;
+  overflow: scroll;
+  border-radius: 10px;
+
+
+}
+
+.innerFrm::-webkit-scrollbar{
+  display: none;
+}
+::ng-deep [mat-raised-button]{
+  border-radius: 5px;
+  // background-color: rgb(6, 6, 120) !important;
+}

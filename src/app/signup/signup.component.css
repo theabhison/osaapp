@@ -1,0 +1,25 @@
+.container-fluid {
+  height: auto;
+  line-height: 10px;
+}
+
+::ng-deep.mdc-text-field--filled {
+  background-color: rgba(75, 72, 72, 0) !important;
+}
+
+form {
+  -webkit-box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+          box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border-radius: 20px;
+}
+
+.btn-prim {
+  background-color: blue !important;
+  color: white;
+  border: none;
+}
+
+::ng-deep body {
+  background-color: #ECE7F5;
+}
+/*# sourceMappingURL=signup.component.css.map */

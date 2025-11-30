@@ -1,0 +1,75 @@
+@charset "UTF-8";
+mat-form-field {
+  width: 100%;
+}
+
+.btncolor {
+  background-color: rgba(255, 217, 0, 0.949) !important;
+  color: black;
+}
+
+.btn-secondary {
+  background-color: rgba(0, 0, 0, 0.737);
+}
+
+.frmCard {
+  width: 98%;
+  background-color: white;
+}
+
+.innerFrm {
+  width: 100%;
+  height: au;
+  overflow: scroll;
+}
+
+.innerFrm::-webkit-scrollbar {
+  display: none;
+}
+
+.empCard {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  height: auto;
+}
+
+.alert-success {
+  width: 60%;
+  height: 10vh;
+  margin: auto;
+  position: absolute;
+  top: 12;
+  right: 12%;
+  z-index: 999;
+}
+
+::ng-deep.mdc-text-field--filled {
+  background-color: rgba(0, 0, 0, 0.021) !important;
+}
+
+.example-headers-align .mat-expansion-panel-header-description {
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.example-headers-align .mat-mdc-form-field + .mat-mdc-form-field {
+  margin-left:  8px;
+}
+
+.backview {
+  position: absolute;
+  right: -10%;
+}
+/*# sourceMappingURL=more-details.component.css.map */

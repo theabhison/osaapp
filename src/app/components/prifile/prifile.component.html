@@ -1,0 +1,178 @@
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-md-3 col-sm  mt-5">
+      <div class="card cardbg ">
+        <div class="row">
+          <div class="col-md col-sm m-auto">
+            <div class="imageUser">
+              <mat-progress-spinner
+                class="example-margin custom-spinner-color"
+                [mode]="'determinate'"
+                [value]="70"
+                [diameter]="100"
+                [strokeWidth]="3"
+              >
+              </mat-progress-spinner>
+              <img src="assets/image/placed01.jpg" alt="" />
+            </div>
+            <h6 class="text-center">ABHISHEK SONWANE</h6>
+            <div class="text-center detail">
+              <span>Not Mentioned</span> <br />
+              <span> Hospitality Consultants</span> <br />
+              <span>Last updated 11m ago</span> <br />
+            </div>
+            <div class="row mt-3">
+              <div class="col-md  col-sm ">
+                <div class="d-flex justify-content-center">
+
+                  <button mat-button>Complete profile</button>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row p-2 ">
+          <div class="col-md-10 col-sm m-auto ">
+            <div class="profileperformace ">
+              <h6 class="text-center p-2">Profile performance</h6>
+              <div class="row">
+
+                <div class="col-md-6 col-sm  d-flex justify-content-end align-item-center">
+                  <div class="profileline">
+
+                    <p class="profiletxt">Search </p>
+                    <p class="profiletxt">appearances</p>
+
+                  </div>
+
+                </div>
+
+                <div class="col-md-6 col-sm d-flex justify-content-start align-item-center">
+                  <div class="profileline">
+
+                    <p class="profiletxt">Recruiter </p>
+                    <p class="profiletxt">actions</p>
+                  </div>
+                </div>
+              </div>
+              <div class="row ">
+                <div class="col-md-11 col-sm m-auto">
+
+                  <button mat-flat-button><i class="fa-solid fa-cloud-bolt"></i>&nbsp;get 3x boost your profile &nbsp; <i class="fa-solid fa-arrow-right"></i></button>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-2 mb-2">
+          <div class="col-md-8 col-sm m-auto">
+            <div class="menubox">
+              <button mat-flat-button>
+
+                <i class="fa-solid fa-house "></i>
+
+               HOME</button>
+              <button mat-flat-button><i class="fa-solid fa-briefcase"></i>&nbsp;&nbsp;Jobs</button>
+              <button mat-flat-button><i class="fa-regular fa-building"></i>&nbsp;&nbsp;Companies</button>
+              <button mat-flat-button><i class="fa-solid fa-book-open"></i>
+                &nbsp;&nbsp;Blog</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 col-sm mt-5">
+      <div class="">
+        <div class="row ">
+          <div class="col-md-11 m-auto  col-sm">
+              <div class="cardbg p-3 mt-2" >
+                <h6 class="p-2">Companies want to build inclusive teams, help us identify your disability status for better jobs.</h6>
+                <div class="row">
+                  <div class="col-md col-sm">
+                    <div class="d-flex ">
+                      <button mat-flat-button>I have a disability</button>
+                    <button mat-flat-button>I don`t have a disability
+
+                    </button>
+                    </div>
+
+                  </div>
+                </div>
+
+              </div>
+
+
+          </div>
+        </div>
+        <div class="row mt-5">
+          <div class="col-md-11 col-sm m-auto">
+            <div class="cardbg">
+              <h6 class="text-center">Recommended jobs for you</h6>
+              @if ((asyncTabs | async) === null) {
+                Loading tabs...
+              }
+
+              <mat-tab-group>
+                @for (tab of asyncTabs | async; track tab) {
+                  <mat-tab>
+                    <ng-template mat-tab-label>{{tab.label}}</ng-template>
+                    <div class="job-card-container">
+                      <div class="job-card" *ngFor="let job of jobList">
+                        
+                        <div class="job-details">
+                          <h3>{{ job.title }}</h3>
+                          <h4>{{ job.company }}</h4>
+                          <p class="rating">⭐ {{ job.reviews }} Reviews | {{ job.experience }} years | {{ job.salary }} | 📍 {{ job.location }}</p>
+
+
+                          <p class="office-location">Hiring Office: {{ job.hiringOffice }}</p>
+                        </div>
+                        <div class="apply-btn">
+                          <button>Apply Now</button>
+                        </div>
+                      </div>
+                    </div>
+
+                  </mat-tab>
+                }
+              </mat-tab-group>
+            </div>
+
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div >
+       <div class="row">
+        <div class="col-md-10 col-sm mt-5">
+
+          <div class="cardbg mt-2 p-3">
+            <span class="attention p-2">Needs attention</span>
+             <h6 class="text-center">Where are you in your job search journey?</h6>
+             <div class="row m-auto mt-3">
+              <div class="col-md col-sm m-auto">
+                <button mat-raised-button>Actively searching jobs</button>
+                <button mat-raised-button>Preparing for interviews</button>
+                <button mat-raised-button>Appearing for interviews</button>
+                <button mat-raised-button>Received a job offer</button>
+                <button mat-raised-button>Casually exploring jobs</button>
+                <button mat-raised-button>Not looking for jobs</button>
+              </div>
+
+
+             </div>
+
+          </div>
+        </div>
+       </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+<app-footer></app-footer>

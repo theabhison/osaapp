@@ -1,0 +1,89 @@
+::ng-deep .ng-dropdown-panel-items {
+  background-color: navy;
+  color: #fff;
+  text-indent: 10px;
+  font-size: 14px;
+  z-index: 9999;
+}
+
+::ng-deep .ng-value {
+  background-color: #333;
+  color: white;
+  width: auto;
+  padding: 10px;
+  margin-right: 10px;
+  border-radius: 5px;
+  text-indent: 2px;
+  font-size: 15px;
+}
+
+::ng-deep .ng-select-container {
+  height: 50px;
+}
+
+.notifty {
+  position: absolute;
+  background-color: #0ddd29;
+  width: 28%;
+  height: 50px;
+  padding: 14px 0px;
+  right: 12px;
+  bottom: 85vh;
+  z-index: 999;
+  color: white;
+  border: 1px solid lightgreen;
+  -webkit-box-shadow: 5px 5px 8px 1px rgba(59, 247, 97, 0.971);
+          box-shadow: 5px 5px 8px 1px rgba(59, 247, 97, 0.971);
+  border-radius: 5px;
+  -webkit-animation: bar 9s linear;
+          animation: bar 9s linear;
+}
+
+.notifty .fa-check {
+  color: white;
+}
+
+.notifty h6 {
+  color: #23f423;
+}
+
+div.timebar {
+  width: 100%;
+  background-color: rgba(6, 135, 27, 0.981);
+  height: 5px;
+  border-radius: 5px;
+  border-top: 2px solid white;
+  -webkit-animation: anim 6s linear;
+          animation: anim 6s linear;
+}
+
+@-webkit-keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+@keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+@-webkit-keyframes bar {
+  0% {
+    right: 0;
+  }
+  50% {
+    right: 50px;
+  }
+}
+
+@keyframes bar {
+  0% {
+    right: 0;
+  }
+  50% {
+    right: 50px;
+  }
+}
+/*# sourceMappingURL=addjob.component.css.map */

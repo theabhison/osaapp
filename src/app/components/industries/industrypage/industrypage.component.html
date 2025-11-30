@@ -1,0 +1,51 @@
+
+
+<div class="banner-wrapper p-0">
+
+  <div class="banner-image">
+    <img [src]="summaryPart.image.url" >
+
+    </div>
+<div class=" p-2">
+
+  <div class="banner-content  ">
+    <div class="row mt-5">
+      <div class="col-md-6 m-auto ">
+        <h1>{{summaryPart.industry}}</h1>
+        <hr>
+        <h2 class="mt-5">{{summaryPart.title}}</h2>
+        <p  class="mt-3">{{summaryPart.summary}}</p>
+
+        <div class="row">
+          <div class="col-md">
+            <button mat-raised-button >Know more</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+    <div class="scroll-section">
+
+
+
+      <div class="row ">
+        <div class="col-md-6 mt-5 p-3  m-auto">
+            <h1 class="mt-5">             <i class="{{summaryPart.icon}}"> </i> &nbsp;{{summaryPart.industry}}</h1>
+            <hr>
+
+            <h4 > {{summaryPart.tagline}}</h4>
+            <div class="row mt-5">
+              <div class="col-md-10 fs-5 m-auto">
+                {{summaryPart.description}}
+              </div>
+            </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+</div>
+

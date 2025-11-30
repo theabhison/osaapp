@@ -1,0 +1,74 @@
+.aboutus-card {
+  background-color: transparent;
+  color: white;
+  padding: 0;
+  border-radius: 12px;
+  overflow: hidden;
+
+}
+
+.card-content {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+}
+
+.image-section img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-section {
+  flex: 1;
+  min-width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+
+.info-section {
+  flex: 1;
+  padding: 24px;
+  // background-color: #00DFC2;
+  color: black;
+}
+
+.info-section h2 {
+  margin-top: 0;
+  color: black;
+}
+
+.info-section p {
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.card {
+  border-radius: 1rem;
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(93, 111, 97, 0.595);
+}
+
+
+mat-icon {
+  font-size: 2.5rem;
+  color: #28a745;
+  transition: transform 0.3s ease;
+}
+.card:hover mat-icon {
+  transform: scale(1.1);
+}
+
+img{
+  object-fit: cover;
+  width: 300px !important;
+  height: 300px !important;
+  background-color: rgb(0, 255, 119);
+  border-top-left-radius:50% ;
+}

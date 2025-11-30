@@ -1,0 +1,813 @@
+<mat-drawer-container class="example-container accordion accordion-flush">
+  <mat-drawer #drawer mode="side" [opened]="isMobile() ? false : true">
+    <button mat-icon-button (click)="drawer.toggle()" *ngIf="isMobile()">
+      <div class="cross">
+        <i class="fa-solid fa-xmark"></i>
+      </div>
+    </button>
+
+    <h4 class="text-center menu-title">Menus</h4>
+
+    <div class="fullbar m-auto">
+      <li
+        class="d-flex nav-item align-items-center bg-gradient justify-content-between p-2 text-light"
+        *ngIf="!auth.isLoggedIn()"
+        (click)="openAdminLoginDialog()"
+        style="cursor: pointer; border-radius: 8px"
+      >
+        <span class="me-2">Admin Login</span>
+        <img
+          src="https://static.vecteezy.com/system/resources/previews/007/069/364/original/3d-user-icon-in-a-minimalistic-style-user-symbol-for-your-website-design-logo-app-ui-vector.jpg"
+          alt="Profile Photo"
+          class="rounded-circle profile-photo"
+          style="width: 32px; height: 32px"
+        />
+      </li>
+
+      <ul
+        class="nav-list accordion m-auto"
+        id="sidebarAccordion"
+        *ngIf="auth.isLoggedIn()"
+      >
+        <li class="nav-item">
+          <a routerLink="/useradmin/mainpanel" class="nav-link bg-gradient">
+            Dashboard
+            <mat-icon class="text-danger fs-4">group</mat-icon>
+          </a>
+        </li>
+
+        <!--  -->
+
+        <div class="accordion accordion-flush" id="accordionFlushExample">
+          <div class="accordion-item      outbar ">
+            <h2 class="accordion-header text-center">
+              <button
+                class="accordion-button collapsed   px-4"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseOne"
+                aria-expanded="false"
+                aria-controls="flush-collapseOne"
+              >
+                Manage Courses
+              </button>
+            </h2>
+            <div
+              id="flush-collapseOne"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionFlushExample"
+            >
+              <div class="accordion-body">
+                <div class="accordion" id="accordionExample">
+                  <div class="accordion-item      outbar ">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button px-4"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne"
+                        aria-expanded="false"
+                        aria-controls="collapseOne"
+                        style="outline: none"
+                      >
+                        Course
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseOne"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li>
+                            <a
+                              class="nav-link accordion-header"
+                              routerLink="/useradmin/mainpanel/courses/add-course"
+                              >Add Course</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link accordion-header"
+                              routerLink="/useradmin/mainpanel/courses/view-course"
+                              >View Course</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- <div class="accordion-item      outbar outbar">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo"
+                        aria-expanded="false"
+                        aria-controls="collapseTwo"
+                        style="outline: none"
+                      >
+                        Course Sub Type
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseTwo"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/courses/courses-types/add"
+                              >Add Course Sub Type</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/courses/courses-types/view"
+                              >View Course Sub Type</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div> -->
+                  <!-- <div class="accordion-item      outbar outbar">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree"
+                        aria-expanded="false"
+                        aria-controls="collapseThree"
+                        style="outline: none"
+                      >
+                        Course Type
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseThree"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/courses-subtypes/add"
+                              >Add Course Type</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/courses-subtypes/view"
+                              >View Course Type</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div> -->
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item      outbar">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed px-4"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseTwo"
+                aria-expanded="false"
+                aria-controls="flush-collapseTwo"
+              >
+                Manage Employers
+              </button>
+            </h2>
+            <div
+              id="flush-collapseTwo"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionFlushExample"
+            >
+              <div class="accordion-body">
+                <div class="accordion" id="accordionExample1">
+                  <div class="accordion-item      outbar outbar">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne1"
+                        aria-expanded="true"
+                        aria-controls="collapseOne1"
+                        style="outline: none"
+                      >
+                        Employers
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseOne1"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample1"
+                    >
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/employers/add-employer"
+                              >Add Employer</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/employers/view-employer"
+                              >View Employer</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item      outbar outbar">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree1"
+                        aria-expanded="false"
+                        aria-controls="collapseThree1"
+                        style="outline: none"
+                      >
+                        Premium Employers
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseThree1"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample1"
+                    >
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li>
+                            <a
+                              class="nav-link"
+                              (click)="openDialog()"
+                              >Add Premium Employer</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/activepremium"
+                              >View Premium Employer</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item      outbar">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed px-4"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapsezeo"
+                aria-expanded="false"
+                aria-controls="flush-collapsezeo"
+              >
+                Manage Candidates
+              </button>
+            </h2>
+            <div
+              id="flush-collapsezeo"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionFlushExample"
+            >
+              <div class="accordion-body">
+                <div class="accordion" id="accordionExample7">
+                  <div class="accordion-item      outbar outbar">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne7"
+                        aria-expanded="true"
+                        aria-controls="collapseOne7"
+                        style="outline: none"
+                      >
+                      Candidates
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseOne7"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample7"
+                    >
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/candidates/add-candidate"
+                              >Add Candidates</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/candidates/view-candidate"
+                              >View Candidates</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item      outbar outbar">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree0"
+                        aria-expanded="false"
+                        aria-controls="collapseThree0"
+                        style="outline: none"
+                      >
+                      Premium Candidates
+                    </button>
+                    </h2>
+                    <div
+                      id="collapseThree0"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample7"
+                    >
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/candidates/add-premium-candidate`"
+
+                              >Add Premium Candidates</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/candidates/view-premium-candidate"
+                              >View Premium Candidates</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item      outbar">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed px-4"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseThree1"
+                aria-expanded="false"
+                aria-controls="flush-collapseThree1"
+              >
+                Manage Jobs
+              </button>
+            </h2>
+            <div
+              id="flush-collapseThree1"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionFlushExample"
+            >
+              <div class="accordion-body">
+                <div class="accordion" id="accordionExample">
+                  <div class="accordion-item      outbar outbar">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne"
+                        aria-expanded="false"
+                        aria-controls="collapseOne"
+                        style="outline: none"
+                      >
+                        Jobs
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseOne"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/job/addjob"
+                              >Add Jobs</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/job/viewjob"
+                              >View Jobs</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/jobs/edit-job"
+                              >Edit Jobs</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- <div class="accordion-item      outbar outbar">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo"
+                        aria-expanded="false"
+                        aria-controls="collapseTwo"
+                        style="outline: none"
+                      >
+                        Skills
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseTwo"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/skills/add-skill"
+                              >Add Skills</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/skills/view-skill"
+                              >View Skills</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/skills/edit-skill"
+                              >Edit Skills</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/skills/delete-skill"
+                              >Delete Skills</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div> -->
+                  <!-- <div class="accordion-item      outbar outbar">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree"
+                        aria-expanded="false"
+                        aria-controls="collapseThree"
+                        style="outline: none"
+                      >
+                        Sub Skills
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseThree"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/sub-skills/add-sub-skills"
+                              >Add Sub Skills</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/sub-skills/view-sub-skills"
+                              >View Sub Skills</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/sub-skills/edit-sub-skills"
+                              >Edit Sub Skills</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/sub-skills/delete-sub-skills"
+                              >Delete Sub Skills</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div> -->
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item      outbar">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed px-4"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseThree2"
+                aria-expanded="false"
+                aria-controls="flush-collapseThree2"
+              >
+                Manage Packages
+              </button>
+            </h2>
+            <div
+              id="flush-collapseThree2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionFlushExample"
+            >
+              <div class="accordion-body">
+                <div class="accordion" id="accordionExample">
+                  <div class="accordion-item      outbar outbar">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne"
+                        aria-expanded="false"
+                        aria-controls="collapseOne"
+                        style="outline: none"
+                      >
+                        Packages
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseOne"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/packages/add-package"
+
+                              >Add Packages</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/packages/view-package"
+                              >View Packages</a
+                            >
+                          </li>
+                          <!-- <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/packages/edit-package"
+                              >Edit Packages</a
+                            >
+                          </li> -->
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item      outbar">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed px-4"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseThree3"
+                aria-expanded="false"
+                aria-controls="flush-collapseThree3"
+              >
+                Manage Membership
+              </button>
+            </h2>
+            <div
+              id="flush-collapseThree3"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionFlushExample"
+            >
+              <div class="accordion-body">
+                <div class="accordion" id="accordionExample">
+                  <div class="accordion-item      outbar outbar">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne"
+                        aria-expanded="false"
+                        aria-controls="collapseOne"
+                        style="outline: none"
+                      >
+                        Membership
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseOne"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/memberships/addmembership"
+                              >Add Membership</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/memberships/viewmembership"
+                              >View Membership</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item      outbar">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed px-4"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseThree4"
+                aria-expanded="false"
+                aria-controls="flush-collapseThree4"
+              >
+                Manage Notification
+              </button>
+            </h2>
+            <div
+              id="flush-collapseThree4"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionFlushExample"
+            >
+              <div class="accordion-body">
+                <div class="accordion" id="accordionExample">
+                  <div class="accordion-item      outbar outbar">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne"
+                        aria-expanded="false"
+                        aria-controls="collapseOne"
+                        style="outline: none"
+                      >
+                        Notification
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseOne"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/notifiaction"
+                              >Offer Notification</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              class="nav-link"
+                              routerLink="/useradmin/mainpanel/emailnotification"
+                              > Email Notification</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <li class="nav-item text-center" *ngIf="auth.isLoggedIn()">
+          <button
+
+           mat-raised-button
+            (click)="logout()"
+            class=" text-white bg-danger w-75 raised-button"
+            [disabled]="isLoggingOut"
+          >
+            Logout
+            <mat-icon *ngIf="!isLoggingOut">logout</mat-icon>
+            <mat-spinner
+              *ngIf="isLoggingOut"
+              color="warn"
+              diameter="20"
+              class="ms-1"
+            ></mat-spinner>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </mat-drawer>
+
+  <mat-drawer-content>
+    <div class="viewhidden">
+      <div class="fixed-top p-0">
+        <div class="d-flex justify-content-between adminbar p-0">
+          <button mat-icon-button (click)="drawer.toggle()" *ngIf="isMobile()">
+            <mat-icon>menu</mat-icon>
+          </button>
+          <button mat-icon-button (click)="drawer.toggle()" *ngIf="!isMobile()">
+            <mat-icon>menu</mat-icon>
+          </button>
+          <div class="row p-0 w-100 rowpanel">
+            <div class="col-md ">
+              <app-adminheader></app-adminheader>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mt-4">
+        <div class="col-md m-auto">
+          <router-outlet></router-outlet>
+        </div>
+      </div>
+    </div>
+  </mat-drawer-content>
+</mat-drawer-container>

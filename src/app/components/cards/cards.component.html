@@ -1,0 +1,26 @@
+
+
+<div class="containercard ">
+
+  <div *ngFor="let i of cards" class="container ">
+    <div class="card bg-dark">
+     
+      <div class="slide slide1 ">
+        <div class="content">
+          <div class="icon">
+           <img [src]="i.avatar" alt="">
+          </div>
+        </div>
+      </div>
+
+      <div class="slide slide2 glow-on-hover">
+        <div class="content">
+
+
+          <p>{{i.content}}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>

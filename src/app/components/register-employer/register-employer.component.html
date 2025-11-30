@@ -1,0 +1,227 @@
+<div class="container-fluid p-3">
+  <div class="row">
+    <div class="col-md">
+      <div class="compress">
+        <div class="row  ">
+          <div class=" col-md-6  col-sm full-vh-container d-flex align-items-center  p-0  ">
+            <img src="/assets/image/sig0.png"  style="width: 100%;" alt="Form Banner" >
+          </div>
+
+          <div class=" card rounded-0 border-0  col-md-6   col-sm mt-5 ">
+            <div class="row">
+              <div class="col-md-10 m-auto">
+                <form class="row   rounded-0 border-0" [formGroup]="registrationForm">
+                  <div class="d-flex flex-column justify-content-center align-items-center">
+                    <h6 class="text-center mt-3 p-5 ">Welcome to RSEBIS! Begin your journey by registering your company with us.</h6>
+
+                  </div>
+                  <div class="row  m-auto">
+                    <div class="col-md-6 p-1 ">
+                      <mat-form-field class="w-100" appearance="outline" appearance="outline">
+                        <mat-label>Employer Name</mat-label>
+                        <input matInput type="text" formControlName="employer" placeholder="employer">
+                        <mat-error *ngIf="registrationForm.controls['employer'].hasError('required') && registrationForm.controls['employer'].touched">
+                          Employer name is required.
+                        </mat-error>
+
+                      </mat-form-field>
+                    </div>
+                    <div class="col-md-6 p-1 ">
+                      <mat-form-field class="w-100" appearance="outline" appearance="outline">
+                        <mat-label>Email ID</mat-label>
+                        <input matInput type="email" formControlName="email" placeholder="Email">
+                        <mat-error *ngIf="registrationForm.controls['email'].hasError('required') && registrationForm.controls['email'].touched">
+                          Email is required.
+                        </mat-error>
+                        <mat-error *ngIf="registrationForm.controls['email'].hasError('email') && registrationForm.controls['email'].touched">
+                          Please enter a valid email address.
+                        </mat-error>
+                      </mat-form-field>
+                    </div>
+
+                  </div>
+                  <div class="row m-auto " appPasswordMatch>
+                    <div class="col-md-6 p-1">
+                      <mat-form-field  appearance="outline">
+                        <mat-label>Password</mat-label>
+                        <input matInput type="password" formControlName="password" placeholder="Password" #password>
+                        <mat-error *ngIf="registrationForm.controls['password'].invalid && (registrationForm.controls['password'].dirty || registrationForm.controls['password'].touched)">
+                          Please enter a valid password.
+                        </mat-error>
+                      </mat-form-field>
+                    </div>
+                    <div class="col-md-6 p-1 ">
+                      <mat-form-field appearance="outline" >
+                        <mat-label>Confirm Password</mat-label>
+                        <input matInput type="password" formControlName="confirmpassword" placeholder="Confirm Password" #confirmpass>
+                        <mat-error *ngIf="registrationForm.controls['confirmpassword'].invalid && (registrationForm.controls['confirmpassword'].dirty || registrationForm.controls['confirmpassword'].touched)">
+                          Passwords do not match.
+                        </mat-error>
+                      </mat-form-field>
+                    </div>
+                  </div>
+                  <div class="row m-auto">
+                    <div class="col-sm-6 p-1">
+                      <mat-form-field class="w-100" appearance="outline" appearance="outline">
+                        <mat-label>Industry Type</mat-label>
+                        <mat-select formControlName="industryType">
+                          <mat-option value="Manufacturing">Manufacturing</mat-option>
+                          <mat-option value="Healthcare">Healthcare</mat-option>
+                          <mat-option value="IT">IT</mat-option>
+                        </mat-select>
+                        <mat-error *ngIf="registrationForm.controls['industryType'].hasError('required') && registrationForm.controls['industryType'].touched">
+                          Please select an industry type.
+                        </mat-error>
+                      </mat-form-field>
+                    </div>
+                    <div class="col-sm-6 p-1">
+                      <mat-form-field class="w-100" appearance="outline" appearance="outline">
+                        <mat-label>Company Type</mat-label>
+                        <mat-select formControlName="companyType">
+                          <mat-option value="Private">Private</mat-option>
+                          <mat-option value="Public">Public</mat-option>
+                          <mat-option value="NGO">NGO</mat-option>
+                        </mat-select>
+                        <mat-error *ngIf="registrationForm.controls['companyType'].hasError('required') && registrationForm.controls['companyType'].touched">
+                          Please select a company type.
+                        </mat-error>
+                      </mat-form-field>
+                    </div>
+                  </div>
+                  <div class="row m-auto">
+                    <div class="col-sm-12 p-1">
+                      <mat-form-field class="w-100" appearance="outline" appearance="outline">
+                        <mat-label>Address</mat-label>
+                        <textarea matInput formControlName="address" row m-autos="1" placeholder="Enter your address"></textarea>
+                        <mat-error *ngIf="registrationForm.controls['address'].hasError('required') && registrationForm.controls['address'].touched">
+                          Address is required.
+                        </mat-error>
+                      </mat-form-field>
+                    </div>
+
+                  </div>
+                  <div class="row m-auto">
+
+
+                    <div class="col-sm-4 p-1">
+                      <mat-form-field class="w-100" appearance="outline">
+                        <mat-label>Country</mat-label>
+                        <mat-select formControlName="country" placeholder="Country">
+                          <mat-option *ngFor="let country of countries" [value]="country">{{ country }}</mat-option>
+                        </mat-select>
+                        <mat-error *ngIf="registrationForm.controls['country'].hasError('required') && registrationForm.controls['country'].touched">
+                          Country is required.
+                        </mat-error>
+                      </mat-form-field>
+                    </div>
+                    <div class="col-sm-4 p-1">
+
+                      <mat-form-field class="w-100" appearance="outline">
+                        <mat-label>State</mat-label>
+                        <mat-select formControlName="state">
+                          <mat-option *ngFor="let state of states" [value]="state">{{ state }}</mat-option>
+                        </mat-select>
+                        <mat-error *ngIf="registrationForm.controls['state'].hasError('required') && registrationForm.controls['state'].touched">
+                          State is required.
+                        </mat-error>
+                      </mat-form-field>
+
+                    </div>
+                    <div class="col-sm-4 p-1">
+
+                      <mat-form-field class="w-100" appearance="outline">
+                        <mat-label>City</mat-label>
+                        <mat-select formControlName="city">
+                          <mat-option *ngFor="let city of cities" [value]="city">{{ city }}</mat-option>
+                        </mat-select>
+                        <mat-error *ngIf="registrationForm.controls['city'].hasError('required') && registrationForm.controls['city'].touched">
+                          City is required.
+                        </mat-error>
+                      </mat-form-field>
+
+                    </div>
+                  </div>
+
+                  <div class="row m-auto ">
+                    <div class="col-sm-4 p-1">
+                      <mat-form-field class="w-100" appearance="outline" appearance="outline">
+                        <mat-label>Pin Code</mat-label>
+                        <input matInput type="text" formControlName="pinCode" placeholder="Pin Code">
+                        <mat-error *ngIf="registrationForm.controls['pinCode'].hasError('required') && registrationForm.controls['pinCode'].touched">
+                          Pin Code is required.
+                        </mat-error>
+                        <mat-error *ngIf="registrationForm.controls['pinCode'].hasError('pattern') && registrationForm.controls['pinCode'].touched">
+                          Pin Code must be a 6-digit number.
+                        </mat-error>
+                      </mat-form-field>
+                    </div>
+                    <div class="col-sm-4 p-1">
+                      <mat-form-field class="w-100" appearance="outline" appearance="outline">
+                        <mat-label>Contact Number</mat-label>
+                        <input matInput type="tel" formControlName="contactNumber" placeholder="Contact Number">
+                        <mat-error *ngIf="registrationForm.controls['contactNumber'].hasError('required') && registrationForm.controls['contactNumber'].touched">
+                          Contact Number is required.
+                        </mat-error>
+                        <mat-error *ngIf="registrationForm.controls['contactNumber'].hasError('pattern') && registrationForm.controls['contactNumber'].touched">
+                          Contact Number must be 10 digits.
+                        </mat-error>
+                      </mat-form-field>
+                    </div>
+                    <div class="col-sm-4 p-1">
+                      <mat-form-field class="w-100" appearance="outline" appearance="outline">
+                        <mat-label>Contact Person</mat-label>
+                        <input matInput type="text" formControlName="contactPerson" placeholder="Contact Person">
+                        <mat-error *ngIf="registrationForm.controls['contactPerson'].hasError('required') && registrationForm.controls['contactPerson'].touched">
+                          Contact Person is required.
+                        </mat-error>
+                      </mat-form-field>
+                    </div>
+                  </div>
+
+
+                  <div class="col-12">
+
+                    <!-- <mat-checkbox formControlName="receivePromotions">
+                      I want to receive promotions on my email ID
+                    </mat-checkbox> -->
+                    <div class="row m-auto">
+                      <div class="col-md col-sm">
+                        <div class="d-flex justify-content-between p-2">
+                          <mat-checkbox formControlName="termsAndConditions" required>
+                            I agree to terms and conditions
+                          </mat-checkbox>
+                          <mat-error *ngIf="registrationForm.controls['termsAndConditions'].hasError('required') && registrationForm.controls['termsAndConditions'].touched">
+                            You must agree to the terms and conditions.
+                          </mat-error>
+
+                           <div>
+                            <button mat-raised-button  color="accent" [disabled]="registrationForm.invalid" class="me-2" (click)="onSubmit()">Register</button>
+
+
+
+                            <button mat-raised-button type="reset" color="accent" (click)="onReset()">Cancel</button>
+                           </div>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+
+
+                </form>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+
+</div>
+
+<app-footer></app-footer>

@@ -1,0 +1,236 @@
+/* General container and typography */
+.row {
+  margin-bottom: 1rem;
+}
+
+.card {
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.card h4, .card h6, .card p {
+  margin-bottom: 0.75rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Accordion headers */
+.accordion-button {
+  // font-weight: bold;
+  font-size: 1rem;
+  color: #ffffff;
+  background: linear-gradient(135deg, #1fff80, #12d8fa);
+  border-radius: 0.5rem !important;
+  margin: 5px;
+}
+
+.accordion-body {
+  background: #f8f9fa;
+  border-radius: 0 0 1rem 1rem;
+  padding: 1.5rem;
+}
+
+.accordion-item {
+  border: none;
+  margin-bottom: 1rem;
+}
+
+/* Button styles */
+button.btn,
+button[mat-button] {
+  transition: all 0.3s ease;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  width: auto;
+}
+
+button.btn-primary {
+  background-color: #007bff;
+}
+
+button.btn-warning {
+  background-color: #ffc107;
+}
+
+button.btn:hover,
+button[mat-button]:hover {
+  transform: translateY(-1px);
+  opacity: 0.9;
+}
+
+/* Spinner + count styling */
+.count {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Timer & timebar */
+.timer {
+  font-weight: bold;
+  color: #dc3545;
+  margin-left: 1rem;
+}
+
+.notifty {
+  height: 10px;
+  background: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.timebar {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #5ffff4, #1805ed);
+  animation: fillBar 3s linear forwards;
+}
+
+@keyframes fillBar {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+/* Form fields */
+mat-form-field {
+  margin-bottom: 1rem;
+}
+
+/* Progress spinner */
+.custom-spinner-color circle {
+  stroke: #5cf00d !important;
+}
+
+/* Scorecard area */
+.alert-success,
+.alert-danger,
+.alert-secondary {
+  font-weight: bold;
+  text-align: center;
+  font-size: 0.95rem;
+  border-radius: 0.75rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .accordion-button .d-flex {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .d-flex.justify-content-around > div {
+    margin-bottom: 1rem;
+  }
+}
+
+::ng-deep .mat-step-header.mat-completed .mat-step-icon {
+  background-color: green;
+  color: white;
+}
+::ng-deep .mat-step-header.mat-completed .mat-step-label {
+  color: green; /* change to any color you want */
+  font-weight: bold;
+}
+
+::ng-deep .mat-step-header.mat-active .mat-step-label {
+  color: dodgerblue; /* active step color */
+}
+
+::ng-deep .mat-step-header .mat-step-label {
+  color: black; /* default step color */
+}
+
+::ng-deep .mat-stepper-horizontal-line{
+  display: none !important;
+}
+
+.btnbar{
+  width: 18%;
+
+}
+
+.innerFrm{
+
+  padding: 10px 50px;
+  margin: auto;
+  // height: 70vh;
+  box-shadow: 2px 2px 5px 5px rgba(0, 0, 0, 0.103);
+  background-color:transparent;
+  width: 100%;
+  // overflow: scroll;
+  border-radius: 10px;
+
+
+}
+
+[mat-raised-button]{
+  border-radius: 5px;
+  background-color: rgb(8, 22, 103) !important;
+  color: white !important;
+}
+
+[mat-flat-button]{
+  border-radius: 5px;
+  background-color: rgb(214, 60, 18) !important;
+  padding: 5px;
+
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  margin: 20px;
+  background-color: #f4f4f4;
+  color: #333;
+}
+.container0 {
+  background-color: #fff;
+  padding: 30px;
+  height: 85vh;
+  overflow: scroll;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.container0::-webkit-scrollbar{
+  display: none;
+}
+h1, h2 {
+  color: #007bff;
+}
+h5 {
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 10px;
+  margin-top: 25px;
+}
+p {
+  margin-bottom: 15px;
+}
+ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+.important {
+  font-weight: bold;
+  color: #dc3545;
+}
+
+
+.status{
+  position: absolute;
+  right: 0;
+  top:20px;
+  width: 15%;
+}
+
+::ng-deep.custom-spinner-color circle {
+  stroke: green !important; /* Replace 'green' with your desired color */
+}
+
+::ng-deep.custom-spinner-color .mat-progress-spinner-fill::after {
+  border-color: green !important; /* For determinate mode fill color */
+}

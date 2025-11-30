@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AACA,AAAA,eAAe,CAAA;EACb,aAAa,EAAE,GAAG,CAAC,KAAK,CAAC,oBAAoB;EAC7C,OAAO,EAAE,IAAI;CACd",
+    "sources": [
+        "addpremium.component.scss"
+    ],
+    "names": [],
+    "file": "addpremium.component.css"
+}

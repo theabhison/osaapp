@@ -1,0 +1,186 @@
+<div class="container-fluid mt-3">
+  <mat-card>
+      <mat-card-content class="col-md-8 border m-auto">
+          <form [formGroup]="packageForm" (ngSubmit)="onSubmit()">
+              <h2>
+                  <mat-card-title>Add Package Course</mat-card-title>
+                  <hr>
+              </h2>
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Course Name</mat-label>
+                      <input matInput formControlName="courseName" placeholder="Enter course name" required>
+                      <mat-error *ngIf="packageForm.controls['courseName'].invalid && packageForm.controls['courseName'].touched">
+                          Course name is required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Category</mat-label>
+                      <mat-select formControlName="category" placeholder="Select course category" required>
+                          <mat-option value="Bronze">Bronze</mat-option>
+                          <mat-option value="Silver">Silver</mat-option>
+                          <mat-option value="Gold">Gold</mat-option>
+                          <mat-option value="Platinum">Platinum</mat-option>
+                      </mat-select>
+                      <mat-error *ngIf="packageForm.controls['category'].invalid && packageForm.controls['category'].touched">
+                          Category is required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Description</mat-label>
+                      <textarea matInput formControlName="description" rows="1" placeholder="Enter course description" required></textarea>
+                      <mat-error *ngIf="packageForm.controls['description'].invalid && packageForm.controls['description'].touched">
+                          Description is required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Price</mat-label>
+                      <input matInput formControlName="price" type="number" placeholder="Enter course price" required>
+                      <mat-error *ngIf="packageForm.controls['price'].invalid && packageForm.controls['price'].touched">
+                          Enter a valid price
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                    <mat-label>Offer Price</mat-label>
+                    <input matInput formControlName="offerPrice" type="number" placeholder="Enter offer price" required>
+                    <mat-error *ngIf="packageForm.controls['offerPrice'].invalid && packageForm.controls['offerPrice'].touched">
+                      Enter a valid offer price
+                    </mat-error>
+                  </mat-form-field>
+                </div>
+
+
+
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Duration</mat-label>
+                      <input matInput formControlName="duration" placeholder="Enter course duration" required>
+                      <mat-error *ngIf="packageForm.controls['duration'].invalid && packageForm.controls['duration'].touched">
+                          Duration is required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Package Name</mat-label>
+                      <input matInput formControlName="name" placeholder="Enter package name" required>
+                      <mat-error *ngIf="packageForm.controls['name'].invalid && packageForm.controls['name'].touched">
+                          Package name is required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Package Type</mat-label>
+                      <mat-select formControlName="packageType" placeholder="Select package type" required>
+                          <mat-option value="employer">Employer</mat-option>
+                          <mat-option value="jobSeeker">JobSeeker</mat-option>
+                      </mat-select>
+                      <mat-error *ngIf="packageForm.controls['packageType'].invalid && packageForm.controls['packageType'].touched">
+                          Package type is required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Title</mat-label>
+                      <input matInput formControlName="title" placeholder="Enter title" required>
+                      <mat-error *ngIf="packageForm.controls['title'].invalid && packageForm.controls['title'].touched">
+                          Title is required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Benefits</mat-label>
+                      <textarea matInput formControlName="benefits" rows="1" placeholder="Enter benefits" required></textarea>
+                      <mat-error *ngIf="packageForm.controls['benefits'].invalid && packageForm.controls['benefits'].touched">
+                          Benefits are required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Resume View</mat-label>
+                      <input matInput formControlName="resumeView" type="number" placeholder="Enter resume view count" required>
+                      <mat-error *ngIf="packageForm.controls['resumeView'].invalid && packageForm.controls['resumeView'].touched">
+                          Resume view count is required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Service Charges</mat-label>
+                      <input matInput formControlName="serviceCharges" type="number" placeholder="Enter service charges" required>
+                      <mat-error *ngIf="packageForm.controls['serviceCharges'].invalid && packageForm.controls['serviceCharges'].touched">
+                          Service charges are required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Validity</mat-label>
+                      <input matInput formControlName="validity" placeholder="Enter validity period" required>
+                      <mat-error *ngIf="packageForm.controls['validity'].invalid && packageForm.controls['validity'].touched">
+                          Validity period is required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Renewal</mat-label>
+                      <mat-select formControlName="renewal" placeholder="Select renewal option" required>
+                          <mat-option value="true">Yes</mat-option>
+                          <mat-option value="false">No</mat-option>
+                      </mat-select>
+                      <mat-error *ngIf="packageForm.controls['renewal'].invalid && packageForm.controls['renewal'].touched">
+                          Renewal option is required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Messages</mat-label>
+                      <input matInput formControlName="messages" type="number" placeholder="Enter message count" required>
+                      <mat-error *ngIf="packageForm.controls['messages'].invalid && packageForm.controls['messages'].touched">
+                          Message count is required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+              <div class="form-row">
+                  <mat-form-field appearance="outline" class="full-width">
+                      <mat-label>Chat</mat-label>
+                      <input matInput formControlName="chat" placeholder="Enter chat option" required>
+                      <mat-error *ngIf="packageForm.controls['chat'].invalid && packageForm.controls['chat'].touched">
+                          Chat option is required
+                      </mat-error>
+                  </mat-form-field>
+              </div>
+
+              <div class="g-3 row align-items-center">
+                  <div class="col-12 col-md-6">
+                    <mat-checkbox formControlName="isActive">Mark as Active</mat-checkbox>
+                    <mat-error *ngIf="packageForm.controls['isActive'].invalid && packageForm.controls['isActive'].touched">
+                      Chat option is required
+                  </mat-error>
+                  </div>
+              </div>
+
+              <div class="d-flex form-row justify-content-end button-group">
+                  <button mat-raised-button color="primary" type="submit" class="me-2" [disabled]="packageForm.invalid">Add Package</button>
+                  <button mat-raised-button color="warn" type="reset" (click)="resetForm()">Reset</button>
+              </div>
+          </form>
+      </mat-card-content>
+  </mat-card>
+</div>

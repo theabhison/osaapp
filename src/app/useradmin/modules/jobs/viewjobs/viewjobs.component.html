@@ -1,0 +1,56 @@
+<div class="table-container mat-elevation-z4">
+  <table mat-table [dataSource]="jobsArray" class="mat-table">
+
+    <ng-container matColumnDef="title">
+      <th mat-header-cell *matHeaderCellDef> Job Title </th>
+      <td mat-cell *matCellDef="let job"> {{ job.title }} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="company">
+      <th mat-header-cell *matHeaderCellDef> Company </th>
+      <td mat-cell *matCellDef="let job"> {{ job.company }} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="workplace">
+      <th mat-header-cell *matHeaderCellDef> Workplace </th>
+      <td mat-cell *matCellDef="let job"> {{ job.workplace }} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="location">
+      <th mat-header-cell *matHeaderCellDef> Location </th>
+      <td mat-cell *matCellDef="let job"> {{ job.location }} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="jobType">
+      <th mat-header-cell *matHeaderCellDef> Job Type </th>
+      <td mat-cell *matCellDef="let job"> {{ job.jobType }} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="industry">
+      <th mat-header-cell *matHeaderCellDef> Industry </th>
+      <td mat-cell *matCellDef="let job"> {{ job.industry }} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="experienceLevel">
+      <th mat-header-cell *matHeaderCellDef> Experience Level </th>
+      <td mat-cell *matCellDef="let job"> {{ job.experienceLevel }} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="salary">
+      <th mat-header-cell *matHeaderCellDef> Salary </th>
+      <td mat-cell *matCellDef="let job"> {{ job.salary || 'N/A' }} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="applyUrl">
+      <th mat-header-cell *matHeaderCellDef> Apply Link </th>
+      <td mat-cell *matCellDef="let job">
+        <a [href]="job.applyUrl" target="_blank" rel="noopener noreferrer">Apply</a>
+      </td>
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+  </table>
+
+  <div *ngIf="jobsArray.length === 0" class="no-data">No job posts available.</div>
+</div>

@@ -1,0 +1,80 @@
+<mat-dialog-content class="p-4">
+  <h2 mat-dialog-title>{{ isEditMode ? 'Edit Employer' : 'Add Employer' }}</h2>
+
+  <form [formGroup]="employerForm" (ngSubmit)="onSave()">
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Email</mat-label>
+      <input matInput type="email" formControlName="email" placeholder="Enter email">
+    </mat-form-field>
+
+    <div *ngIf="!isEditMode" class="d-flex gap-3">
+      <mat-form-field appearance="outline" class="w-50">
+        <mat-label>Password</mat-label>
+        <input matInput type="password" formControlName="password" placeholder="Enter password">
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="w-50">
+        <mat-label>Confirm Password</mat-label>
+        <input matInput type="password" formControlName="confirmPassword" placeholder="Confirm password">
+      </mat-form-field>
+    </div>
+
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Company Name</mat-label>
+      <input matInput type="text" formControlName="companyType" placeholder="Enter company name">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Industry Type</mat-label>
+      <mat-select formControlName="industryType">
+        <mat-option value="IT">IT</mat-option>
+        <mat-option value="Manufacturing">Manufacturing</mat-option>
+        <mat-option value="Healthcare">Healthcare</mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Address</mat-label>
+      <input matInput type="text" formControlName="address" placeholder="Enter address">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Country</mat-label>
+      <input matInput type="text" formControlName="country" placeholder="Enter country">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>State</mat-label>
+      <input matInput type="text" formControlName="state" placeholder="Enter state">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>City</mat-label>
+      <input matInput type="text" formControlName="city" placeholder="Enter city">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Pin Code</mat-label>
+      <input matInput type="text" formControlName="pinCode" placeholder="Enter pin code">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Contact Number</mat-label>
+      <input matInput type="text" formControlName="contactNumber" placeholder="Enter contact number">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Contact Person</mat-label>
+      <input matInput type="text" formControlName="contactPerson" placeholder="Enter contact person">
+    </mat-form-field>
+
+    <mat-checkbox formControlName="terms">I agree to the terms and conditions</mat-checkbox>
+  </form>
+</mat-dialog-content>
+
+<mat-dialog-actions align="end" class="p-3">
+  <button mat-button (click)="onCancel()">Cancel</button>
+  <button mat-flat-button color="primary" [disabled]="employerForm.invalid" (click)="onSave()">
+    {{ isEditMode ? 'Update' : 'Save' }}
+  </button>
+</mat-dialog-actions>

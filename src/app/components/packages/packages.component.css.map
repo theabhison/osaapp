@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "",
+    "sources": [
+        "packages.component.scss"
+    ],
+    "names": [],
+    "file": "packages.component.css"
+}

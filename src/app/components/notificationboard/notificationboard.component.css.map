@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,IAAI,CAAC;EACH,MAAM,EAAE,IAAI;EACZ,gBAAgB,EAAE,OAAO;CAG1B",
+    "sources": [
+        "notificationboard.component.scss"
+    ],
+    "names": [],
+    "file": "notificationboard.component.css"
+}

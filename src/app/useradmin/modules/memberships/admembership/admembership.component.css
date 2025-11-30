@@ -1,0 +1,198 @@
+mat-form-field {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+mat-radio-group {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  margin-bottom: 10px;
+}
+
+mat-card {
+  border-radius: 25px;
+  width: 45%;
+  height: 50vh;
+  line-height: 10px;
+  position: absolute !important;
+  overflow: scroll;
+  border: none;
+  -webkit-animation: roll 8s infinite;
+          animation: roll 8s infinite;
+  background-color: transparent !important;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 10px;
+}
+
+mat-card::-webkit-scrollbar {
+  display: none;
+}
+
+.free {
+  background-color: rgba(21, 226, 240, 0.428);
+  -webkit-box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+          box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  border-radius: 15px;
+  font-size: 10px;
+  width: 50%;
+  height: 25vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.start {
+  background-color: rgba(248, 12, 244, 0.464);
+  -webkit-box-shadow: rgba(128, 0, 128, 0.798) 0px 3px 8px;
+          box-shadow: rgba(128, 0, 128, 0.798) 0px 3px 8px;
+  border-radius: 15px;
+  font-size: 9px;
+  width: 50%;
+  height: 25vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.business {
+  background: -webkit-gradient(linear, left bottom, left top, from(#020024), color-stop(30%, #795f09), to(#ff8400));
+  background: linear-gradient(0deg, #020024 0%, #795f09 30%, #ff8400 100%);
+  color: white;
+  border-radius: 15px;
+  font-size: 10px;
+  width: 50%;
+  height: 25vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  text-indent: -25px;
+  padding-left: 10px;
+}
+
+.premium {
+  background: -webkit-gradient(linear, left bottom, left top, from(#020024), color-stop(30%, #091179), to(#00d3ff));
+  background: linear-gradient(0deg, #020024 0%, #091179 30%, #00d3ff 100%);
+  color: white;
+  border-radius: 15px;
+  font-size: 10px;
+  line-height: 5px;
+  width: 50%;
+  height: 25vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  text-indent: -25px;
+  padding-left: 10px;
+}
+
+button {
+  width: 50% !important;
+  border-radius: 5px;
+  background-color: rgba(6, 6, 243, 0.877) !important;
+  color: white !important;
+}
+
+.innerbox {
+  height: 85vh;
+  line-height: 5px;
+}
+
+.notifty {
+  position: absolute;
+  background-color: #0ddd29;
+  width: 28%;
+  height: 50px;
+  padding: 14px 0px;
+  right: 12px;
+  bottom: 85vh;
+  z-index: 999;
+  color: white;
+  border: 1px solid lightgreen;
+  -webkit-box-shadow: 5px 5px 8px 1px rgba(59, 247, 97, 0.971);
+          box-shadow: 5px 5px 8px 1px rgba(59, 247, 97, 0.971);
+  border-radius: 5px;
+  -webkit-animation: bar 9s linear;
+          animation: bar 9s linear;
+}
+
+.notifty .fa-check {
+  color: white;
+}
+
+.notifty h6 {
+  color: #23f423;
+}
+
+div.timebar {
+  width: 100%;
+  background-color: rgba(6, 135, 27, 0.981);
+  height: 5px;
+  border-radius: 5px;
+  border-top: 2px solid white;
+  -webkit-animation: anim 6s linear;
+          animation: anim 6s linear;
+}
+
+@-webkit-keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+@keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+@-webkit-keyframes bar {
+  0% {
+    right: 0;
+  }
+  50% {
+    right: 50px;
+  }
+}
+
+@keyframes bar {
+  0% {
+    right: 0;
+  }
+  50% {
+    right: 50px;
+  }
+}
+/*# sourceMappingURL=admembership.component.css.map */

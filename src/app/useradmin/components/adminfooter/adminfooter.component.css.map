@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,aAAa,CAAC;EACZ,OAAO,EAAE,IAAI;EACb,WAAW,EAAE,GAAG;EAChB,eAAe,EAAE,MAAM;EAEtB,KAAK,EAAE,IAAI;EACX,SAAS,EAAE,IAAI;EACf,UAAU,EAAE,IAAI;EAChB,KAAK,EAAE,IAAI;CAUZ;;AAlBF,AAUG,aAVU,CAUV,CAAC,CAAC;EACA,eAAe,EAAE,IAAI;EACrB,KAAK,EAAE,OAAO;CAKf;;AAjBJ,AAcK,aAdQ,CAUV,CAAC,AAIE,MAAM,CAAC;EACN,KAAK,EAAE,OAAO;CACf",
+    "sources": [
+        "adminfooter.component.scss"
+    ],
+    "names": [],
+    "file": "adminfooter.component.css"
+}

@@ -1,0 +1,58 @@
+
+.card{
+  width: 20%;
+  background-color: white;
+  border: none;
+}
+.course-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 8px;
+  overflow: hidden;
+  // width: 50%;
+
+  &:hover {
+    transform: translateY(-5px);
+    // box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  }
+
+  .course-image {
+
+    object-fit: cover;
+    width: 100%;
+    // border-bottom: 1px solid #eee;
+  }
+
+  .course-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+    margin: 10px 0;
+  }
+  .price {
+    background-color: #f05d6c;
+    letter-spacing: 1px;
+  }
+  .price-container {
+    .original-price {
+      font-size: 0.9rem;
+    }
+
+    .discount-price {
+      font-size: 1.2rem;
+    }
+
+    .course-duration {
+      font-size: 0.8rem;
+      padding: 2px 8px;
+    }
+  }
+
+  .add-to-cart {
+    width: 40px;
+    height: 40px;
+  }
+}
+::ng-deep mat-card{
+  background-color: white !important;
+
+}

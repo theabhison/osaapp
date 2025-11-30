@@ -1,0 +1,47 @@
+<div class="dialog-container">
+  <h2 mat-dialog-title class="dialog-title">{{ data.courseName }}</h2>
+  <div mat-dialog-content class="dialog-content">
+    <p>
+      <strong>Price:</strong>
+      <span >{{ data.coursePrice | currency:'INR' }}/-</span>
+    </p>
+    <p>
+      <strong>Discount Price :</strong>
+      <span class="price">{{ data.courseDiscount | currency:'INR'}}/-</span>
+    </p>
+    <p><strong>Type:</strong> {{ data.courseTypeId }}</p>
+    <p><strong>Sub Type:</strong> {{ data.courseSubTypeId }}</p>
+    <p>
+      <strong>Description:</strong>
+      <span class="description">{{ data.courceDescribtion || 'No description available' }}</span>
+    </p>
+    <p>
+      <strong>Link:</strong>
+      <a *ngIf="data.courseLink" [href]="data.courseLink" target="_blank" rel="noopener noreferrer">
+        {{ data.courseLink }}
+      </a>
+      <span *ngIf="!data.courseLink">No link available</span>
+    </p>
+    <p>
+      <strong>Start Date:</strong>
+      <span>{{ data.courseStartDate | date:'mediumDate' }}</span>
+    </p>
+    <p>
+      <strong>End Date:</strong>
+      <span>{{ data.courseEndDate | date:'mediumDate' }}</span>
+    </p>
+    <p>
+      <strong>Start Time:</strong>
+      <span>{{ data.courseStartTime }}</span>
+    </p>
+    <p>
+      <strong>End Time:</strong>
+      <span>{{ data.courseEndTime }}</span>
+    </p>
+  </div>
+
+  <div mat-dialog-actions align="end" class="dialog-actions">
+    <button mat-button mat-dialog-close class="close-button">Close</button>
+    <button mat-raised-button color="warn" mat-dialog-close [mat-dialog-close]="true" class="action-button">Buy Now</button>
+  </div>
+</div>

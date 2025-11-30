@@ -1,0 +1,61 @@
+<div class="container-fluid mt-4">
+  <div class="row justify-content-center align-items-center g-4 p-2">
+    <div class=" col-md-6 p-0   ">
+      <img src="assets/image/logsig.png"    alt="Form Banner" class="img-fluid rounded ">
+    </div>
+
+    <div class="col-md-6 col-sm  ">
+      <div class="p-4 rounded bg-white d-flex justify-content-center align-items-center">
+        <mat-card class="cover ">
+          <mat-card-content>
+            <mat-card-header class="text-center">
+              <mat-card-title class="fw-bold fs-4">Login Form</mat-card-title>
+            </mat-card-header>
+
+            <form name="loginForm" [formGroup]="loginForm" class="mt-3">
+              <mat-form-field class="full-width w-100" appearance="outline">
+                <mat-label>Email</mat-label>
+                <input type="text" formControlName="email" matInput required />
+                <mat-error *ngIf="loginForm.get('email')?.hasError('required')">Email is required</mat-error>
+                <mat-error *ngIf="loginForm.get('email')?.hasError('email')">Invalid email address</mat-error>
+              </mat-form-field>
+
+              <mat-form-field class="full-width w-100 mt-3" appearance="outline">
+                <mat-label>Password</mat-label>
+                <input type="password" formControlName="password" matInput required />
+                <mat-error *ngIf="loginForm.get('password')?.hasError('required')">Password is required</mat-error>
+              </mat-form-field>
+
+
+
+              <div class="d-flex justify-content-center gap-3 mt-4">
+                <button
+                mat-raised-button
+                color="primary"
+                (click)="onLogin()"
+                [disabled]="loginForm.invalid || isLoading"
+                class="d-flex align-items-center gap-2"
+                >
+                <div class="d-flex align-items-center gap-2">
+                <mat-spinner
+                  *ngIf="isLoading"
+                  color="warn"
+                  diameter="20">
+                </mat-spinner>
+                <span *ngIf="isLoading">wait...</span>
+                <span *ngIf="!isLoading">Login</span>
+                </div>
+                </button>
+                <button mat-raised-button color="warn" type="reset">
+                Cancel
+                </button>
+              </div>
+
+            </form>
+          </mat-card-content>
+        </mat-card>
+      </div>
+    </div>
+  </div>
+</div>
+<app-footer></app-footer>

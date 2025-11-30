@@ -1,0 +1,140 @@
+
+<div class="container  m-auto  position-relative">
+
+  <div class="row">
+    <div class="col-md">
+      <div *ngIf="employerData" style="max-width: 4xl; margin: 2rem auto; padding: 1.5rem; background-color: white; border-radius: 0.5rem; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);">
+
+        <div class="backview d-flex justify-content-end">
+          <button mat-icon-button color="primary"   [routerLink]="['/useradmin/mainpanel/employers/view-employer']"><mat-icon >cancel</mat-icon> </button>
+        </div>
+        <mat-card>
+        <mat-card-content>
+        <h2 style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1.5rem; color: #3f51b5;">Employer Details</h2>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+          <div *ngIf="employerData.id"><label>ID:</label><p>{{ employerData.id }}</p></div>
+          <div *ngIf="employerData.employername"><label>Employer Name:</label><p>{{ employerData.employername }}</p></div>
+          <div *ngIf="employerData.email"><label>Email:</label><p>{{ employerData.email }}</p></div>
+          <div *ngIf="employerData.industryType"><label>Industry Type:</label><p>{{ employerData.industryType }}</p></div>
+          <div *ngIf="employerData.companyType"><label>Company Type:</label><p>{{ employerData.companyType }}</p></div>
+          <div *ngIf="employerData.address"><label>Address:</label><p>{{ employerData.address }}</p></div>
+          <div *ngIf="employerData.country"><label>Country:</label><p>{{ employerData.country }}</p></div>
+          <div *ngIf="employerData.state"><label>State:</label><p>{{ employerData.state }}</p></div>
+          <div *ngIf="employerData.city"><label>City:</label><p>{{ employerData.city }}</p></div>
+          <div *ngIf="employerData.pinCode"><label>Pin Code:</label><p>{{ employerData.pinCode }}</p></div>
+          <div *ngIf="employerData.contactNumber"><label>Contact Number:</label><p>{{ employerData.contactNumber }}</p></div>
+          <div *ngIf="employerData.contactPerson"><label>Contact Person:</label><p>{{ employerData.contactPerson }}</p></div>
+          <div *ngIf="employerData.termsAndConditions !== undefined"><label>Terms and Conditions:</label><p>{{ employerData.termsAndConditions ? 'Yes' : 'No' }}</p></div>
+        </div>
+
+      </mat-card-content>
+      </mat-card>
+
+
+      <div *ngIf="employerData.professionalDetails.gstNumber" style="margin-top: 2rem;">
+          <mat-card>
+            <mat-card-content>
+          <h3  style="font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; color: #2196f3;">Professional Details</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+            <div *ngIf="employerData.professionalDetails.gstNumber"><label>GST Number:</label><p>{{ employerData.professionalDetails.gstNumber }}</p></div>
+            <div *ngIf="employerData.professionalDetails.employeeCount"><label>Employee Count:</label><p>{{ employerData.professionalDetails.employeeCount }}</p></div>
+            <div *ngIf="employerData.professionalDetails.companyType"><label>Company Type:</label><p>{{ employerData.professionalDetails.companyType }}</p></div>
+            <div *ngIf="employerData.professionalDetails.industry"><label>Industry:</label><p>{{ employerData.professionalDetails.industry }}</p></div>
+            <div *ngIf="employerData.professionalDetails.proprietor">
+              <h4 style="font-size: 1rem; font-weight: 600; margin-top: 1rem; margin-bottom: 0.5rem; color: #3f51b5;">Proprietor</h4>
+              <div *ngIf="employerData.professionalDetails.proprietor.name"><label>Name:</label><p>{{ employerData.professionalDetails.proprietor.name }}</p></div>
+              <div *ngIf="employerData.professionalDetails.proprietor.email"><label>Email:</label><p>{{ employerData.professionalDetails.proprietor.email }}</p></div>
+            </div>
+            <div *ngIf="employerData.professionalDetails.is_founder !== undefined"><label>Is Founder:</label><p>{{ employerData.professionalDetails.is_founder ? 'Yes' : 'No' }}</p></div>
+            <div *ngIf="employerData.professionalDetails.founder_details && employerData.professionalDetails.founder_details.length > 0">
+              <h4 style="font-size: 1rem; font-weight: 600; margin-top: 1rem; margin-bottom: 0.5rem; color: #2196f3;">Founder Details</h4>
+              <div *ngFor="let founder of employerData.professionalDetails.founder_details" style="margin-bottom: 1rem;">
+                <div *ngIf="founder.name"><label>Name:</label><p>{{ founder.name }}</p></div>
+                <div *ngIf="founder.email"><label>Email:</label><p>{{ founder.email }}</p></div>
+                <div *ngIf="founder.status"><label>Status:</label><p>{{ founder.status }}</p></div>
+                <div *ngIf="founder.joining_Date"><label>Joining Date:</label><p>{{ founder.joining_Date }}</p></div>
+                <div *ngIf="founder.endDate"><label>End Date:</label><p>{{ founder.endDate }}</p></div>
+              </div>
+            </div>
+            <div *ngIf="employerData.professionalDetails.hrDetails">
+              <h4 style="font-size: 1rem; font-weight: 600; margin-top: 1rem; margin-bottom: 0.5rem; color: #3f51b5;">HR Details</h4>
+              <div *ngIf="employerData.professionalDetails.hrDetails.name"><label>Name:</label><p>{{ employerData.professionalDetails.hrDetails.name }}</p></div>
+              <div *ngIf="employerData.professionalDetails.hrDetails.department"><label>Department:</label><p>{{ employerData.professionalDetails.hrDetails.department }}</p></div>
+            </div>
+            <div *ngIf="employerData.professionalDetails.establishedYear"><label>Established Year:</label><p>{{ employerData.professionalDetails.establishedYear }}</p></div>
+          </div>
+        </mat-card-content>
+        </mat-card>
+        </div>
+
+
+        <div *ngIf="employerData.packageDetails " style="margin-top: 2rem;">
+          <mat-card *ngIf="employerData.packageDetails.send_weekly_mail_remainder==true " >
+            <mat-card-content>
+          <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; color: #2196f3;">Package Details</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+            <div *ngIf="employerData.packageDetails.package_id"><label>Package ID:</label><p>{{ employerData.packageDetails.package_id }}</p></div>
+            <div *ngIf="employerData.packageDetails.package_name"><label>Package Name:</label><p>{{ employerData.packageDetails.package_name }}</p></div>
+            <div *ngIf="employerData.packageDetails.package_start_date"><label>Package Start Date:</label><p>{{ employerData.packageDetails.package_start_date }}</p></div>
+            <div *ngIf="employerData.packageDetails.package_end_date"><label>Package End Date:</label><p>{{ employerData.packageDetails.package_end_date }}</p></div>
+            <div *ngIf="employerData.packageDetails.is_expired !== undefined"><label>Is Expired:</label><p>{{ employerData.packageDetails.is_expired ? 'Yes' : 'No' }}</p></div>
+            <div *ngIf="employerData.packageDetails.send_weekly_mail_remainder !== undefined"><label>Send Weekly Mail Reminder:</label><p>{{ employerData.packageDetails.send_weekly_mail_remainder ? 'Yes' : 'No' }}</p></div>
+          </div>
+        </mat-card-content>
+        </mat-card>
+        </div>
+
+        <div *ngIf="employerData.hireDetails.total_candidates" style="margin-top: 2rem;">
+          <mat-card>
+            <mat-card-content>
+          <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; color: #2196f3;">Hire Details</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+            <div *ngIf="employerData.hireDetails.total_candidates"><label>Total Candidates:</label><p>{{ employerData.hireDetails.total_candidates }}</p></div>
+            <div *ngIf="employerData.hireDetails.experience_Level && employerData.hireDetails.experience_Level.length > 0">
+              <h4 style="font-size: 1rem; font-weight: 600; margin-top: 1rem; margin-bottom: 0.5rem; color: #3f51b5;">Experience Level</h4>
+              <div *ngFor="let exp of employerData.hireDetails.experience_Level" style="margin-bottom: 1rem;">
+                <div *ngIf="exp.level"><label>Level:</label><p>{{ exp.level }}</p></div>
+                <div *ngIf="exp.isActive !== undefined"><label>Is Active:</label><p>{{ exp.isActive ? 'Yes' : 'No' }}</p></div>
+                <div *ngIf="exp.months && exp.months.value"><label>Months:</label><p>{{ exp.months.value }}</p></div>
+                <div *ngIf="exp.years && exp.years.value"><label>Years:</label><p>{{ exp.years.value }}</p></div>
+              </div>
+            </div>
+            <div *ngIf="employerData.hireDetails.candidates_details && employerData.hireDetails.candidates_details.length > 0">
+              <h4 style="font-size: 1rem; font-weight: 600; margin-top: 1rem; margin-bottom: 0.5rem; color: #2196f3;">Candidates Details</h4>
+              <div *ngFor="let candidate of employerData.hireDetails.candidates_details" style="margin-bottom: 1rem;">
+                <div *ngIf="candidate.name"><label>Name:</label><p>{{ candidate.name }}</p></div>
+                <div *ngIf="candidate.offer_letters_generated && candidate.offer_letters_generated.length > 0">
+                  <h5 style="font-size: 0.9rem; font-weight: 600; margin-top: 0.5rem; margin-bottom: 0.25rem; color: #3f51b5;">Offer Letters Generated</h5>
+                  <div *ngFor="let offer of candidate.offer_letters_generated">
+                    <div *ngIf="offer.Generated_Date"><label>Generated Date:</label><p>{{ offer.Generated_Date }}</p></div>
+                    <div *ngIf="offer.probession_Period && offer.probession_Period.value"><label>Probation Period:</label><p>{{ offer.probession_Period.value }}</p></div>
+                    <div *ngIf="offer.joining_Date"><label>Joining Date:</label><p>{{ offer.joining_Date }}</p></div>
+                    <div *ngIf="offer.designation"><label>Designation:</label><p>{{ offer.designation }}</p></div>
+                    <div *ngIf="offer.notice_period && offer.notice_period.value"><label>Notice Period:</label><p>{{ offer.notice_period.value }}</p></div>
+                    <div *ngIf="offer.salary"><label>Salary:</label><p>{{ offer.salary }}</p></div>
+                    <div *ngIf="offer.location"><label>Location:</label><p>{{ offer.location }}</p></div>
+                    <div *ngIf="offer.status && offer.status.value"><label>Status:</label><p>{{ offer.status.value }}</p></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div *ngIf="employerData.hireDetails.sendtenure && employerData.hireDetails.sendtenure.length > 0">
+              <h4 style="font-size: 1rem; font-weight: 600; margin-top: 1rem; margin-bottom: 0.5rem; color: #3f51b5;">Send Tenure</h4>
+              <div *ngFor="let tenure of employerData.hireDetails.sendtenure">
+                <div *ngIf="tenure.type"><label>Type:</label><p>{{ tenure.type }}</p></div>
+              </div>
+            </div>
+            <div *ngIf="employerData.hireDetails.startDate"><label>Start Date:</label><p>{{ employerData.hireDetails.startDate }}</p></div>
+            <div *ngIf="employerData.hireDetails.endDate"><label>End Date:</label><p>{{ employerData.hireDetails.endDate }}</p></div>
+          </div>
+        </mat-card-content>
+        </mat-card>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</div>
+

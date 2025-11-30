@@ -1,0 +1,26 @@
+/* You can add global styles to this file, and also import other style files */
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+}
+
+body::-webkit-scrollbar {
+  width: 5px;
+  background-color: transparent;
+}
+
+body::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: rgba(0, 0, 255, 0.092);
+}
+/*# sourceMappingURL=styles.css.map */
+
+
+.example-margin .mat-progress-spinner circle,
+.example-margin .mat-spinner circle {
+  stroke: green !important; /* Change 'green' to your desired color */
+}

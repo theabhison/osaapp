@@ -1,0 +1,236 @@
+<div class="container-fluid mt-4">
+  <div class="row justify-content-center g-4 p-2">
+    <div class="col-12 col-md-6 ">
+      <img src="assets/image/logsig2.png"  alt="Form Banner" class="img-fluid ">
+    </div>
+
+    <div class="col-sm-6 mt-5   p-2">
+      <form [formGroup]="signUp" (ngSubmit)="onSubmit()" class="row  rounded-0  ">
+        <h6 class="p-5 m-2 text-center  ">Candidate Registration</h6>
+
+        <div class="row">
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>Email</mat-label>
+              <input matInput type="email" formControlName="email" placeholder="Email">
+              <mat-error *ngIf="signUp.get('email')?.hasError('required') && signUp.get('email')?.touched">
+                Email is required
+              </mat-error>
+              <mat-error *ngIf="signUp.get('email')?.hasError('pattern') && signUp.get('email')?.touched">
+                Please enter a valid email address
+              </mat-error>
+            </mat-form-field>
+          </div>
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>Mobile No.</mat-label>
+              <input matInput type="text" formControlName="mobile" placeholder="Mobile Number">
+              <mat-error *ngIf="signUp.get('mobile')?.hasError('required') && signUp.get('mobile')?.touched">
+                Mobile number is required
+              </mat-error>
+              <mat-error *ngIf="signUp.get('mobile')?.hasError('pattern') || signUp.get('mobile')?.hasError('minlength') || signUp.get('mobile')?.hasError('maxlength')">
+                Please enter a valid 10-digit mobile number
+              </mat-error>
+            </mat-form-field>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>First Name</mat-label>
+              <input matInput type="text" formControlName="firstname" placeholder="First Name">
+              <mat-error *ngIf="signUp.get('firstname')?.hasError('required') && signUp.get('firstname')?.touched">
+                First Name is required
+              </mat-error>
+              <mat-error *ngIf="signUp.get('firstname')?.hasError('pattern') || signUp.get('firstname')?.hasError('minlength')">
+                Please enter a valid First Name (min 2 chars)
+              </mat-error>
+            </mat-form-field>
+          </div>
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>Last Name</mat-label>
+              <input matInput type="text" formControlName="lastname" placeholder="Last Name">
+              <mat-error *ngIf="signUp.get('lastname')?.hasError('required') && signUp.get('lastname')?.touched">
+                Last Name is required
+              </mat-error>
+              <mat-error *ngIf="signUp.get('lastname')?.hasError('pattern') || signUp.get('lastname')?.hasError('minlength')">
+                Please enter a valid Last Name (min 3 chars)
+              </mat-error>
+            </mat-form-field>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>Date of Birth</mat-label>
+              <input matInput [matDatepicker]="picker" formControlName="dob" required>
+              <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+              <mat-datepicker #picker></mat-datepicker>
+              <mat-error *ngIf="signUp.get('dob')?.hasError('required') && signUp.get('dob')?.touched">
+                Date of birth is required
+              </mat-error>
+            </mat-form-field>
+          </div>
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>Gender</mat-label>
+              <mat-select formControlName="gender" required>
+                <mat-option value="male">Male</mat-option>
+                <mat-option value="female">Female</mat-option>
+                <mat-option value="others">Others</mat-option>
+              </mat-select>
+              <mat-error *ngIf="signUp.get('gender')?.hasError('required') && signUp.get('gender')?.touched">
+                Gender is required
+              </mat-error>
+            </mat-form-field>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>Password</mat-label>
+              <input matInput type="password" formControlName="password" placeholder="Password">
+              <mat-error *ngIf="signUp.get('password')?.hasError('required') && signUp.get('password')?.touched">
+                Password is required
+              </mat-error>
+              <mat-error *ngIf="signUp.get('password')?.hasError('pattern') || signUp.get('password')?.hasError('minlength')">
+                Password must be at least 5 chars with letters and numbers
+              </mat-error>
+            </mat-form-field>
+          </div>
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>Confirm Password</mat-label>
+              <input matInput type="password" formControlName="confirmpassword" placeholder="Confirm Password">
+              <mat-error *ngIf="signUp.get('confirmpassword')?.hasError('required') && signUp.get('confirmpassword')?.touched">
+                Confirmation is required
+              </mat-error>
+              <mat-error *ngIf="signUp.get('confirmpassword')?.hasError('passwordMismatch')">
+                Passwords do not match
+              </mat-error>
+            </mat-form-field>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>Branch Name</mat-label>
+              <input matInput type="text" formControlName="branchname" placeholder="Branch Name">
+              <mat-error *ngIf="signUp.get('branchname')?.hasError('required') && signUp.get('branchname')?.touched">
+                Branch Name is required
+              </mat-error>
+              <mat-error *ngIf="signUp.get('branchname')?.hasError('pattern')">
+                Please enter a valid Branch Name (letters only)
+              </mat-error>
+            </mat-form-field>
+          </div>
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>Batch Time</mat-label>
+              <input matInput type="text" formControlName="batchtime" placeholder="Batch Time">
+              <mat-error *ngIf="signUp.get('batchtime')?.hasError('required') && signUp.get('batchtime')?.touched">
+                Batch Time is required
+              </mat-error>
+            </mat-form-field>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>Country</mat-label>
+              <mat-select formControlName="country">
+                <mat-option *ngFor="let country of countries" [value]="country">{{ country }}</mat-option>
+              </mat-select>
+              <mat-error *ngIf="signUp.get('country')?.hasError('required') && signUp.get('country')?.touched">
+                Country is required
+              </mat-error>
+            </mat-form-field>
+          </div>
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>State</mat-label>
+              <mat-select formControlName="state">
+                <mat-option *ngFor="let state of states" [value]="state">{{ state }}</mat-option>
+              </mat-select>
+              <mat-error *ngIf="signUp.get('state')?.hasError('required') && signUp.get('state')?.touched">
+                State is required
+              </mat-error>
+            </mat-form-field>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>City</mat-label>
+              <mat-select formControlName="city">
+                <mat-option *ngFor="let city of cities" [value]="city">{{ city }}</mat-option>
+              </mat-select>
+              <mat-error *ngIf="signUp.get('city')?.hasError('required') && signUp.get('city')?.touched">
+                City is required
+              </mat-error>
+            </mat-form-field>
+          </div>
+          <div class="col-sm-6">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>Area</mat-label>
+              <input matInput type="text" formControlName="area" placeholder="Area">
+              <mat-error *ngIf="signUp.get('area')?.hasError('required') && signUp.get('area')?.touched">
+                Area is required
+              </mat-error>
+              <mat-error *ngIf="signUp.get('area')?.hasError('pattern') || signUp.get('area')?.hasError('maxlength')">
+                Please enter a valid Area (letters only, max 30 chars)
+              </mat-error>
+            </mat-form-field>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-sm-12">
+            <mat-form-field class="w-100" appearance="outline">
+              <mat-label>Enquiry Details</mat-label>
+              <textarea matInput formControlName="enquirydetail" placeholder="Enquiry Details" rows="3"></textarea>
+              <mat-error *ngIf="signUp.get('enquirydetail')?.hasError('required') && signUp.get('enquirydetail')?.touched">
+                Enquiry Details are required
+              </mat-error>
+              <mat-error *ngIf="signUp.get('enquirydetail')?.hasError('maxlength')">
+                Enquiry Details must not exceed 200 characters
+              </mat-error>
+            </mat-form-field>
+            <div class="d-flex justify-content-center gap-3 mt-1 p-2">
+              <button
+                mat-raised-button
+                color="primary"
+                type="submit"
+                [disabled]="signUp.invalid || isLoading"
+                class="d-flex align-items-center gap-2"
+              >
+                <div class="d-flex align-items-center gap-2">
+                  <mat-spinner
+                    *ngIf="isLoading"
+                    color="warn"
+                    diameter="20">
+                  </mat-spinner>
+                  <span *ngIf="isLoading">Saving...</span>
+                  <span *ngIf="!isLoading">Register</span>
+                </div>
+              </button>
+              <button mat-raised-button color="warn" type="reset" (click)="signUp.reset()">
+                Cancel
+              </button>
+            </div>
+          </div>
+        </div>
+
+
+      </form>
+    </div>
+  </div>
+</div>
+<!-- <app-footer></app-footer> -->

@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,QAAQ,CAAA;EACN,aAAa,EAAE,IAAI;CACpB",
+    "sources": [
+        "viewfull-employer.component.scss"
+    ],
+    "names": [],
+    "file": "viewfull-employer.component.css"
+}

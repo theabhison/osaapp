@@ -1,0 +1,75 @@
+<div class="job-form-container mat-elevation-z4">
+  <form [formGroup]="jobForm" (ngSubmit)="onSubmit()">
+    <h2 class="title">Create a Job Post</h2>
+
+    <div class="form-grid">
+
+      <mat-form-field appearance="outline">
+        <mat-label>Job Title</mat-label>
+        <input matInput formControlName="title" required />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Company Name</mat-label>
+        <input matInput formControlName="company" required />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Workplace Type</mat-label>
+        <mat-select formControlName="workplace">
+          <mat-option *ngFor="let type of workplaceTypes" [value]="type">{{ type }}</mat-option>
+        </mat-select>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Location</mat-label>
+        <input matInput formControlName="location" />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Job Type</mat-label>
+        <mat-select formControlName="jobType">
+          <mat-option *ngFor="let type of jobTypes" [value]="type">{{ type }}</mat-option>
+        </mat-select>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Industry</mat-label>
+        <input matInput formControlName="industry" />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Experience Level</mat-label>
+        <mat-select formControlName="experienceLevel">
+          <mat-option *ngFor="let level of experienceLevels" [value]="level">{{ level }}</mat-option>
+        </mat-select>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Job Description</mat-label>
+        <textarea matInput formControlName="description" rows="4"></textarea>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Required Skills (comma-separated)</mat-label>
+        <input matInput formControlName="skills" placeholder="e.g. Angular, Node.js, MySQL" />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Salary Range</mat-label>
+        <input matInput formControlName="salary" placeholder="e.g. ₹4 - ₹6 LPA" />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Application Link / Email</mat-label>
+        <input matInput formControlName="applyUrl" />
+        <mat-error *ngIf="jobForm.get('applyUrl')?.hasError('pattern')">
+          Enter a valid URL
+        </mat-error>
+      </mat-form-field>
+
+    </div>
+
+    <button mat-raised-button color="primary" class="submit-btn">Post Job</button>
+  </form>
+</div>

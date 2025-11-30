@@ -1,0 +1,126 @@
+.cardEm {
+  height: 92vh;
+}
+
+mat-form-field {
+  width: 100%;
+}
+
+.btncolor {
+  background-color: rgba(0, 47, 255, 0.8) !important;
+  color: white;
+}
+
+.btn-secondary {
+  background-color: rgba(0, 0, 0, 0.737);
+}
+
+.frmCard {
+  background-color: white;
+  -webkit-box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+          box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  border-radius: 10px;
+}
+
+.innerFrm {
+  margin: auto;
+}
+
+.empCard {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  height: 97vh;
+}
+
+.alert-success {
+  width: 60%;
+  height: 10vh;
+  margin: auto;
+  position: absolute;
+  top: 12;
+  right: 12%;
+  z-index: 999;
+}
+
+.notifty {
+  position: absolute;
+  background-color: white;
+  width: 28%;
+  height: 50px;
+  padding: 14px 0px;
+  right: 12px;
+  bottom: 90vh;
+  z-index: 999;
+  border: 1px solid lightgreen;
+  -webkit-box-shadow: 5px 5px 8px 1px rgba(59, 247, 97, 0.971);
+          box-shadow: 5px 5px 8px 1px rgba(59, 247, 97, 0.971);
+  border-radius: 5px;
+  -webkit-animation: bar 9s linear;
+          animation: bar 9s linear;
+}
+
+.notifty .fa-check {
+  color: green;
+}
+
+.notifty h6 {
+  color: green;
+}
+
+div.timebar {
+  width: 100%;
+  background-color: rgba(6, 205, 6, 0.981);
+  height: 5px;
+  border-radius: 5px;
+  -webkit-animation: anim 6s linear;
+          animation: anim 6s linear;
+}
+
+@-webkit-keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+@keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+@-webkit-keyframes bar {
+  0% {
+    right: 0;
+  }
+  50% {
+    right: 50px;
+  }
+}
+
+@keyframes bar {
+  0% {
+    right: 0;
+  }
+  50% {
+    right: 50px;
+  }
+}
+
+.hidebar {
+  height: 80vh;
+  position: relative;
+  width: 100%;
+  overflow: scroll;
+}
+
+.hidebar::-webkit-scrollbar {
+  display: none;
+}
+/*# sourceMappingURL=edit-employer.component.css.map */

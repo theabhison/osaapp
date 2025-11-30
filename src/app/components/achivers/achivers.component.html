@@ -1,0 +1,95 @@
+
+
+
+
+
+
+<div class="container mt-5">
+  <div class="row mt-5">
+    <div class="col-md-10 m-auto">
+      <div class="d-flex justify-content-center align-items-center ">
+
+        <h2 class=""><strong class="text-primary">At RSEBIZ Software Company</strong>, we take immense pride in the success of our students who have secured positions in esteemed organizations</h2>
+           <img src="assets/image/nw1.png" style="height: 50%;" alt="">
+      </div>
+      <div class="row mt-3">
+        <div class="col-md-6  m-auto">
+          <h4>We congratulate our students ❤️ on their achievements and remain dedicated to nurturing talent that meets industry standards.</h4>
+        </div>
+
+      </div>
+      <hr>
+      <div class="row">
+        <div class="col-md">
+          <h1 class="text-center"> 🏆Our Placements</h1>
+          <h4 class="text-center mt-5 text-secondary">We have placed our front End & Java SpringBoot/PHP MVC FullStack Professionals with different MNCs, Small and Large Scale IT companies with MNC Standard Salary Hike...</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-md col-sm">
+      <div class="containercard mt-5 ">
+
+        <div *ngFor="let item of placedArray;let i = index" class="container1  ">
+          <div class="card ">
+
+            <div class="slide slide1 ">
+              <div class="content1">
+                <div class="icon">
+                 <img [src]="item.image" alt="">
+                </div>
+              </div>
+            </div>
+
+            <div class="slide slide2 glow-on-hover">
+              <div class="content">
+
+
+                <h3 class="student-name text-center">{{ item.placedName }}</h3>
+                <h6 class="student-role text-center">{{ item.role }}</h6>
+
+                <div class="student-details text-center">
+                  <p class="text-primary text-center">{{ item.placedCompany }}</p>
+                  <p class="text-primary text-center">{{ item.package }} &nbsp;lac/Annul</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+</div>
+
+<app-gallery></app-gallery>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <app-footer></app-footer>
+
+
+
+
+
+
+
+
+

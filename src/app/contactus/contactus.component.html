@@ -1,0 +1,204 @@
+<div class="container  p-4">
+
+  <div class="row">
+    <div class="col-md col-sm">
+      <div class="container p-5">
+        <div class="row mt-4 mb-5">
+          <div class="col-md  textcontact">
+            <video   style="width: 100%;" autoplay loop  muted>
+              <source src="assets/image/contvid.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+
+              <h1>Get In Touch</h1>
+              <h2><i class="fa-solid fa-headset"></i> Contact</h2>
+          </div>
+        </div>
+        <div class="row  mb-5 mt-5">
+
+
+
+        </div>
+        <div class="row  mb-5 mt-5">
+
+
+
+        </div>
+        <div class="row mt-5   ">
+
+
+
+
+          <div class="col-md-4  p-0 mb-2">
+            <div class="flip-card">
+              <div class="flip-card-inner">
+                <div class="flip-card-front">
+                  <div class="card border-0 mb-2 mt-5">
+                    <div class="card-body border-0">
+                      <h5 class=" text-center text-primary  ">Head Office</h5>
+                      <h6 class="card-title">Branch 1</h6>
+                      <span>Open Source Software Professional T&D Services</span>
+                      <span>
+                        7, New Sahakar Nagar Main Road, Ramna Maroti Temple Road,
+                        Nandanwan
+                      </span>
+                      <span>Nagpur-440009, (MH), India</span>
+                    </div>
+                  </div>
+
+                  <div class="card border-0 mb-2 ">
+                    <div class="card-body border-0">
+                      <h5 class=" text-center text-primary  ">Branch Office</h5>
+                      <h6 class="card-title">Branch 2</h6>
+                      <span>PHP Professional Software T&D Inc.</span>
+                      <span>Near Bata Showroom, Kasavanahalli</span>
+                      <span>In Front of Wipro, Sarjapur Main Road</span>
+                      <span>Bangalore - 560036</span>
+                    </div>
+                  </div>
+
+                  <div class="card border-0 mb-2 ">
+                    <div class="card-body border-0">
+                      <h5 class=" text-center text-primary  ">Contact Details</h5>
+
+                      <p>Mobile No: +91-9535526186 || +91-7219106246 <br>
+
+                        Email: info&#64;rsebizsolutions.com ||
+                        hr&#64;rsebizsolutions.com
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+          <div class="col-md-8 p-0 mt-5">
+
+            <form [formGroup]="contactUsForm" class="card border-0 rounded-0 px-5 py-4">
+              <h2 class="text-primary-subtle fw-medium fs-3 p-3 text-lg-start">
+                Send us a message
+              </h2>
+
+              <!-- User Name -->
+              <div class="mb-3">
+                <mat-form-field class="w-100" appearance="outline">
+                  <mat-label>User Name</mat-label>
+                  <input matInput type="text" formControlName="userName" required />
+                  <mat-error
+                    *ngIf="contactUsForm.get('userName')?.hasError('required')"
+                  >
+                    User Name is required.
+                  </mat-error>
+                </mat-form-field>
+              </div>
+
+              <!-- Email -->
+              <div class="mb-3">
+                <mat-form-field class="w-100" appearance="outline">
+                  <mat-label>Email</mat-label>
+                  <input matInput type="email" formControlName="email" required />
+                  <mat-error *ngIf="contactUsForm.get('email')?.hasError('required')">
+                    Email is required.
+                  </mat-error>
+                  <mat-error *ngIf="contactUsForm.get('email')?.hasError('email')">
+                    Please enter a valid email.
+                  </mat-error>
+                </mat-form-field>
+              </div>
+
+              <!-- Mobile Number -->
+              <div class="mb-3">
+                <mat-form-field class="w-100" appearance="outline">
+                  <mat-label>Mobile No.</mat-label>
+                  <input matInput type="text" formControlName="mobileNo" required />
+                  <mat-error
+                    *ngIf="contactUsForm.get('mobileNo')?.hasError('required')"
+                  >
+                    Mobile number is required.
+                  </mat-error>
+                </mat-form-field>
+              </div>
+
+              <!-- Enquiry Type -->
+              <div class="mb-3">
+                <mat-form-field class="w-100" appearance="outline">
+                  <mat-label>Enquiry</mat-label>
+                  <mat-select formControlName="enquiry" required>
+                    <mat-option value="" disabled>Select</mat-option>
+                    <mat-option value="Course Join">Course Join</mat-option>
+                    <mat-option value="Internship Join">Internship Join</mat-option>
+                    <mat-option value="Course Fees">Course Fees</mat-option>
+                  </mat-select>
+                  <mat-error
+                    *ngIf="contactUsForm.get('enquiry')?.hasError('required')"
+                  >
+                    Please select an enquiry type.
+                  </mat-error>
+                </mat-form-field>
+              </div>
+
+              <!-- Enquiry Details -->
+              <div>
+                <mat-form-field class="w-100" appearance="outline">
+                  <mat-label>Enquiry Details</mat-label>
+                  <textarea
+                    matInput
+                    formControlName="enquiryDetails"
+                    rows="2"
+                    required
+                  ></textarea>
+                  <mat-error
+                    *ngIf="contactUsForm.get('enquiryDetails')?.hasError('required')"
+                  >
+                    Enquiry details are required.
+                  </mat-error>
+                </mat-form-field>
+                <div class="d-flex justify-content-end">
+                  <button
+                    mat-raised-button
+                    color="primary"
+                    class="me-2"
+                    [disabled]="contactUsForm.invalid"
+                    (click)="onSubmit()"
+                  >
+                    Submit
+                  </button>
+                  <button mat-raised-button color="warn" type="reset">Reset</button>
+                </div>
+              </div>
+
+              <!-- Submit and Reset Buttons -->
+            </form>
+          </div>
+        </div>
+        <div class="row p-5">
+          <div class="col-md m-auto">
+
+              <!-- Google Map -->
+
+                <div class="map-container">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4678.128530076339!2d79.12884636437478!3d21.12763868175707!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c7fe90f9d911%3A0xd682c2ed71f89bc8!2sOPEN%20SOURCE%20SOFTWARE%20PROFESSIONALS%20NAGPUR!5e0!3m2!1sen!2sin!4v1747064679165!5m2!1sen!2sin"
+                    width="600"
+                    height="450"
+                    style="border: 0"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                  ></iframe>
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+</div>
+<app-footer></app-footer>
+
+

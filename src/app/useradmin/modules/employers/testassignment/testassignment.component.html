@@ -1,0 +1,188 @@
+<div class="card interview-card">
+  <div class="card-body">
+    <h5 class="card-title p-2 text-primary">Schedule an Interview</h5>
+
+    <form [formGroup]="interviewForm">
+
+<!-- <div class="row">
+  <div class="col-md-6">
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Applicant Name:</mat-label>
+      <input matInput type="text" formControlName="applicantName" />
+    </mat-form-field>
+  </div>
+  <div class="col-md-6">
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Email:</mat-label>
+      <input matInput type="email" formControlName="email" />
+    </mat-form-field>
+  </div>
+</div>
+<div class="row">
+  <div class="col-md-6">
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Interview Location:</mat-label>
+      <input matInput type="text" formControlName="interviewLocation" />
+    </mat-form-field>
+  </div>
+  <div class="col-md-6">
+    <mat-form-field appearance="outline" class="w-100">
+      <mat-label>Interview Date & Time:</mat-label>
+      <input matInput type="datetime-local" formControlName="interviewDateTime" />
+    </mat-form-field>
+  </div>
+</div> -->
+
+
+
+
+
+
+
+
+      <section class="example-section" [formGroup]="interviewForm">
+
+        <div>
+          <mat-checkbox formControlName="personal">Personal Interview</mat-checkbox>
+          <ng-container *ngIf="interviewForm.get('personal')?.value">
+            <div class="row">
+              <div class="col-md">
+                <h6 class="text-primary">Interview Question List</h6>
+                <mat-form-field appearance="outline" class="w-100">
+                  <mat-label>Set Questions</mat-label>
+                  <mat-select formControlName="accessibleQuestions" multiple>
+                    <mat-option value='Tell me about yourself'>1. Tell me about yourself.</mat-option>
+                    <mat-option value="What are some of your strengths and weaknesses?">2. What are some of your strengths and weaknesses?</mat-option>
+                    <mat-option value="Can you describe yourself in three to five words?">3. Can you describe yourself in three to five words?</mat-option>
+                    <mat-option value="Why did you leave your last job?">4. Why did you leave your last job?</mat-option>
+                    <mat-option value="What kind of compensation are you looking for?">5. What kind of compensation are you looking for?</mat-option>
+                    <mat-option value=" Do you work better alone or as part of a team?">6. Do you work better alone or as part of a team?</mat-option>
+                    <mat-option value="Where do you see yourself in five years?">7. Where do you see yourself in five years?</mat-option>
+                    <mat-option value="If you were an animal, which one would you want to be?">8. If you were an animal, which one would you want to be?</mat-option>
+                    <mat-option value=" How do you handle stressful situations?">9. How do you handle stressful situations?</mat-option>
+                    <mat-option value="Do you have any questions for me?">10. Do you have any questions for me?</mat-option>
+                  </mat-select>
+                </mat-form-field>
+
+              </div>
+            </div>
+          </ng-container>
+        </div>
+        <div>
+          <mat-checkbox formControlName="technical">Technical Interview</mat-checkbox>
+          <ng-container *ngIf="interviewForm.get('technical')?.value">
+            <div class="row">
+              <div class="col-md">
+                <mat-radio-group aria-label="Select an option" formControlName="technicalFormat">
+                  <mat-radio-button value="objective">Objective</mat-radio-button>
+                  <mat-radio-button value="descriptive">Descriptive</mat-radio-button>
+                </mat-radio-group>
+                <ng-container *ngIf="interviewForm.get('technicalFormat')?.value === 'objective'">
+                  <div formArrayName="objectiveQuestions">
+                    <div *ngFor="let question of objectiveQuestions.controls; let i = index" [formGroupName]="i">
+                      <mat-form-field appearance="outline" class="w-100">
+                        <mat-label>Question {{ i + 1 }}</mat-label>
+                        <input matInput type="text" formControlName="question" />
+                      </mat-form-field>
+                      <div formArrayName="options">
+                        <div *ngFor="let option of getOptions(i).controls; let j = index" [formGroupName]="j">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Option {{ j + 1 }}</mat-label>
+                            <input matInput type="text" formControlName="optionText" />
+                          </mat-form-field>
+                          <mat-checkbox formControlName="isCorrect">Correct</mat-checkbox>
+                        </div>
+                      </div>
+                      <button type="button" mat-fab class="optionbtn" (click)="addOption(i)"> <mat-icon>add</mat-icon></button>
+                    </div>
+                  </div>
+                  <button type="button" mat-button (click)="addQuestion()"><mat-icon>add</mat-icon> Question</button>
+                </ng-container>
+                <ng-container *ngIf="interviewForm.get('technicalFormat')?.value === 'descriptive'">
+                  <div formArrayName="descriptiveQuestions">
+                    <div *ngFor="let question of descriptiveQuestions.controls; let i = index" [formGroupName]="i">
+                      <mat-form-field appearance="outline" class="w-100">
+                        <mat-label>Descriptive Question {{ i + 1 }}</mat-label>
+                        <textarea matInput formControlName="question"></textarea>
+                      </mat-form-field>
+                    </div>
+                  </div>
+                  <button type="button" mat-button  (click)="addDescriptiveQuestion()"><mat-icon>add</mat-icon> Question</button>
+                </ng-container>
+              </div>
+            </div>
+          </ng-container>
+        </div>
+        <div>
+          <mat-checkbox formControlName="practical">Practical Interview</mat-checkbox>
+          <ng-container *ngIf="interviewForm.get('practical')?.value">
+            <div class="row">
+              <div class="col-md">
+                <div formArrayName="practicalQuestions">
+                  <div *ngFor="let question of practicalQuestions.controls; let i = index" [formGroupName]="i">
+                    <mat-form-field appearance="outline" class="w-100">
+                      <mat-label>Practical Question {{ i + 1 }}</mat-label>
+                      <textarea matInput formControlName="question"></textarea>
+                    </mat-form-field>
+                  </div>
+                </div>
+                <button type="button" mat-button (click)="addPracticalQuestion()"><mat-icon>add</mat-icon> Question</button>
+              </div>
+            </div>
+          </ng-container>
+        </div>
+
+          <div>
+            <mat-checkbox formControlName="hr">HR Interview</mat-checkbox>
+            <ng-container *ngIf="interviewForm.get('hr')?.value">
+              <div class="row">
+                <div class="col-md">
+                  <div formArrayName="hrQuestions">
+                    <div *ngFor="let question of hrQuestions.controls; let i = index" [formGroupName]="i">
+                      <mat-form-field appearance="outline" class="w-100">
+                        <mat-label>HR Question {{ i + 1 }}</mat-label>
+                        <mat-select formControlName="question" >
+                          <mat-option value="Tell me about yourself.">Tell me about yourself.</mat-option>
+                          <mat-option value="What are your strengths?">What are your strengths?</mat-option>
+                          <mat-option value="What are your weaknesses?">What are your weaknesses?</mat-option>
+                          <mat-option value="Why do you want to work here?">Why do you want to work here?</mat-option>
+                          <mat-option value="Why should we hire you?">Why should we hire you?</mat-option>
+                          <mat-option value="Where do you see yourself in five years?">Where do you see yourself in five years?</mat-option>
+                          <mat-option value="How do you handle stress and pressure?">How do you handle stress and pressure?</mat-option>
+                          <mat-option value="Tell me about a time you failed.">Tell me about a time you failed.</mat-option>
+                          <mat-option value="How do you handle criticism?">How do you handle criticism?</mat-option>
+                          <mat-option value="Tell me about a time you had to resolve a conflict.">Tell me about a time you had to resolve a conflict.</mat-option>
+                          <mat-option value="Describe a time you had to work with a difficult colleague.">Describe a time you had to work with a difficult colleague.</mat-option>
+                          <mat-option value="What do you know about our company?">What do you know about our company?</mat-option>
+                          <mat-option value="What are your salary expectations?">What are your salary expectations?</mat-option>
+                          <mat-option value="Are you willing to relocate or travel?">Are you willing to relocate or travel?</mat-option>
+                          <mat-option value="What are your career goals?">What are your career goals?</mat-option>
+                        </mat-select>
+                      </mat-form-field>
+                    </div>
+                  </div>
+                  <button type="button"  mat-button (click)="addHrQuestion()"><mat-icon >add</mat-icon> Question</button>
+                </div>
+              </div>
+            </ng-container>
+          </div>
+
+
+
+      </section>
+
+
+      <div class="text-center">
+
+        @if (!interviewForm.valid) {
+
+          <button mat-raised-button  class="w-25 text-white" [disabled]="!interviewForm.valid" (click)="takeInterview()">Take Interview</button>
+        }@else  {
+          <button mat-raised-button  class="w-25 text-white" [disabled]="!interviewForm.valid" (click)="takeInterview()">START</button>
+
+        }
+      </div>
+
+    </form>
+  </div>
+</div>

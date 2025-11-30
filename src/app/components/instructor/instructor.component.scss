@@ -1,0 +1,65 @@
+
+.instructor-card {
+  // background-color: #4ed17c;\
+  background-image: url('/assets/image/leader2.png');
+  object-fit: cover;
+  background-size: 100%;
+  background-repeat: no-repeat;
+
+
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+  width: 100%;
+  margin: 20px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+.instructor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(93, 111, 97, 0.595);
+}
+
+.instructor-photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.instructor-name {
+  font-size: 1.5em;
+  margin: 10px 0 5px;
+}
+
+.instructor-title {
+  color: #888;
+  font-size: 1em;
+  margin-bottom: 15px;
+}
+
+.instructor-bio {
+  font-size: 0.95em;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.instructor-socials a {
+  margin: 0 10px;
+  color: #333;
+  font-size: 1.2em;
+  transition: color 0.3s;
+}
+
+.instructor-socials a:hover {
+  color: #0077b5; /* LinkedIn Blue as an example */
+}
+@media (max-width: 600px) {
+  .instructor-card {
+    width: 90%;
+    padding: 15px;
+  }
+}

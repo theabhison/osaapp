@@ -1,0 +1,53 @@
+.course-card {
+  -webkit-transition: -webkit-transform 0.3s ease, -webkit-box-shadow 0.3s ease;
+  transition: -webkit-transform 0.3s ease, -webkit-box-shadow 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, -webkit-transform 0.3s ease, -webkit-box-shadow 0.3s ease;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.course-card:hover {
+  -webkit-transform: translateY(-5px);
+          transform: translateY(-5px);
+  -webkit-box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+          box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.course-card .course-image {
+  height: 200px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.course-card .course-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin: 10px 0;
+}
+
+.course-card .price {
+  background-color: #f05d6c;
+  letter-spacing: 1px;
+}
+
+.course-card .price-container .original-price {
+  font-size: 0.9rem;
+}
+
+.course-card .price-container .discount-price {
+  font-size: 1.2rem;
+}
+
+.course-card .price-container .course-duration {
+  font-size: 0.8rem;
+  padding: 2px 8px;
+}
+
+.course-card .add-to-cart {
+  width: 40px;
+  height: 40px;
+}
+/*# sourceMappingURL=professionalcourse.component.css.map */

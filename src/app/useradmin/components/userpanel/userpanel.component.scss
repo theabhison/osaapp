@@ -1,0 +1,417 @@
+/* User Panel Card */
+.user-panel-card {
+  width: 100%;
+  max-width: 100%; /* Adjust as needed */
+  margin: 20px auto; /* Center the card */
+  border-radius: 8px;
+  // box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden; /* To contain potential child overflows */
+}
+
+
+
+.mat-card-header {
+  padding: 16px;
+  border-bottom: 1px solid #eee;
+  background-color: white !important;
+}
+
+.mat-card-title {
+  margin-bottom: 0;
+}
+
+.mat-headline {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.mat-card-content {
+  padding: 16px;
+}
+::ng-deep.mat-mdc-card-header{
+
+  background-color: white !important;
+}
+
+::ng-deep.mat-mdc-card-content{
+
+  background-color: white !important;
+}
+
+/* User Panel Container */
+.user-panel-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Login Section */
+.login-section {
+  text-align: center;
+}
+
+.login-section h3.mat-title {
+  margin-bottom: 8px;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #555;
+}
+
+.login-section p.mat-body-1 {
+  color: #777;
+  margin-bottom: 16px;
+}
+
+.login-table-container {
+  width: 100%;
+  overflow-x: auto; /* For horizontal scrolling if needed */
+}
+
+.login-table {
+  width: 100%;
+}
+
+.login-table th.mat-header-cell {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #555;
+  padding: 10px;
+  text-align: left;
+}
+
+.login-table td.mat-cell {
+  padding: 8px 10px;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.login-table .mat-body-2 {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.login-radio-group {
+  display: flex;
+  align-items: center;
+}
+
+.login-radio-group .mat-radio-button {
+  margin-right: 16px;
+}
+
+.login-radio-group .mat-radio-button .mat-radio-label {
+  display: flex;
+  align-items: center;
+}
+
+.login-radio-group .mat-radio-button .mat-radio-label .mat-body-2 {
+  margin-left: 8px;
+}
+
+/* Logged In Section */
+.logged-in-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.logged-in-section .card {
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  padding: 16px;
+  text-align: center;
+}
+
+.logged-in-section .card h3.mat-title {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.logged-in-section .card p.mat-body-1 {
+  color: #555;
+  margin-bottom: 0;
+}
+
+.user-email {
+  font-weight: bold;
+  color: #4caf50; /* Example success color */
+}
+
+/* Admin Controls */
+.admin-controls {
+  background-color: white;
+  padding: 16px;
+  border-radius: 4px;
+  // border: 1px solid #eee;
+}
+
+.admin-controls h2.mat-headline {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.button-container {
+  align-items: center;
+}
+
+.admin-button {
+  min-width: 100px;
+  margin-left: 10px;
+}
+
+.admin-button mat-icon {
+  margin-right: 8px;
+}
+
+.admin-table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 16px;
+}
+.admin-table-container::-webkit-scrollbar {
+ display: none;
+}
+.admin-table {
+  width: 100%;
+}
+
+.admin-table th.mat-header-cell {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #555;
+  padding: 10px;
+  text-align: left;
+}
+
+.admin-table td.mat-cell {
+  padding: 8px 10px;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.admin-table .mat-body-2 {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.status-indicator {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.status-indicator.active {
+  background-color: #e8f5e9; /* Light green */
+  color: #4caf50; /* Green */
+}
+
+.status-indicator:not(.active) {
+  background-color: #ffebee; /* Light red */
+  color: #f44336; /* Red */
+}
+
+.admin-radios {
+  display: flex;
+  align-items: center;
+}
+
+.admin-radios .mat-radio-button {
+  margin-right: 12px;
+}
+
+.admin-radios .mat-radio-button .mat-radio-label {
+  display: flex;
+  align-items: center;
+}
+
+.admin-radios .mat-radio-button .mat-radio-label .mat-body-2 {
+  margin-left: 6px;
+}
+
+.action-checkbox {
+  margin: 0;
+}
+
+.admin-actions {
+  margin-top: 16px;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+}
+
+.action-button {
+  min-width: 100px;
+}
+
+.activate-button .mat-icon {
+  color: #4caf50;
+  margin-right: 6px;
+}
+
+.deactivate-button .mat-icon {
+  color: #ff9800;
+  margin-right: 6px;
+}
+
+.delete-button .mat-icon {
+  color: #f44336;
+  margin-right: 6px;
+}
+
+.user-status-summary {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  color: #777;
+}
+
+.user-status-summary span {
+  margin-right: 10px;
+}
+
+.user-status-summary .separator {
+  margin: 0 10px;
+}
+
+.active-count, .inactive-count {
+  font-weight: bold;
+  color: #333;
+}
+
+/* User Profile */
+.user-profile {
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  padding: 16px;
+}
+
+.user-profile h3.mat-title {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.user-profile mat-list {
+  margin-bottom: 16px;
+}
+
+.user-profile mat-list-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.user-profile mat-list-item:last-child {
+  border-bottom: none;
+}
+
+.user-profile mat-list-item .mat-list-item-title {
+  font-size: 0.9rem;
+  color: #555;
+  margin-right: 16px;
+}
+
+.user-profile mat-list-item .mat-list-item-line {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.user-profile .button-container {
+  display: flex;
+  gap: 10px;
+}
+
+.profile-button {
+  min-width: 100px;
+}
+
+.profile-button mat-icon {
+  margin-right: 8px;
+}
+
+.remove-button mat-icon {
+  color: #ff9800;
+}
+
+.check-admin-button mat-icon {
+  color: #673ab7; /* Example purple */
+}
+
+/* Selected User Details */
+.selected-user-details {
+  background-color: #f9f9f9;
+  padding: 16px;
+  border-radius: 4px;
+  border: 1px solid #eee;
+}
+
+.selected-user-details h3.mat-title {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.selected-user-details .detail-card {
+  box-shadow: none;
+  border: none;
+  background-color: transparent;
+}
+
+.selected-user-details mat-list-item {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.selected-user-details mat-list-item:last-child {
+  border-bottom: none;
+}
+
+.selected-user-details mat-list-item .mat-list-item-title {
+  font-size: 0.9rem;
+  color: #555;
+  margin-right: 16px;
+}
+
+.selected-user-details mat-list-item .mat-list-item-line {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.status-radio-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.status-radio-button {
+  margin: 0;
+}
+
+.active-status .mat-radio-label {
+  color: #4caf50;
+}
+
+.inactive-status .mat-radio-label {
+  color: #f44336;
+}
+
+
+button {
+  border-radius: 5px;
+}
+
+.profile{
+  background-color: rgba(128, 0, 128, 0.618) !important;
+  color:black;
+}

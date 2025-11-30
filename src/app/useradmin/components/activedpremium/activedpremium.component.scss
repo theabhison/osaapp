@@ -1,0 +1,69 @@
+.showsidebar{
+  position: absolute;
+  top: 20px;
+  height: 100vh;
+
+
+
+}
+button.btn,
+button[mat-button] {
+  transition: all 0.3s ease;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  width: auto;
+  background-color: rgba(0, 255, 21, 0.23);
+}
+button.btn,
+button[mat-button].Scheduled {
+  transition: all 0.3s ease;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  width: auto;
+
+  background-color: rgba(0, 81, 255, 0.23);
+}
+
+.sidebar{
+  height: 100vh;
+  position: relative;
+  background-color: red;
+  overflow: scroll;
+}
+.sidebar::-webkit-scrollbar{
+  display: none;
+}
+
+::ng-deep.mdc-dialog__surface::-webkit-scrollbar{
+  display: none !important;
+}
+
+.bgchange:hover{
+  background-color: rgba(60, 69, 72, 0.958);
+  color: white;
+}
+.bgchange{
+  background-color: rgba(0, 0, 255, 0.129);
+  color: black;
+}
+
+.bgchange1:hover{
+  background-color: white !important;
+  border: 1px solid blue;
+  color: blue;
+  cursor: pointer;
+}
+a{
+  font-size: 12px;
+
+}
+[mat-fab]{
+  background-color: rgb(6, 6, 91);
+  font-size: 10px;
+  height: 40px;
+  color: white;
+}
+
+[mat-button]{
+  background-color: white !important;
+}

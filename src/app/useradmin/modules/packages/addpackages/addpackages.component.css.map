@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,cAAc,CAAA;EACZ,KAAK,EAAE,IAAI;CACZ",
+    "sources": [
+        "addpackages.component.scss"
+    ],
+    "names": [],
+    "file": "addpackages.component.css"
+}

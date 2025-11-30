@@ -1,0 +1,48 @@
+.interview-card {
+  // max-width: 500px; /* Adjust as needed */
+  // margin: 20px auto; /* Center the card */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional shadow */
+  height: 85vh;
+  overflow: scroll;
+}
+.interview-card::-webkit-scrollbar{
+  display: none;
+}
+button{
+  // background-color: rgb(43, 43, 226);
+  width: auto;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  // color: white;
+  margin-bottom: 5px;
+}
+
+.optionbtn{
+  background-color: rgb(43, 67, 226);
+  width: auto;
+  height: 30px !important;
+  border: none;
+  padding: 5px;
+  border-radius: 10px;
+  color: white;
+  margin-bottom: 5px;
+  font-size: 10px;
+}
+
+
+[mat-raised-button]{
+  border-radius: 5px;
+  background-color: rgba(11, 11, 96, 0.834) !important;
+}
+[ mat-fab]{
+  background-color: black;
+  color: white;
+  width: 30px;
+  height: 30px;
+
+}
+mat-icon{
+  font-size: 20px;
+}
+

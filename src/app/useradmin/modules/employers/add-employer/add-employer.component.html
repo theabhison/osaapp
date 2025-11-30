@@ -1,0 +1,238 @@
+
+<table  class="mat-elevation-z8  mt-4 m-auto">
+
+
+  <ng-container >
+    <div class=" container p-2  m-auto">
+      <div class="row  px-2 m-auto">
+        <div class="col-md col-sm  p-0">
+
+
+          <div class="innerFrm">
+
+            <div class="row mt-2  empCard">
+              <div class="d-flex  mb-4   ">
+                <mat-icon class="text-primary ">note_add</mat-icon>
+                <h4>Employer Registration</h4>
+              </div>
+              <div class="col-lg-11 col-sm m-auto frmCard">
+                <form [formGroup]="empolyerFrm">
+                  <div class="row">
+                    <div class="col-lg px-1 py-1">
+                      <mat-form-field appearance="outline">
+                        <mat-label
+                          >Employer name <span class="text-danger"></span
+                        ></mat-label>
+                        <input matInput formControlName="employername" />
+                        <mat-error>Employer name is required...</mat-error>
+                      </mat-form-field>
+                    </div>
+
+                    <div class="col-lg px-1 py-1">
+                      <mat-form-field appearance="outline">
+                        <mat-label
+                          >Email <span class="text-danger"></span
+                        ></mat-label>
+                        <input
+                          matInput
+                          placeholder="abc@gmail.com"
+                          formControlName="email"
+                        />
+
+                        <mat-error>Email is required...</mat-error>
+                      </mat-form-field>
+                    </div>
+
+                    <div class="col-lg px-1 py-1">
+                      <mat-form-field appearance="outline">
+                        <mat-label
+                          >Password <span class="text-danger"> </span
+                        ></mat-label>
+                        <input
+                          matInput
+                          type="password"
+                          placeholder="password"
+                          formControlName="password"
+                        />
+                        <mat-error>password is required...</mat-error>
+                      </mat-form-field>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-lg  px-1 py-1">
+                      <mat-form-field appearance="outline">
+                        <mat-label
+                          >Confirm Password <span class="text-danger"> </span
+                        ></mat-label>
+                        <input
+                          matInput
+                          type="password"
+                          placeholder="confirm password "
+                          formControlName="confirmpassword"
+                        />
+                        <mat-error>Confrim password...</mat-error>
+                      </mat-form-field>
+                    </div>
+                    <div class=" col-lg px-1 py-1">
+                      <mat-form-field appearance="outline">
+                        <mat-label> Industry Type</mat-label>
+                        <mat-select
+                          placeholder="Selected industry type"
+                          formControlName="industryType"
+                        >
+                          @for (i of options; track i) {
+                          <mat-option [value]="i.name">{{ i.name }}</mat-option>
+                          }
+                        </mat-select>
+                        <mat-error></mat-error>
+                      </mat-form-field>
+                    </div>
+
+                    <div class=" col-lg px-1 py-1">
+                      <mat-form-field appearance="outline">
+                        <mat-label> Company Type</mat-label>
+                        <mat-select
+                          placeholder="Selected company type"
+                          formControlName="companyType"
+                        >
+                          @for (i of companies; track i) {
+                          <mat-option [value]="i.name">{{ i.name }}</mat-option>
+                          }
+                        </mat-select>
+                      </mat-form-field>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-lg  px-1 py-1">
+                      <mat-form-field appearance="outline">
+                        <mat-label
+                          >Pin Code <span class="text-danger"> </span
+                        ></mat-label>
+                        <input matInput placeholder="" formControlName="pinCode" />
+                        <mat-error>pin code is not valid...</mat-error>
+                      </mat-form-field>
+                    </div>
+                    <div class=" col-lg  px-1 py-1">
+
+
+                      <mat-form-field appearance="outline">
+                        <mat-label> Country</mat-label>
+                        <mat-select
+                          placeholder="Selected "
+                          formControlName="country"
+                        >
+                          @for (i of countries; track i) {
+                          <mat-option [value]="i.name">{{ i.name }}</mat-option>
+                          }
+                        </mat-select>
+                      </mat-form-field>
+                    </div>
+
+                    <div class=" col-lg  px-1 py-1">
+                      <mat-form-field appearance="outline">
+                        <mat-label
+                          >State <span class="text-danger"> </span
+                        ></mat-label>
+                        <input matInput placeholder="" formControlName="state" />
+                      </mat-form-field>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-lg   px-1 py-1">
+                      <mat-form-field appearance="outline">
+                        <mat-label
+                          >City <span class="text-danger"> </span
+                        ></mat-label>
+                        <input matInput placeholder="" formControlName="city" />
+                        <mat-error>City is required...</mat-error>
+                      </mat-form-field>
+                    </div>
+                    <div class="col-lg  px-1 py-1">
+                      <mat-form-field appearance="outline">
+                        <mat-label
+                          >Contact No. <span class="text-danger"> </span
+                        ></mat-label>
+                        <input
+                          matInput
+                          placeholder=""
+                          formControlName="contactNumber"
+                        />
+                        <mat-error>phone no is required...</mat-error>
+                      </mat-form-field>
+                    </div>
+                    <div class="col-lg  px-1 py-1">
+                      <mat-form-field appearance="outline">
+                        <mat-label
+                          >Contact Person <span class="text-danger"> </span
+                        ></mat-label>
+                        <input
+                          matInput
+                          placeholder=""
+                          formControlName="contactPerson"
+                        />
+                      </mat-form-field>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-lg px-1 py-1">
+                      <mat-form-field appearance="outline">
+                        <mat-label
+                          >Address <span class="text-danger"> </span
+                        ></mat-label>
+                        <textarea
+                          matInput
+                          placeholder="Enter Address.."
+                          formControlName="address"
+                        ></textarea>
+                      </mat-form-field>
+                    </div>
+                  </div>
+                  <!--  -->
+                  <div class="row ">
+                    <div class="col-lg">
+                      <mat-checkbox
+                        formControlName="termsAndConditions"
+                        color="primary"
+                        class="fs-6"
+                      >
+                       <p id="agree"> I agree to the terms and conditions</p>
+                      </mat-checkbox>
+                      <mat-error
+                        *ngIf="
+                          empolyerFrm.controls['termsAndConditions'].hasError(
+                            'required'
+                          ) && empolyerFrm.controls['termsAndConditions'].touched
+                        "
+                      >
+                        You must agree to the terms and conditions.
+                      </mat-error>
+                    </div>
+                    <div class="col-lg d-flex justify-content-end p-2">
+                      <button
+                        mat-flat-button
+                        (click)="addEmployer()"
+                        [disabled]="!empolyerFrm.valid"
+
+                      >
+                        <mat-icon >send</mat-icon> submit
+                      </button>
+                      <!-- <button class="btn btn-secondary" >Reset</button> -->
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </ng-container>
+
+
+
+
+</table>

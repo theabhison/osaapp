@@ -1,0 +1,19 @@
+
+
+<div class="container ">
+
+  <div class="row">
+    <div class="col-md-10 m-auto ">
+      <div class="industry-card">
+        <h2 class="text-center text-seconday ">Select your industry. Discover our impact.</h2>
+        <div class="industry-grid mb-2" >
+          <div *ngFor="let item of industryArray;let i=index" class="industry-item" (click)="checkIndustry(item)"><i class="{{item.icon}}"></i> {{item.industry}}</div>
+
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+
+</div>

@@ -1,0 +1,92 @@
+<!-- courses.component.html -->
+<div class="row mt-5">
+  <div class="container-fluid mt-4">
+    <div class="container mt-xxl-5">
+
+    </div>
+    <div class="col-12 text-center mb-4">
+      <h2 class="fw-semibold text-primary-emphasis p-2 rounded">
+        <i class="fas fa-laptop me-2 text-warning"></i>
+        Explore Our Best Courses
+      </h2>
+      <p class="text-muted lead">
+          <i class="fas fa-laptop me-2 text-success"></i>
+          Unlock your potential with our curated selection of top-rated courses
+      </p>
+    </div>
+
+    <div class="container">
+      <ul class="nav justify-content-center custom-list">
+        <li class="nav-item p-2 border me-2">
+          <a class="nav-link custom-link" routerLink="/courses/allcourses" routerLinkActive="active-link"> Course</a>
+        </li>
+
+        <li class="nav-item p-2 border me-2">
+          <a class="nav-link custom-link" routerLink="/software-courses/professional-course" routerLinkActive="active-link">Professional Course</a>
+        </li>
+        <li class="nav-item p-2 border me-2">
+          <a class="nav-link custom-link" routerLink="/software-courses/crash-course" routerLinkActive="active-link">Crash Course</a>
+        </li>
+      </ul>
+    </div>
+
+
+  </div>
+</div>
+
+<div class="row p-2 m-2 mt-5">
+
+  <h2 class="text-center  text-primary">What would you like to learn?</h2>
+  <!-- Course Cards -->
+  <div class="row justify-content-center py-4">
+    <div *ngFor="let course of coursesData" class="card">
+      <mat-card class="course-card h-100  transition-effect">
+        <img
+          mat-card-image
+          src='/assets/image/Angular.webp'
+          [alt]="course.courseName"
+          class="course-image"
+        />
+
+        <mat-card-header>
+          <mat-card-title class="course-title">
+            {{ course.courseName }}
+          </mat-card-title>
+        </mat-card-header>
+
+        <mat-card-content class="p-3">
+          <div class="price-container d-flex justify-content-between align-items-center">
+            <div>
+              <span class="original-price price text-decoration-line-through me-2 fs-5 fw-medium p-2 text-light">
+                {{ course.coursePrice | currency:'INR':'symbol':'1.0-0' }}
+              </span>
+              <span class="discount-price text-success fw-bold fs-5">
+                {{ course.courseDiscount | currency:'INR':'symbol':'1.0-0' }}/-
+              </span>
+            </div>
+            <span class="course-duration badge bg-info-subtle text-dark">
+              {{ course.courseDuration || 'NA' }}
+            </span>
+          </div>
+
+          <p class="text-muted mb-1 mt-2">Type: {{ course.courseTypeId }}</p>
+          <p class="text-muted mb-2">Sub Type: {{ course.courseSubTypeId }}</p>
+          <p class="text-muted small">Updated: {{ course.lastUpdated | date:'mediumDate' }}</p>
+        </mat-card-content>
+
+        <mat-card-actions class="p-3 pt-0 d-flex justify-content-between">
+          <button
+            mat-stroked-button
+            color="accent"
+            [routerLink]="['/courses-details', course.id]">
+            Learn More..
+          </button>
+
+          <button mat-fab color="accent" class="add-to-cart">
+            <mat-icon>shopping_cart</mat-icon>
+          </button>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+  </div>
+</div>

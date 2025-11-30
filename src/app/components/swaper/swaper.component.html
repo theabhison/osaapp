@@ -1,0 +1,13 @@
+<div class="slider-area">
+  <h2>Our Clients</h2>
+  <div class="slider-wrapper">
+    <div class="slider-track">
+      <div class="slider-items d-flex justify-content-evenly align-items-center ">
+        <img *ngFor="let partner of doubledPartners"
+             [src]="partner"
+             alt="Partner Logo"
+             class="partner-logo img-fluid mx-3">
+      </div>
+    </div>
+  </div>
+</div>

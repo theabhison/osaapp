@@ -1,0 +1,31 @@
+<form [formGroup]="notificationForm" (ngSubmit)="sendNotification()">
+  <label>Title</label>
+  <input type="text" formControlName="title" />
+
+  <label>Message</label>
+  <textarea formControlName="message"></textarea>
+
+  <label>Expiry Date</label>
+  <input type="date" formControlName="expiry" />
+
+  <button type="submit" [disabled]="notificationForm.invalid">Send</button>
+</form>
+
+
+<hr>
+<div class="container">
+  <div class="row">
+    <div class="col-md-6 m-auto">
+      <div *ngIf="show" class="early-bird-banner mt-5 d-flex align-items-center justify-content-center">
+
+        <h3>{{ title }}</h3>
+        <p>{{ message }}</p>
+        <small *ngIf="daysLeft > 0">
+          Offer expires in {{ daysLeft }} day{{ daysLeft > 1 ? 's' : '' }}!
+        </small>
+        <button mat-button class="text-dark" (click)="cancelOffer()"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+    </div>
+  </div>
+</div>
+

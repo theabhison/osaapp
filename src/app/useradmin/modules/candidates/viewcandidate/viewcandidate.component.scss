@@ -1,0 +1,98 @@
+/* ✅ Success Message */
+.alert-success {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #c8e6c9;
+  border-radius: 6px;
+  font-weight: 500;
+  padding: 12px 20px;
+}
+
+/* ✅ Warning Confirmation Box */
+.alert-warning {
+  background-color: #fff8e1;
+  color: #f57c00;
+  border: 1px solid #ffe082;
+  border-radius: 6px;
+  font-weight: 500;
+  padding: 12px 20px;
+}
+
+/* ✅ Title */
+h2.text-center {
+  color: #3f51b5;
+  font-weight: 600;
+}
+
+/* ✅ Button Styling */
+button[mat-button],
+button[mat-stroked-button] {
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: 6px;
+}
+
+/* ✅ Mat Form Field Customization */
+mat-form-field {
+  font-size: 14px;
+}
+
+.mat-form-field-appearance-outline .mat-form-field-outline {
+  border-color: #cfd8dc;
+}
+
+.mat-form-field.mat-focused .mat-form-field-outline-thick {
+  color: #3f51b5;
+  border-color: #3f51b5;
+}
+
+/* ✅ Table Styling */
+.table {
+  font-size: 14px;
+  border-radius: 6px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.table th {
+  background-color: #f5f5f5;
+  color: #3f51b5;
+  font-weight: 600;
+}
+
+.table td,
+.table th {
+  vertical-align: middle !important;
+  text-align: center;
+}
+
+/* ✅ Action Button Row */
+.d-flex.justify-content-center.gap-2 {
+  gap: 8px;
+}
+
+/* ✅ Icon Coloring */
+mat-icon.text-primary {
+  color: #3f51b5;
+}
+
+mat-icon.text-danger {
+  color: #f44336;
+}
+
+/* ✅ Responsive Fixes */
+@media (max-width: 768px) {
+  .row > div {
+    margin-bottom: 1rem;
+  }
+
+  .table-responsive {
+    overflow-x: auto;
+  }
+
+  button[mat-button],
+  button[mat-stroked-button] {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+}

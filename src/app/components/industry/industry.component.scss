@@ -1,0 +1,39 @@
+.industry-card {
+  background-color: white;
+
+
+  padding: 30px;
+  border-radius: 12px;
+ width: 100%;
+  // margin: 40px auto;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.industry-card h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+
+}
+
+.industry-grid {
+  display: grid;
+  // background-color: blue;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.industry-item {
+  background-color: white;
+
+  padding: 22px 26px;
+  border: 2px solid rgba(0, 0, 0, 0.092);
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.industry-item:hover {
+  background-color: #00ff771d;
+  // color: white;
+
+  cursor: pointer;
+}

@@ -1,0 +1,167 @@
+
+::ng-deep body{
+  background-color: white;
+
+}
+
+div.container-fuild {
+    // background: linear-gradient(140deg, rgba(3, 94, 139, .93), rgba(0, 203, 169, .73), rgba(0, 225, 80, .04)), linear-gradient(72deg, transparent, rgba(0, 225, 117, .64));
+    background-color: transparent;
+
+  height: 100vh;
+  // position: fixed;
+}
+.inside{
+  position: absolute;
+  // width: 100%;
+  height: 100vh;
+  background-color: transparent;
+
+}
+p{
+  font-size: 15px !important;
+  font-weight: 100;
+  span {
+    font-weight: 400;
+}
+}
+.hoverspan{
+
+  font-size: 15px;
+  color: #0f100f;
+  margin-top: 10px;
+  font-weight: 600;
+  animation: fadeInUp 1s ease-in;
+  transition: transform 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+
+}
+.hoverspan:hover{
+  transform: scale(1.1);
+  color: #11820d;
+}
+h1{
+  position: absolute;
+  top: 0;
+  left: 20%;
+  font-size: 40px;
+  font-weight: 800;
+  color: black;
+
+}
+
+
+.text{
+
+  font-size: 70px;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 70px;
+
+  background: linear-gradient(135deg, rgb(10, 248, 54) 0%, rgb(23, 23, 23) 25%, rgb(39, 239, 4) 50%, rgb(17, 17, 16) 75%,rgb(9, 236, 36)100%);
+  background-size: 400%;
+ background-clip: text;
+ -webkit-background-clip: text;
+ -webkit-text-fill-color: transparent;
+  animation: ani 10s linear infinite;
+
+}
+
+@keyframes ani {
+  100%{
+    background-position: 400%;
+  }
+
+}
+img{
+  // border: 2px solid red;
+  border-radius: 50%;
+
+
+}
+
+[mat-button]{
+  border-radius: 5px;
+ padding: 10px;
+ height: 45px;
+ width: 180px;
+}
+.hirebtn{
+  background-color: black;
+  color: white;
+
+}
+.hirebtn:hover{
+  background-color: rgb(6, 246, 6);
+  color: black;
+}
+.explore:hover{
+  background-color: rgb(6, 246, 6);
+  color: black;
+  border: none;
+
+}
+.explore{
+  border: 1px solid rgb(18, 19, 18);
+  color: black;
+}
+.call-icon {
+  color: #28a745;
+  font-size: 24px;
+  margin-right: 10px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.call-icon:hover {
+  transform: scale(1.2);
+  color: #1e7e34;
+}
+.slider-area {
+
+
+  // background: white;
+  text-align: center;
+}
+.slider-items{
+  // background-color: blue !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  color: black;
+}
+
+.slider-wrapper {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.slider-track {
+  display: flex;
+  width: calc(200%); /* Adjust based on the number of duplicated items */
+  animation: scroll 30s linear infinite;
+  h1{
+    font-size: 18px;
+  }
+}
+
+
+
+
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.container{
+  position: absolute !important;
+  top: 30%;
+
+}

@@ -1,0 +1,28 @@
+<div class="container">
+  <div class="input-group mb-3">
+    <input
+      type="file"
+      accept="image/*"
+      class="form-control"
+      (change)="onFileChange($event)"
+    />
+  </div>
+
+  <div class="input-group mb-3">
+    <input
+      type="text"
+      [(ngModel)]="imageUrl"
+      class="form-control"
+      placeholder="Enter image URL here"
+    />
+    <button mat-raised-button color="primary" (click)="onUrlChange()">Add Image</button>
+  </div>
+
+  <div class="image-gallery">
+    <div class="card" *ngFor="let image of images">
+      <div class="card-body">
+        <img [src]="image.image" alt="Stored Image" class="card-img-top" />
+      </div>
+    </div>
+  </div>
+</div>

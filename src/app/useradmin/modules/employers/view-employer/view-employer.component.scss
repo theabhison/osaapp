@@ -1,0 +1,212 @@
+/* Style for ngx-ui-loader with colorful background overlay */
+ngx-ui-loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #8E2DE2, #4A00E0); /* Gradient background */
+  opacity: 0.8; /* Slight transparency */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+ngx-ui-loader .ngx-ui-loader-wrapper {
+  background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent white loader background */
+  padding: 20px;
+  border-radius: 8px;
+}
+
+ngx-ui-loader .ngx-ui-loader-message {
+  color: #333; /* Darker text */
+  margin-top: 10px;
+}
+
+/* Style for the container-fluid */
+.container-fluid {
+  padding: 20px;
+  background-color: #f8f9fa; /* Light grey background for the page */
+}
+
+/* Style for the heading */
+.container-fluid h2 {
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #343a40; /* Darker heading text */
+}
+
+/* Style for the buttons */
+.container-fluid button {
+  margin-right: 5px;
+}
+
+/* Style for the search input */
+.container-fluid mat-form-field {
+  width: 100%;
+}
+
+/* Style for the alert message */
+.container-fluid .alert {
+  margin-bottom: 10px;
+  background-color: #ffeeba; /* Light yellow background for alert */
+  border-color: #ffdf7e;
+  color: #856404;
+}
+
+/* Style for the table */
+.container-fluid .table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+
+}
+
+.container-fluid .table th,
+.container-fluid .table td {
+  width: 100%;
+  padding: 8px;
+  text-align: left;
+  border: 1px solid #dee2e6;
+   /* Light grey border */
+
+}
+
+.container-fluid .table th {
+  background-color: #e9ecef;
+  color: #495057;
+}
+
+.container-fluid .table-responsive {
+  overflow-x: auto;
+}
+
+.container-fluid .details-row {
+  padding: 0;
+}
+
+.container-fluid .details-row .table {
+  margin-bottom: 0;
+}
+
+.container-fluid .detail-section {
+  white-space: normal;
+  word-wrap: break-word;
+}
+
+.container-fluid .table-primary {
+    background-color: #b8daff; /* Light blue */
+    color: #004085;
+}
+
+.container-fluid .table-secondary {
+    background-color: #d6d8db;/* light grey*/
+    color: #383d41;
+}
+
+.container-fluid .table-success {
+    background-color: #c3e6cb; /* light green */
+    color: #155724;
+}
+
+.inbox{
+  position: relative;
+  height: 40vh;
+
+
+
+  table{
+
+    position: absolute;
+    top:58px;
+
+    right: -0px;
+
+  }
+}
+table {
+  width: 100%;
+}
+
+
+::ng-deep  .mat-badge-active{
+  background-color: rgba(255, 255, 0, 0.749) !important;
+  color: black !important;
+}
+
+.send{
+  // position: relative;
+  padding:  10px;
+  font-size: 15px;
+  background-color: rgb(141, 167, 245);
+  height: 35px;
+  span {
+   font-size: 8px;
+
+}
+}
+
+/* Hide on extra small screens (phones) */
+.hide-on-extra-small {
+  display: none !important;
+}
+
+/* Hide on small screens (small tablets and phones) */
+@media (min-width: 576px) {
+  .hide-on-small {
+    display: table-cell !important; /* Revert to table-cell on larger screens */
+  }
+  .hide-on-small th {
+    display: table-header-group !important;
+  }
+}
+
+/* Hide on medium screens (tablets) and below */
+@media (max-width: 991px) {
+  .hide-on-medium-down {
+    display: none !important;
+  }
+}
+
+/* Hide on large screens (desktops) and below */
+@media (max-width: 1199px) {
+  .hide-on-large-down {
+    display: none !important;
+  }
+}
+
+/* Hide on extra large screens (large desktops) and below */
+@media (max-width: 1399px) {
+  .hide-on-extra-large-down {
+    display: none !important;
+  }
+}
+
+.mat-elevation-z8 { /* Or your table's container */
+  overflow-x: auto;
+}
+
+.tablebox{
+  width: 100%;
+  overflow: scroll;
+}
+.tablebox::-webkit-scrollbar{
+  display: none;
+}
+
+[mat-raised-button]{
+  border-radius: 5px;
+  background-color: rgba(0, 0, 0, 0.815);
+
+}
+.addrestext{
+  font-size: 10px;
+  line-height: 0px;
+}
+[mat-fab]{
+  background-color: white;
+  height: 30px;
+  color: black;
+}

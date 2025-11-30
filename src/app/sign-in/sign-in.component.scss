@@ -1,0 +1,21 @@
+mat-card{
+  // margin-top: 0px;
+  margin-bottom: 180px;
+  background-color: white;
+  width: 75%;
+  border-radius: 5px;
+}
+
+[mat-raised-button]{
+  border-radius: 5px;
+
+}
+
+img{
+  object-fit: cover !important;
+  height:100vh;
+  width: 100%;
+}
+.container-fluid{
+  height: 100vh;
+}

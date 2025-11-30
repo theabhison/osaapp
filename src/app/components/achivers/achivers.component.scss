@@ -1,0 +1,124 @@
+
+.containercard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.container1{
+  width: 300px;
+}
+
+.card {
+
+  border: none;
+  width: 30%;
+  min-width: 250px;
+  height: auto;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  // background-color: red;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+
+
+.slide.slide1 {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 180px;
+  transition: transform 0.7s;
+  transform: translateY(100px);
+  border-bottom: 2px solid rgb(10, 132, 36);
+}
+
+
+.card:hover .slide.slide1 {
+  background-color: rgba(0, 255, 4, 0.274);
+  border-top-left-radius: 50%;
+  border-bottom-right-radius: 50%;
+  transform: translateY(0);
+}
+
+
+.slide.slide2 {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  height: auto;
+  box-sizing: border-box;
+  transition: transform 0.8s;
+  transform: translateY(-100px);
+  background:white;
+  // box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Slide 2 hover effect */
+.card:hover .slide.slide2 {
+  transform: translateY(0);
+}
+
+/* Icon styling */
+.icon img {
+  background-color: white !important;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  z-index: 9999;
+  // border-radius: 10px;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 100%;
+  }
+}
+p{
+  font-size: 12px;
+  line-height: 10px;
+}
+
+h6{
+  color: green;
+}
+h4{
+  font-size: 15px;
+  text-align: center;
+}
+
+h2{
+  font-size: 20px;
+  text-align: right;
+  strong{
+    font-size: 30px;
+
+  }
+}
+
+h3{
+  font-size: 22px;
+  // line-height: 15px;
+}

@@ -1,0 +1,47 @@
+.slider-area {
+  padding: 40px 0;
+  background: white;
+  text-align: center;
+}
+
+.slider-wrapper {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.slider-track {
+  display: flex;
+  width: calc(200%); /* Adjust based on the number of duplicated items */
+  animation: scroll 20s linear infinite;
+}
+
+.item {
+  flex: 0 0 auto;
+  width: 200px; /* Adjust based on desired item width */
+  margin: 0 10px;
+}
+
+.item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.partner-logo {
+  width: 150px;
+  height: 100px;
+  object-fit: contain;
+  object-position: center;
+  margin: 0 15px; // Consistent spacing between logos
+}

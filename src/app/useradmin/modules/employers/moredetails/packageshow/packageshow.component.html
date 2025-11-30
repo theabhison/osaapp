@@ -1,0 +1,40 @@
+
+
+<div class="container  m-auto  position-relative">
+
+  <div class="row">
+    <div class="col-md">
+      <div *ngIf="employerData" style="max-width: 4xl; margin: 2rem auto; padding: 1.5rem; border-radius: 0.5rem; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);">
+
+
+
+
+
+
+
+        <div *ngIf="employerData.packageDetails" >
+          <mat-card>
+            <mat-card-content>
+          <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; color: #2196f3;">Package Details</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+            <div *ngIf="employerData.packageDetails.package_id"><label>Package ID:</label><p>{{ employerData.packageDetails.package_id }}</p></div>
+            <div *ngIf="employerData.packageDetails.package_name"><label>Package Name:</label><p>{{ employerData.packageDetails.package_name }}</p></div>
+            <div *ngIf="employerData.packageDetails.package_start_date"><label>Package Start Date:</label><p>{{ employerData.packageDetails.package_start_date }}</p></div>
+            <div *ngIf="employerData.packageDetails.package_end_date"><label>Package End Date:</label><p>{{ employerData.packageDetails.package_end_date }}</p></div>
+            <div *ngIf="employerData.packageDetails.is_expired !== undefined"><label>Is Expired:</label><p>{{ employerData.packageDetails.is_expired ? 'Yes' : 'No' }}</p></div>
+            <div *ngIf="employerData.packageDetails.send_weekly_mail_remainder !== undefined"><label>Send Weekly Mail Reminder:</label><p>{{ employerData.packageDetails.send_weekly_mail_remainder ? 'Yes' : 'No' }}</p></div>
+          </div>
+        </mat-card-content>
+        </mat-card>
+        </div>
+
+
+      </div>
+
+
+    </div>
+  </div>
+</div>
+
+
+

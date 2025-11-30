@@ -1,0 +1,142 @@
+.container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  height: 90vh;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.container-fluid {
+  border-radius: 10px;
+  height: auto;
+  width: 35%;
+  -webkit-box-shadow: rgba(100, 100, 111, 0.2) 5px 7px 29px 5px;
+          box-shadow: rgba(100, 100, 111, 0.2) 5px 7px 29px 5px;
+}
+
+mat-form-field {
+  width: 100%;
+  padding: 10px;
+}
+
+.login {
+  border-radius: 5px;
+  width: 100px;
+  padding: 10px;
+  color: white !important;
+}
+
+.reset {
+  border-radius: 5px;
+  width: 80px;
+  color: white !important;
+}
+
+.buttondiv {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: end;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.error {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: start;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.toogle {
+  font-size: 13px !important;
+  color: blue;
+}
+
+.toogle:hover {
+  color: black;
+}
+
+.notifty {
+  position: absolute;
+  background-color: #0ddd29;
+  width: 28%;
+  height: 50px;
+  padding: 14px 0px;
+  right: 12px;
+  bottom: 85vh;
+  z-index: 999;
+  color: white;
+  border: 1px solid lightgreen;
+  -webkit-box-shadow: 5px 5px 8px 1px rgba(59, 247, 97, 0.971);
+          box-shadow: 5px 5px 8px 1px rgba(59, 247, 97, 0.971);
+  border-radius: 5px;
+  -webkit-animation: bar 9s linear;
+          animation: bar 9s linear;
+}
+
+.notifty .fa-check {
+  color: white;
+}
+
+.notifty h6 {
+  color: #23f423;
+}
+
+div.timebar {
+  width: 100%;
+  background-color: rgba(6, 135, 27, 0.981);
+  height: 5px;
+  border-radius: 5px;
+  border-top: 2px solid white;
+  -webkit-animation: anim 6s linear;
+          animation: anim 6s linear;
+}
+
+@-webkit-keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+@keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+@-webkit-keyframes bar {
+  0% {
+    right: 0;
+  }
+  50% {
+    right: 50px;
+  }
+}
+
+@keyframes bar {
+  0% {
+    right: 0;
+  }
+  50% {
+    right: 50px;
+  }
+}
+
+::ng-deep.mdc-text-field--filled {
+  background-color: rgba(87, 83, 83, 0.045) !important;
+}
+/*# sourceMappingURL=adminlogin.component.css.map */

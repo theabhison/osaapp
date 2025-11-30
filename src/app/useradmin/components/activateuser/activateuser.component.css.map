@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,UAAU,CAAC;EACT,KAAK,EAAE,KAAK;EACZ,aAAa,EAAE,GAAG;EAClB,UAAU,EAAE,eAAe;CAC5B;;AAED,AAAA,UAAU,AAAA,MAAM,CAAC;EACf,UAAU,EAAE,CAAC,CAAC,GAAG,CAAC,IAAI,CAAC,kBAAkB;CAC1C",
+    "sources": [
+        "activateuser.component.scss"
+    ],
+    "names": [],
+    "file": "activateuser.component.css"
+}

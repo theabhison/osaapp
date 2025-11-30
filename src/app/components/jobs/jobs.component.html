@@ -1,0 +1,127 @@
+<div class="container">
+
+  <div class="row mt-5">
+    <div class="col-md-6 mt-5 col-sm">
+      <div class="cardbg p-2">
+        <h6 class="text-center ">Recommended jobs for you</h6>
+        @if ((asyncTabs | async) === null) {
+          Loading tabs...
+        }
+
+        <mat-tab-group>
+          @for (tab of asyncTabs | async; track tab) {
+            <mat-tab>
+              <ng-template mat-tab-label>{{tab.label}}</ng-template>
+              <div class="insidecontainer">
+                <div class="job-card-container mt-3">
+                  <div class="job-card" *ngFor="let job of jobList">
+                    <div class="w-100">
+                      <mat-checkbox
+                        [value]="job.title"
+                        (change)="toggleSelection(job, $event.checked)">
+                        {{ job.title }}
+                      </mat-checkbox>
+                    </div>
+
+                    <div class="job-details">
+                      <h3>{{ job.title }}</h3>
+                      <h4>{{ job.company }}</h4>
+                      <p class="rating">
+                        ⭐ {{ job.reviews }} Reviews | {{ job.experience }} years | {{ job.salary }} | 📍 {{ job.location }}
+                      </p>
+                      <p class="office-location">Hiring Office: {{ job.hiringOffice }}</p>
+                    </div>
+                  </div>
+
+                </div>
+
+              </div>
+
+            </mat-tab>
+          }
+        </mat-tab-group>
+      </div>
+
+
+
+    </div>
+    <div class="col-md-6 col-sm">
+      <div class="row">
+        <div class="col-md mt-5">
+
+<mat-sidenav-container class="sidenav-container ">
+  <!-- Main Content -->
+  <mat-sidenav-content>
+    <button mat-button [disabled]="applyjob" (click)="sidenav.toggle()">Apply job {{selectedJobs.length}}</button>
+
+
+    <div class="main-content">
+      <div class="selected-jobs">
+        <h2>Selected Jobs</h2>
+        <div *ngIf="selectedJobs.length === 0">No jobs selected.</div>
+
+        <div class="selected-job-card" *ngFor="let job of selectedJobs">
+          <h3>{{ job.title }}</h3>
+          <h4>{{ job.company }}</h4>
+          <p>📍 {{ job.location }} | 💼 {{ job.experience }} yrs | 💰 {{ job.salary }}</p>
+          <p>🗂️ Hiring Office: {{ job.hiringOffice }}</p>
+        </div>
+      </div>
+    </div>
+  </mat-sidenav-content>
+
+  <!-- Right Sidenav -->
+  <mat-sidenav #sidenav mode="over" position="end">
+    <h3 class="sidenav-header">Hi! ABHISHEKSONWANE,</h3>
+    <p> The recruiter needs some profile information also. Your profile will be updated with the details that you provide.
+      Please upload your resume</p>
+    <button mat-button (click)="sidenav.close()">Save</button>
+  </mat-sidenav>
+</mat-sidenav-container>
+
+        </div>
+
+      </div>
+
+
+      <div class="cardbg">
+        <div class="chatBtn" (click)="applyForJob()">
+          <i class="fa-brands fa-rocketchat"></i>
+        </div>
+
+        <div class="col-md-6 col-sm" *ngIf="showChat">
+          <div class="chat-box">
+            <div (click)="clearchat()" class="text-end"><i class="fa-solid fa-xmark"></i></div>
+            <h5>Chat with our Agent</h5>
+            <div class="chat-log">
+              <p><strong>Agent:</strong> Hi! You're applying for <b>{{ selectedJob?.title }}</b> at <b>{{ selectedJob?.company }}</b>. How can I assist?</p>
+            </div>
+            <input
+              type="text"
+              class="form-control mt-2"
+              [(ngModel)]="userMessage"
+              placeholder="Type your message..."
+              (keydown.enter)="sendMessage()"
+            />
+
+          </div>
+          <div class="chats">
+
+
+              <div *ngIf="showChat" class="chat-log">
+                <div *ngFor="let chat of chatMessages">
+                  <p><strong>{{ chat.sender }}:</strong> {{ chat.message }}</p>
+                </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+
+
+
+    </div>
+  </div>
+</div>

@@ -1,0 +1,245 @@
+
+.container{
+  height: 100vh;
+  overflow:auto;
+  // position: fixed;
+}
+.insidecontainer{
+  height: 100vh;
+  overflow:auto;
+
+}
+.container::-webkit-scrollbar{
+ display: none;
+}
+.insidecontainer::-webkit-scrollbar{
+  display: none;
+
+}
+.cardbg{
+  background-color: white !important;
+  border: none;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.job-card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.job-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 80%;
+  padding: 20px;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  .company-logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 10px;
+  }
+
+  .job-details {
+    text-align: center;
+
+    h3 {
+      margin: 5px 0;
+      font-size: 18px;
+      color: #3e3f42;
+    }
+
+    h4 {
+      margin: 0;
+      font-size: 12px;
+      color: #555;
+    }
+    p{
+      font-size: 12px !important;
+    }
+
+    .rating,
+    .experience,
+    .salary,
+    .location,
+    .office-location {
+      font-size: 14px;
+      color: #666;
+      margin: 4px 0;
+    }
+  }
+
+  .apply-btn button {
+    margin-top: 10px;
+    background: black;
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+
+    &:hover {
+      background: #43a047;
+    }
+  }
+}
+
+.chat-box {
+  position: absolute;
+  z-index: 9999;
+  bottom: 0;
+  right: 0;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  max-height: 400px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.chat-box h5 {
+  margin-bottom: 10px;
+  font-weight: 600;
+  text-align: center;
+  color: #2c3e50;
+}
+
+.chat-log {
+  flex: 1;
+  overflow-y: auto;
+  background-color: transparent;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.chat-log p {
+  margin: 6px 0;
+  padding: 8px 12px;
+  border-radius: 16px;
+  max-width: 75%;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.chat-log p strong {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.chat-log p:nth-child(odd) {
+  background-color: #e0f7fa;
+  align-self: flex-start;
+}
+
+.chat-log p:nth-child(even) {
+  background-color: #dcedc8;
+  align-self: flex-end;
+  text-align: right;
+}
+
+.chat-box input[type="text"] {
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  padding: 10px 16px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.chat-box input[type="text"]:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
+}
+
+.chatBtn{
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-color: rgb(16, 28, 108);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  bottom: 10px;
+  right: 10px;
+  color: white;
+
+}
+.chats{
+  position: absolute;
+  z-index: 999;
+  bottom: 0;
+  right: 18%;
+  height: 50vh;
+  width: 30%;
+  overflow: scroll;
+}
+.chats::-webkit-scrollbar{
+  display: none;
+
+}
+/* styles.css or component CSS */
+.sidenav-container {
+  height: 100vh;
+}
+
+.main-content {
+  padding: 20px;
+}
+
+mat-sidenav {
+  width: 500px;
+  padding: 16px;
+}
+
+.selected-job-card {
+  // border: 2px solid #388e3c;
+  border-left: 5px solid #1b5e1a;
+  border-radius: 8px;
+  background-color: white;
+  padding: 20px;
+  margin: 12px 0;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.2);
+}
+
+.selected-job-card h3 {
+  margin: 0 0 8px;
+  color: #2e7d32;
+  font-size: 14px;
+}
+
+.selected-job-card h4 {
+  margin: 0 0 6px;
+  color: #388e3c;
+  font-size: 18px;
+}
+
+.selected-job-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #33691e;
+}
+
+/* Section header */
+.selected-jobs h2 {
+  margin-top: 30px;
+  font-size: 22px;
+  color: rgba(0, 0, 0, 0.655);
+  border-bottom: 2px solid #222c236f;
+  padding-bottom: 6px;
+}

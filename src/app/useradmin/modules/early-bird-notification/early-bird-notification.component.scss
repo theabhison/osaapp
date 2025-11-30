@@ -1,0 +1,131 @@
+form {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 500px;
+  margin: 30px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+input[type="text"],
+input[type="date"],
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #40a9ff;
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+button[type="submit"] {
+  background-color: #fa8c16;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #d46b08;
+}
+
+button[type="submit"]:disabled {
+  background-color: #d9d9d9;
+  cursor: not-allowed;
+}
+
+.early-bird-banner {
+  background: linear-gradient(135deg, #d6edd9, #ebffe6);
+  border: 1px solid #3dd406;
+  border-left: 3px solid #32fa1c;
+  border-radius: 12px;
+  padding: 5px 20px;
+  margin: 40px auto;
+  // max-width: 700px;
+  width: auto;
+
+  font-family: 'Georgia', serif;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  // position: absolute;
+  // z-index: 99999;
+  // left: 18px;
+  top: 10px;
+  animation: fadeInSlide 0.6s ease-in-out;
+}
+
+.early-bird-banner h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: #04410b;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.early-bird-banner p {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: #ec0909;
+  line-height: 1.5;
+}
+
+.early-bird-banner small {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 0.75rem;
+  color: #26f00f;
+  background-color: #0b0b0b;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-style: italic;
+  border: 1px solid #91ff97;
+}
+
+/* Dismiss Button */
+.early-bird-banner .text-end {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.2rem;
+  color: #999;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.early-bird-banner .text-end:hover {
+  color: #ff4d4f;
+}
+
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

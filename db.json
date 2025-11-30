@@ -1,0 +1,1123 @@
+{
+  "admin": [
+    {
+      "id": "001",
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "admin@gmail.com",
+      "member": [
+        {
+          "type": "employer",
+          "name": "employer1",
+          "personal_Details": [
+            {
+              "Company_name": "name",
+              "email": "email",
+              "industryType": "IT",
+              "industry_service": [
+                {
+                  "servicesid": 1,
+                  "serviceName": "Manufacturing",
+                  "isActive": true
+                },
+                {
+                  "servicesid": 1,
+                  "serviceName": "Manufacturing",
+                  "isActive": true
+                }
+              ]
+            }
+          ],
+          "professional_details": [
+            {
+              "gstNumber": "GST4115252",
+              "employee_strength": 100000,
+              "company_type": "private",
+              "ispropritoring": "true",
+              "propritor_details": [
+                {
+                  "name": "xzx",
+                  "email": "abhisheksonwane355@gmail.com",
+                  "password": "sxcxc",
+                  "status": "isActive",
+                  "joining_Date": "dd-mm-yy",
+                  "endDate": "dd-mm-yy"
+                }
+              ],
+              "is_director": "true",
+              "director_details": [
+                {
+                  "name": "xzx",
+                  "email": "abhisheksonwane355@gmail.com",
+                  "password": "sxcxc",
+                  "status": "isActive",
+                  "joining_Date": "dd-mm-yy",
+                  "endDate": "dd-mm-yy"
+                },
+                {
+                  "name": "abc",
+                  "email": "absonwane355@gmail.com",
+                  "password": "sxcxc",
+                  "status": "isActive",
+                  "joining_Date": "dd-mm-yy",
+                  "endDate": "dd-mm-yy"
+                }
+              ],
+              "is_founder": "true",
+              "founder_details": [
+                {
+                  "name": "xzx",
+                  "email": "abhisheksonwane355@gmail.com",
+                  "password": "sxcxc",
+                  "status": "isActive",
+                  "joining_Date": "dd-mm-yy",
+                  "endDate": "dd-mm-yy"
+                },
+                {
+                  "name": "abc",
+                  "email": "absonwane355@gmail.com",
+                  "password": "sxcxc",
+                  "status": "isActive",
+                  "joining_Date": "dd-mm-yy",
+                  "endDate": "dd-mm-yy"
+                }
+              ],
+              "is_co_founder": "true",
+              "co_founder_details": [
+                {
+                  "name": "xzx",
+                  "email": "abhisheksonwane355@gmail.com",
+                  "password": "sxcxc",
+                  "status": "isActive",
+                  "joining_Date": "dd-mm-yy",
+                  "endDate": "dd-mm-yy"
+                },
+                {
+                  "name": "abc",
+                  "email": "absonwane355@gmail.com",
+                  "password": "sxcxc",
+                  "status": "isActive",
+                  "joining_Date": "dd-mm-yy",
+                  "endDate": "dd-mm-yy"
+                }
+              ],
+              "Isvp": "true",
+              "vp_details": [
+                {
+                  "name": "xzx",
+                  "email": "abhisheksonwane355@gmail.com",
+                  "password": "sxcxc",
+                  "status": "isActive",
+                  "joining_Date": "dd-mm-yy",
+                  "endDate": "dd-mm-yy"
+                },
+                {
+                  "name": "abc",
+                  "email": "absonwane355@gmail.com",
+                  "password": "sxcxc",
+                  "status": "isActive",
+                  "joining_Date": "dd-mm-yy",
+                  "endDate": "dd-mm-yy"
+                }
+              ],
+              "is_cto": "true",
+              "ctodetails": [
+                {
+                  "name": "xzx",
+                  "email": "abhisheksonwane355@gmail.com",
+                  "password": "sxcxc",
+                  "status": "isActive",
+                  "joining_Date": "dd-mm-yy",
+                  "endDate": "dd-mm-yy"
+                },
+                {
+                  "name": "abc",
+                  "email": "absonwane355@gmail.com",
+                  "password": "sxcxc",
+                  "status": "isActive",
+                  "joining_Date": "dd-mm-yy",
+                  "endDate": "dd-mm-yy"
+                }
+              ]
+            }
+          ],
+          "package_details": [
+            {
+              "package_id": "pac001",
+              "package_name": "package_name",
+              "package_start_date": 2022,
+              "package_end_date": 2027,
+              "is_expired": true,
+              "send_weekly_mail_remainder": true
+            }
+          ],
+          "hired_details": [
+            {
+              "total_candidates": 10,
+              "experience_Level": [
+                {
+                  "id": "001",
+                  "level": "Freshers",
+                  "months": [
+                    {
+                      "id": "001",
+                      "value": 0
+                    }
+                  ],
+                  "isActive": true
+                },
+                {
+                  "id": "001",
+                  "level": "Experienced",
+                  "years": [
+                    {
+                      "id": "001",
+                      "value": 1
+                    }
+                  ],
+                  "isActive": true
+                },
+                {
+                  "id": "001",
+                  "level": "Freshers",
+                  "isActive": true
+                }
+              ],
+              "candidates_details": [
+                {
+                  "id": "001",
+                  "name": "name",
+                  "offer_letters_generated": [
+                    {
+                      "id": "001",
+                      "Generated_Date": "dd-mm-yy",
+                      "probession_Period": [
+                        {
+                          "id": "001",
+                          "value": "3months"
+                        },
+                        {
+                          "id": "001",
+                          "value": "6months"
+                        },
+                        {
+                          "id": "001",
+                          "value": "12months"
+                        }
+                      ],
+                      "joining_Date": "date",
+                      "designation": "senior",
+                      "notice_period": [
+                        {
+                          "id": "001",
+                          "value": "3months"
+                        },
+                        {
+                          "id": "001",
+                          "value": "6months"
+                        },
+                        {
+                          "id": "001",
+                          "value": "12months"
+                        }
+                      ],
+                      "salary": "500000",
+                      "location": "Nagpur",
+                      "status": [
+                        {
+                          "id": "001",
+                          "value": "completed"
+                        },
+                        {
+                          "id": "002",
+                          "value": "pending"
+                        },
+                        {
+                          "id": "003",
+                          "value": "inprocess"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "sendtenure": [
+                {
+                  "id": 1,
+                  "type": "Every_Monthly"
+                },
+                {
+                  "id": 11,
+                  "type": "Every_3_Monthly"
+                },
+                {
+                  "id": 111,
+                  "type": "Every_6_Monthly"
+                },
+                {
+                  "id": 12,
+                  "type": "Every_9_Monthly"
+                },
+                {
+                  "id": 13,
+                  "type": "Every_yearly"
+                }
+              ],
+              "startDate": "dd-mm-yy",
+              "endDate": "dd-mm-yy"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "company": [
+    {
+      "id": "1716",
+      "employername": "tcs",
+      "email": "tsc@gmail.com",
+      "password": "zxcvbnm",
+      "confirmpassword": "zxcvbnm",
+      "industryType": "IT",
+      "companyType": "private",
+      "address": "Plot no 18, Pawanputra Nagar, Umred Road, Dighori",
+      "country": "India",
+      "state": "Maharashtra",
+      "city": "Nagpur",
+      "pinCode": "123014",
+      "contactNumber": "7894561230",
+      "contactPerson": "Abhishek Sanjay Sonwane",
+      "termsAndConditions": true,
+      "professionalDetails": {
+        "gstNumber": "TSC no",
+        "employeeCount": 2000,
+        "companyType": "privateLimited",
+        "industry": "Private",
+        "proprietor": {
+          "name": "tsc",
+          "email": "tsc.gmail.com"
+        },
+        "is_founder": false,
+        "founder_details": [
+          {
+            "name": "",
+            "email": "",
+            "password": "",
+            "status": "",
+            "joining_Date": "",
+            "endDate": ""
+          }
+        ],
+        "is_co_founder": false,
+        "co_founder_details": [
+          {
+            "name": "",
+            "email": "",
+            "password": "",
+            "status": "",
+            "joining_Date": "",
+            "endDate": ""
+          }
+        ],
+        "Isvp": false,
+        "vp_details": [
+          {
+            "name": "",
+            "email": "",
+            "password": "",
+            "status": "",
+            "joining_Date": "",
+            "endDate": ""
+          }
+        ],
+        "is_cto": false,
+        "ctodetails": [
+          {
+            "name": "",
+            "email": "",
+            "password": "",
+            "status": "",
+            "joining_Date": "",
+            "endDate": ""
+          }
+        ],
+        "directors": [],
+        "hrDetails": {
+          "name": "Pallavi",
+          "department": "NT"
+        },
+        "establishedYear": 2015
+      },
+      "packageDetails": {
+        "package_name": "Premuim ",
+        "package_start_date": 2025,
+        "package_end_date": 2028,
+        "is_expired": true,
+        "send_weekly_mail_remainder": true
+      },
+      "hireDetails": {
+        "total_candidates": 2000,
+        "experience_Level": [
+          {
+            "level": "3",
+            "isActive": true,
+            "months": {
+              "value": 12
+            },
+            "years": {
+              "value": -20
+            }
+          }
+        ],
+        "candidates_details": [
+          {
+            "name": "Abhisheks",
+            "offer_letters_generated": [
+              {
+                "Generated_Date": "2025-06-11",
+                "probession_Period": {
+                  "value": "",
+                  "joining_Date": "",
+                  "designation": ""
+                },
+                "notice_period": {
+                  "value": "",
+                  "salary": "",
+                  "location": "",
+                  "status": {
+                    "value": ""
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "sendtenure": [
+          {
+            "type": ""
+          }
+        ],
+        "startDate": "",
+        "endDate": ""
+      }
+    },
+    {
+      "id": "5743",
+      "employername": "TSC",
+      "email": "tscadmin@gmail.com",
+      "password": "admin@123",
+      "confirmpassword": "admin@123",
+      "industryType": "IT",
+      "companyType": "private",
+      "address": "Plot no 18, Pawanputra Nagar, Umred Road, Dighori",
+      "country": "India",
+      "state": "Maharashtra",
+      "city": "Nagpur",
+      "pinCode": "456123",
+      "contactNumber": "7845961230",
+      "contactPerson": "Abhishek Sanjay Sonwane",
+      "termsAndConditions": true,
+      "professionalDetails": [],
+      "packageDetails": {
+        "package_name": "Annual",
+        "package_start_date": 2025,
+        "package_end_date": 2027,
+        "is_expired": true,
+        "send_weekly_mail_remainder": true
+      },
+      "hireDetails": []
+    },
+    {
+      "id": "8ad3",
+      "employername": "Heaxware",
+      "email": "hexawa@admin.com",
+      "password": "admin@123",
+      "confirmpassword": "admin@123",
+      "industryType": "IT",
+      "companyType": "private",
+      "address": "Plot no nagpur ",
+      "country": "India",
+      "state": "Maharashtra",
+      "city": "Nagpur",
+      "pinCode": "456123",
+      "contactNumber": "7845961230",
+      "contactPerson": "Abhishek Sanjay Sonwane",
+      "termsAndConditions": true,
+      "professionalDetails": [],
+      "packageDetails": [],
+      "hireDetails": []
+    }
+  ],
+  "packages": [
+    {
+      "id": "57b8",
+      "name": "S/W",
+      "packageType": "employer",
+      "title": "Softwere Development",
+      "benefits": "Softwere Developer High Packages , quick access",
+      "courseName": "Full Stack Java Developer",
+      "category": "Platinum",
+      "description": "Java, Angular Framework,MYSql",
+      "duration": "4",
+      "validity": "6",
+      "price": 75000,
+      "offerPrice": 69999,
+      "serviceCharges": 1200,
+      "resumeView": 500,
+      "messages": 1000,
+      "chat": "1000",
+      "renewal": "true",
+      "isActive": true
+    },
+    {
+      "id": "46ef",
+      "name": "Python Full Stack",
+      "packageType": "employer",
+      "title": "Learn Python Programming(py)",
+      "benefits": "Python Developer , Higher Packages , AI ,\n ML , ",
+      "courseName": "Python",
+      "category": "Platinum",
+      "description": "Python is a popular programming language.\n\nPython can be used on a server to create web applications.",
+      "duration": "3",
+      "validity": "1",
+      "price": 25999,
+      "offerPrice": 19999,
+      "serviceCharges": 100,
+      "resumeView": 500,
+      "messages": 1000,
+      "chat": "1000",
+      "renewal": "true",
+      "isActive": true
+    }
+  ],
+  "contactUs": [
+    {
+      "id": "9730"
+    },
+    {
+      "id": "c57e",
+      "userName": "Harshal Meher",
+      "email": "Harshal@123Gmail.com",
+      "mobileNo": "9834996139",
+      "enquiry": "Internship Join",
+      "enquiryDetails": "Full stack Developer"
+    },
+    {
+      "id": "dbc0",
+      "userName": "Ronney",
+      "email": "Ronney@123gnail.com",
+      "mobileNo": "9834996139",
+      "enquiry": "Course Join",
+      "enquiryDetails": "Java"
+    },
+    {
+      "id": "51e1",
+      "userName": "Harshal@123Gmail.com",
+      "email": "Ronney@123gnail.com",
+      "mobileNo": "9834996139",
+      "enquiry": "Course Join",
+      "enquiryDetails": "AAAAAAAAAAAAA"
+    },
+    {
+      "id": "5d04",
+      "userName": "Harshal Meher",
+      "email": "harshal@123",
+      "mobileNo": "9834996139",
+      "enquiry": "Course Fees",
+      "enquiryDetails": "aaaaaaaaaaa"
+    }
+  ],
+  "educational_details": [
+    {
+      "id": "545d"
+    },
+    {
+      "id": "319a",
+      "qualification": "MCA",
+      "university": "Nagpur",
+      "major": "XYZ",
+      "graduationYear": 2024,
+      "gpa": 8,
+      "location": "Nagpur"
+    }
+  ],
+  "professional_details": [
+    {
+      "id": "cef3"
+    }
+  ],
+  "EmployerDetails": [
+    {
+      "id": "6930"
+    },
+    {
+      "id": "3741",
+      "email": "Ronney@123gnail.com",
+      "password": "ronney",
+      "confirmpassword": "ronney",
+      "industryType": "IT",
+      "companyType": "Private",
+      "address": "Mumbai\n25 Surbhi Nager",
+      "country": "India",
+      "state": "Maharastra",
+      "city": "Nagpur",
+      "pinCode": "330034",
+      "contactNumber": "9834996139",
+      "contactPerson": "Ronney",
+      "termsAndConditions": true,
+      "receivePromotions": true
+    },
+    {
+      "id": "61d0",
+      "email": "Ronney@123gnail.com",
+      "password": "ronney",
+      "confirmpassword": "ronney",
+      "industryType": "IT",
+      "companyType": "Private",
+      "address": "Mumbai\n25 Surbhi Nager",
+      "country": "India",
+      "state": "Maharastra",
+      "city": "Nagpur",
+      "pinCode": "330034",
+      "contactNumber": "9834996139",
+      "contactPerson": "Harshal Meher",
+      "termsAndConditions": true,
+      "receivePromotions": true
+    },
+    {
+      "id": "ae06",
+      "email": "Harshal@123Gmail.com",
+      "password": "harshal",
+      "confirmpassword": "harshal",
+      "industryType": "IT",
+      "companyType": "Private",
+      "address": "Nagpur\n24 Surbhi Nager",
+      "country": "India",
+      "state": "Maharastra",
+      "city": "Nagpur",
+      "pinCode": "330034",
+      "contactNumber": "9834996139",
+      "contactPerson": "Harshal Dinesh Meher",
+      "termsAndConditions": true,
+      "receivePromotions": true
+    }
+  ],
+  "batch-timings": [
+    {
+      "id": "6f22"
+    }
+  ],
+  "addPerimum": [
+    {
+      "id": "1716",
+      "employername": "tcs",
+      "email": "tsc@gmail.com",
+      "password": "zxcvbnm",
+      "confirmpassword": "zxcvbnm",
+      "industryType": "IT",
+      "companyType": "private",
+      "address": "Plot no 18, Pawanputra Nagar, Umred Road, Dighori",
+      "country": "India",
+      "state": "Maharashtra",
+      "city": "Nagpur",
+      "pinCode": "123014",
+      "contactNumber": "7894561230",
+      "contactPerson": "Abhishek Sanjay Sonwane",
+      "termsAndConditions": true,
+      "professionalDetails": [],
+      "packageDetails": [],
+      "hireDetails": [],
+      "interviewStatus": "Selected",
+      "selectedPackage": "Gold"
+    },
+    {
+      "id": "5743",
+      "employername": "TSC",
+      "email": "tscadmin@gmail.com",
+      "password": "admin@123",
+      "confirmpassword": "admin@123",
+      "industryType": "IT",
+      "companyType": "private",
+      "address": "Plot no 18, Pawanputra Nagar, Umred Road, Dighori",
+      "country": "India",
+      "state": "Maharashtra",
+      "city": "Nagpur",
+      "pinCode": "456123",
+      "contactNumber": "7845961230",
+      "contactPerson": "Abhishek Sanjay Sonwane",
+      "termsAndConditions": true,
+      "professionalDetails": [],
+      "packageDetails": {
+        "package_name": "Annual",
+        "package_start_date": 2025,
+        "package_end_date": 2027,
+        "is_expired": true,
+        "send_weekly_mail_remainder": true
+      },
+      "hireDetails": [],
+      "interviewStatus": "Selected",
+      "selectedPackage": "Silver"
+    },
+    {
+      "id": "8ad3",
+      "employername": "Heaxware",
+      "email": "hexawa@admin.com",
+      "password": "admin@123",
+      "confirmpassword": "admin@123",
+      "industryType": "IT",
+      "companyType": "private",
+      "address": "Plot no nagpur ",
+      "country": "India",
+      "state": "Maharashtra",
+      "city": "Nagpur",
+      "pinCode": "456123",
+      "contactNumber": "7845961230",
+      "contactPerson": "Abhishek Sanjay Sonwane",
+      "termsAndConditions": true,
+      "professionalDetails": [],
+      "packageDetails": [],
+      "hireDetails": [],
+      "interviewStatus": "Selected",
+      "selectedPackage": "Silver"
+    },
+    {
+      "id": "5743",
+      "employername": "TSC",
+      "email": "tscadmin@gmail.com",
+      "password": "admin@123",
+      "confirmpassword": "admin@123",
+      "industryType": "IT",
+      "companyType": "private",
+      "address": "Plot no 18, Pawanputra Nagar, Umred Road, Dighori",
+      "country": "India",
+      "state": "Maharashtra",
+      "city": "Nagpur",
+      "pinCode": "456123",
+      "contactNumber": "7845961230",
+      "contactPerson": "Abhishek Sanjay Sonwane",
+      "termsAndConditions": true,
+      "professionalDetails": [],
+      "packageDetails": {
+        "package_name": "Annual",
+        "package_start_date": 2025,
+        "package_end_date": 2027,
+        "is_expired": true,
+        "send_weekly_mail_remainder": true
+      },
+      "hireDetails": [],
+      "interviewStatus": "Scheduled",
+      "selectedPackage": "Platinum"
+    },
+    {
+      "id": "1716",
+      "employername": "tcs",
+      "email": "tsc@gmail.com",
+      "password": "zxcvbnm",
+      "confirmpassword": "zxcvbnm",
+      "industryType": "IT",
+      "companyType": "private",
+      "address": "Plot no 18, Pawanputra Nagar, Umred Road, Dighori",
+      "country": "India",
+      "state": "Maharashtra",
+      "city": "Nagpur",
+      "pinCode": "123014",
+      "contactNumber": "7894561230",
+      "contactPerson": "Abhishek Sanjay Sonwane",
+      "termsAndConditions": true,
+      "professionalDetails": [],
+      "packageDetails": [],
+      "hireDetails": [],
+      "interviewStatus": "Pending",
+      "selectedPackage": "Platinum"
+    },
+    {
+      "id": "1716",
+      "employername": "tcs",
+      "email": "tsc@gmail.com",
+      "password": "zxcvbnm",
+      "confirmpassword": "zxcvbnm",
+      "industryType": "IT",
+      "companyType": "private",
+      "address": "Plot no 18, Pawanputra Nagar, Umred Road, Dighori",
+      "country": "India",
+      "state": "Maharashtra",
+      "city": "Nagpur",
+      "pinCode": "123014",
+      "contactNumber": "7894561230",
+      "contactPerson": "Abhishek Sanjay Sonwane",
+      "termsAndConditions": true,
+      "professionalDetails": {
+        "gstNumber": "TSC no",
+        "employeeCount": 2000,
+        "companyType": "privateLimited",
+        "industry": "Private",
+        "proprietor": {
+          "name": "tsc",
+          "email": "tsc.gmail.com"
+        },
+        "is_founder": false,
+        "founder_details": [
+          {
+            "name": "",
+            "email": "",
+            "password": "",
+            "status": "",
+            "joining_Date": "",
+            "endDate": ""
+          }
+        ],
+        "is_co_founder": false,
+        "co_founder_details": [
+          {
+            "name": "",
+            "email": "",
+            "password": "",
+            "status": "",
+            "joining_Date": "",
+            "endDate": ""
+          }
+        ],
+        "Isvp": false,
+        "vp_details": [
+          {
+            "name": "",
+            "email": "",
+            "password": "",
+            "status": "",
+            "joining_Date": "",
+            "endDate": ""
+          }
+        ],
+        "is_cto": false,
+        "ctodetails": [
+          {
+            "name": "",
+            "email": "",
+            "password": "",
+            "status": "",
+            "joining_Date": "",
+            "endDate": ""
+          }
+        ],
+        "directors": [],
+        "hrDetails": {
+          "name": "Pallavi",
+          "department": "NT"
+        },
+        "establishedYear": 2015
+      },
+      "packageDetails": {
+        "package_name": "Premuim ",
+        "package_start_date": 2025,
+        "package_end_date": 2028,
+        "is_expired": true,
+        "send_weekly_mail_remainder": true
+      },
+      "hireDetails": {
+        "total_candidates": 2000,
+        "experience_Level": [
+          {
+            "level": "3",
+            "isActive": true,
+            "months": {
+              "value": 12
+            },
+            "years": {
+              "value": -20
+            }
+          }
+        ],
+        "candidates_details": [
+          {
+            "name": "Abhisheks",
+            "offer_letters_generated": [
+              {
+                "Generated_Date": "2025-06-11",
+                "probession_Period": {
+                  "value": "",
+                  "joining_Date": "",
+                  "designation": ""
+                },
+                "notice_period": {
+                  "value": "",
+                  "salary": "",
+                  "location": "",
+                  "status": {
+                    "value": ""
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "sendtenure": [
+          {
+            "type": ""
+          }
+        ],
+        "startDate": "",
+        "endDate": ""
+      },
+      "interviewStatus": "Scheduled",
+      "selectedPackage": "Silver"
+    }
+  ],
+  "courses": [
+    {
+      "id": "6f34",
+      "courseTypeId": "Professional Course",
+      "courseSubTypeId": "Intermediate Course",
+      "courseName": "Python ",
+      "courceDescribtion": "pathon.dev......",
+      "courseLink": "https://www.python.org/",
+      "coursePrice": 15000,
+      "courseDiscount": 13000,
+      "courseStartDate": "2025-03-17T18:30:00.000Z",
+      "courseEndDate": "2025-04-23T18:30:00.000Z",
+      "courseStartTime": "10:00 AM",
+      "courseEndTime": "8:20 AM",
+      "isActive": true
+    },
+    {
+      "id": "67fb",
+      "courseTypeId": "Professional Course",
+      "courseSubTypeId": "Advanced Intermediate Course",
+      "courseName": "Machin Learning",
+      "courceDescribtion": "Machine learning is a subset of Artificial Intelligence (AI) that enables computers to learn from data and make predictions without being explicitly programmed. If you're new to this field, this tutorial will provide a comprehensive understanding of machine learning, its types, algorithms, tools, and practical applications.",
+      "courseLink": "https://www.geeksforgeeks.org/machine-learning/",
+      "coursePrice": 45599,
+      "courseDiscount": 39999,
+      "courseStartDate": "2025-03-27T18:30:00.000Z",
+      "courseEndDate": "2025-05-30T18:30:00.000Z",
+      "courseStartTime": "7:00 AM",
+      "courseEndTime": "3:00 AM",
+      "isActive": true
+    },
+    {
+      "id": "3e05",
+      "courseName": "JS",
+      "courseTypeId": "Crash Course",
+      "courseSubTypeId": "Intermediate Course",
+      "coursePrice": 15000,
+      "courseDiscount": 13998,
+      "courseLink": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "courseDescription": "js developement",
+      "courseStartDate": "2025-03-28T18:30:00.000Z",
+      "courseEndDate": "2025-03-17T18:30:00.000Z",
+      "courseStartTime": "11:11",
+      "courseEndTime": "19:07",
+      "isActive": true
+    },
+    {
+      "id": "b36b",
+      "courseName": "Data Science",
+      "courseTypeId": "Professional Course",
+      "courseSubTypeId": "Expert Course",
+      "coursePrice": 75000,
+      "courseDiscount": 49999,
+      "courseLink": "https://www.w3schools.com/datascience/",
+      "courseDescription": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "courseStartDate": "2025-02-28T18:30:00.000Z",
+      "courseEndDate": "2025-03-30T18:30:00.000Z",
+      "courseStartTime": "12:00 AM",
+      "courseEndTime": "6:00 AM",
+      "isActive": true
+    },
+    {
+      "id": "450b",
+      "courseTypeId": "Crash Course",
+      "courseSubTypeId": "Advanced Intermediate Course",
+      "courseName": "java",
+      "courceDescribtion": "https://chatgpt.com/c/682987da-e4b8-800c-bf6f-ea58dde603d5",
+      "courseLink": "https://chatgpt.com/c/682987da-e4b8-800c-bf6f-ea58dde603d5",
+      "coursePrice": 1000,
+      "courseDiscount": 1,
+      "courseStartDate": "2023-01-01T00:00:00.000Z",
+      "courseEndDate": "2025-01-01T00:00:00.000Z",
+      "courseStartTime": "12:00 AM",
+      "courseEndTime": "3:00 AM",
+      "isActive": true,
+      "avatar": {}
+    }
+  ],
+  "candidates": [
+    {
+      "id": "1cf9",
+      "username": "Harshal29",
+      "email": "Harshal@123Gmail.com",
+      "password": "Harshal@123",
+      "confirmpassword": "Harshal@123",
+      "firstName": "Harshal",
+      "lastName": "Meher",
+      "mobileNo": "9834996139",
+      "branchName": "Nagpur",
+      "batchTime": "12:00 AM",
+      "country": "India",
+      "state": "Maharastra",
+      "city": "Pune",
+      "address": "Nagpur\n24 Surbhi Nager",
+      "terms": true
+    },
+    {
+      "id": "726b",
+      "username": "Ronney",
+      "email": "Ronney@123gnail.com",
+      "password": "ronney",
+      "confirmpassword": "ronney",
+      "firstName": "Harshal",
+      "lastName": "Meher",
+      "mobileNo": "9834996139",
+      "branchName": "Nagpur",
+      "batchTime": "12:00 AM",
+      "country": "India",
+      "state": "Maharastra",
+      "city": "Nagpur",
+      "address": "Mumbai\n25 Surbhi Nager",
+      "terms": true
+    }
+  ],
+  "jobs": [
+    {
+      "companyName": "TCS",
+      "jobTitle": "Full Stack javaDeveloper",
+      "jobLocation": "Nagpur",
+      "employmentType": "Full-time",
+      "jobDescription": "Full Stack Java Devloper\n",
+      "applicationMethod": "Offline",
+      "notificationEmail": "Harshal@123",
+      "isAuthorizedToWork": true,
+      "requiresSponsorship": true,
+      "referralSource": "Google",
+      "id": "ae0d"
+    },
+    {
+      "companyName": "HCL",
+      "jobTitle": "Full Stack javaDeveloper",
+      "jobLocation": "Nagpur",
+      "employmentType": "Full-time",
+      "jobDescription": "Full Stack Java developer",
+      "applicationMethod": "LinkedIn",
+      "notificationEmail": "meherharshal924@gmail.com",
+      "isAuthorizedToWork": true,
+      "requiresSponsorship": true,
+      "referralSource": "Google",
+      "isActive": true,
+      "id": "93b5"
+    },
+    {
+      "id": "90c5",
+      "companyName": "Wipro",
+      "jobTitle": "Python Developer",
+      "jobLocation": "Nashik",
+      "employmentType": "Part-time",
+      "jobDescription": "Python is the most used language in top companies such as Intel, IBM, NASA, Pixar, Netflix, Facebook, JP Morgan Chase, Spotify and many more because of its robust performance ",
+      "applicationMethod": "LinkedIn",
+      "notificationEmail": "Ronney@123gnail.com",
+      "isAuthorizedToWork": true,
+      "requiresSponsorship": true,
+      "referralSource": "LinkedIn",
+      "isActive": true
+    }
+  ],
+  "mainSkills": [
+    {
+      "mainskillid": 1,
+      "name": "Open Source",
+      "isActive": "Y",
+      "id": "a260"
+    },
+    {
+      "mainskillid": 2,
+      "name": "dot Net",
+      "isActive": "Y",
+      "id": "0742"
+    }
+  ],
+  "skills": [
+    {
+      "id": "042a",
+      "skillSelect": "Java",
+      "isActive": true,
+      "skillLevel": "Intermediate",
+      "experienceYears": 2
+    },
+    {
+      "id": "6980",
+      "skillSelect": "Python",
+      "isActive": true,
+      "skillLevel": "Intermediate",
+      "experienceYears": 2
+    }
+  ],
+  "placed-candidates": [
+    {
+      "id": "45cc"
+    }
+  ],
+  "courses-on-demand": [
+    {
+      "id": "8559"
+    }
+  ],
+  "premium-candidates": [
+    {
+      "id": "258e",
+      "employerName": "Infosys",
+      "candidateName": "Harshal Dinesh Meher",
+      "candidateEmail": "info29@gmail.com",
+      "candidatePhone": "9834996139",
+      "candidateRole": "Full Stack Java Developer",
+      "experience": 5,
+      "location": "Nagpur",
+      "selectedPackage": "gold",
+      "startDate": "2025-03-31T18:30:00.000Z",
+      "endDate": "2025-04-29T18:30:00.000Z",
+      "status": true
+    }
+  ],
+  "selectedInterview": [],
+  "addmembership": [
+    {
+      "id": "1e56",
+      "name": "Gold Membership",
+      "tag": "Recruiter Lite 3.7x",
+      "price": 4999,
+      "currency": "INR",
+      "validity": "12 Months",
+      "color": "success",
+      "tagColor": "success",
+      "description": "Ideal for professionals seeking comprehensive growth.",
+      "features": [
+        "Access to all premium courses",
+        "1-on-1 mentorship sessions",
+        "Exclusive webinars",
+        "Certification upon completion",
+        "Early access to new courses",
+        "Find qualified candidates faster with 20+ advanced search filters",
+        "Get more responses with 30 InMail credits per month",
+        "Save time with daily candidate recommendations & search alerts"
+      ]
+    },
+    {
+      "id": "0b4e",
+      "name": "Gold Membership",
+      "tag": "Recruiter Lite 3.7x",
+      "price": 4999,
+      "currency": "INR",
+      "validity": "12 Months",
+      "color": "success",
+      "tagColor": "success",
+      "description": "Ideal for professionals seeking comprehensive growth.",
+      "features": [
+        "Access to all premium courses",
+        "1-on-1 mentorship sessions",
+        "Exclusive webinars",
+        "Certification upon completion",
+        "Early access to new courses",
+        "Find qualified candidates faster with 20+ advanced search filters",
+        "Get more responses with 30 InMail credits per month",
+        "Save time with daily candidate recommendations & search alerts"
+      ]
+    }
+  ]
+}

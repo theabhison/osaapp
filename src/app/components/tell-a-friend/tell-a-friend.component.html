@@ -1,0 +1,254 @@
+<div>
+  <!-- header -->
+  <app-header></app-header>
+
+  <!-- About Us Section -->
+  <div class="container py-4">
+    <div class="row">
+      <div class="col-12 col-md-10 offset-md-1">
+        <h4 class="text-primary">About Us</h4>
+        <p>
+          We are professional open-source software trainers with 6+ years of experience. To date, we have trained over 270 PHP programmers, many of whom are now earning salaries of ₹30,000+ per month within just 2 years of experience. We also collaborate with clients from the USA and the Philippines on PHP-based projects including Joomla, WordPress, CodeIgniter, and more. Additionally, we provide SEO, SEM, and SMO services.
+        </p>
+        <p>
+          Our training ensures candidates excel in their roles, consistently meeting deadlines and achieving high performance. We've trained students from various engineering colleges across Chhattisgarh and Madhya Pradesh, many of whom now work in reputed firms like Infocept Technologies and SANIsoft Technologies. With our rigorous training, we aim to make candidates programming-friendly and financially secure.
+        </p>
+        <p>
+          Through our quality training, we have partnered with 25+ software firms seeking professional developers and programmers. Our ISO 9001:2008 certification reflects our commitment to excellence in training and development.
+        </p>
+
+        <h4 class="text-primary mt-4">Why We Are Unique?</h4>
+        <p>
+          We prioritize the professional growth of our candidates by providing individualized attention. As professional programmers (not faculty members) with 6+ years of experience, we focus on practical and quality training. Our training center, located in Nandanvan, Nagpur, is ISO certified and attracts candidates from distant locations. Additionally, we offer corporate training to software companies in Nagpur specializing in open-source PHP technologies.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cards Section -->
+  <div class="container py-4">
+    <div class="row">
+      <div class="col-md-6 mb-4" >
+        <div class="card h-100 shadow-sm card-box card1" appTellAFriend>
+          <div class="card-body d-flex">
+            <div class="col-4 d-flex justify-content-center align-items-center">
+              <img
+                src="./assets/image/icon_developers_color_big_89a07f.png"
+                alt="Developer Icon"
+                class="img-fluid"
+                style="max-width: 60px;"
+              />
+            </div>
+            <div class="col-8">
+              <h5 class="card-title fs-5">Front End Angular Developers</h5>
+              <p class="card-text">
+                Our network consists of seasoned senior developers, software engineers, coders, and architects with expertise across hundreds of technologies.
+              </p>
+              <!-- <a  class="btn btn-primary w-100">HIRE TOP DEVELOPER</a> -->
+              <button class="btn btn-primary w-100" appButtonColor>HIRE TOP DEVELOPER</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 mb-4">
+        <div class="card h-100 shadow-sm card-box card2" appTellAFriend>
+          <div class="card-body d-flex">
+            <div class="col-4 d-flex justify-content-center align-items-center">
+              <img
+                src="./assets/image/icon_designers_color_big_f0b891.png"
+                alt="Developer Icon"
+                class="img-fluid"
+                style="max-width: 60px;"
+              />
+            </div>
+            <div class="col-8">
+              <h5 class="card-title fs-5">Full Stack Java Developers</h5>
+              <p class="card-text">
+                Our network consists of seasoned senior developers, software engineers, coders, and architects with expertise across hundreds of technologies.
+              </p>
+              <button class="btn btn-primary w-100" appButtonColor>HIRE TOP DEVELOPER</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 mb-4">
+        <div class="card h-100 shadow-sm card-box card3" appTellAFriend>
+          <div class="card-body d-flex">
+            <div class="col-4 d-flex justify-content-center align-items-center">
+              <img
+                src="./assets/image/icon_developers_color_big_89a07f.png"
+                alt="Developer Icon"
+                class="img-fluid"
+                style="max-width: 60px;"
+              />
+            </div>
+            <div class="col-8">
+              <h5 class="card-title fs-5">React Developer</h5>
+              <p class="card-text">
+                Our network consists of seasoned senior developers, software engineers, coders, and architects with expertise across hundreds of technologies.
+              </p>
+              <button class="btn btn-primary w-100" appButtonColor>HIRE TOP DEVELOPER</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 mb-4">
+        <div class="card h-100 shadow-sm card-box card4 " appTellAFriend>
+          <div class="card-body d-flex">
+            <div class="col-4 d-flex justify-content-center align-items-center">
+              <img
+                src="./assets/image/icon_developers_color_big_89a07f.png"
+                alt="Developer Icon"
+                class="img-fluid"
+                style="max-width: 60px;"
+              />
+            </div>
+            <div class="col-8">
+              <h5 class="card-title fs-5">PHP Full Stack Developer</h5>
+              <p class="card-text">
+                Our network consists of seasoned senior developers, software engineers, coders, and architects with expertise across hundreds of technologies.
+              </p>
+              <button class="btn btn-primary w-100 btn-grad"appButtonColor>HIRE TOP DEVELOPER</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ........ -->
+  <div class="container mt-4"appCardStyle>
+    <div class="row justify-content-center">
+      <div
+        *ngFor="let i of photos"
+        class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex align-items-stretch"
+      >
+        <div class="card w-100">
+          <img [src]="i.img" class="card-img-top" alt="...">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">
+              This is a wider card with supporting text below as a natural lead-in to additional content.
+            </p>
+            <p class="card-text mt-auto">
+              <small class="text-body-secondary">Last updated 3 mins ago</small>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Abhishek'
+   <div class="row  py-2 ">
+    <div *ngFor="let o of photos" class="box  d-flex justify-content-around " style="width: 16.5rem;" >
+      <div class="container1">
+          <div class="inner   text-white ">
+             <img  src={{o.img}} width="330px" height="180px" alt="" appCardStyle>
+
+             <div class="ohover  p-2" >
+
+              {{o.title}}
+             </div>
+          </div>
+
+      </div>
+    </div>
+   </div> -->
+  <!-- ..... -->
+
+  <div class="container mt-5">
+    <div class="row text-center">
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="border p-3 h-100">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            class="bi bi-bookmark-fill mb-2 text-primary"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M2 2v13.5a.5.5 0 0 0 .74.439L8 13.069l5.26 2.87A.5.5 0 0 0 14 15.5V2a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2"
+            />
+          </svg>
+          <h5 class="text-primary">Any PHP Technology</h5>
+          <p class="small">
+            Angular/React Technologies Professionals provide the highest quality of freelance tech talent for any design/development environment or web, mobile, or web applications technology stack.
+          </p>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="border p-3 h-100">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            class="bi bi-bookmark-fill mb-2 text-primary"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M2 2v13.5a.5.5 0 0 0 .74.439L8 13.069l5.26 2.87A.5.5 0 0 0 14 15.5V2a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2"
+            />
+          </svg>
+          <h5 class="text-primary">Performance</h5>
+          <p class="small">
+            Improve your PHP programming skills. Candidate performance is regularly evaluated to ensure they meet industrial standards with individual guidance as needed.
+          </p>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="border p-3 h-100">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            class="bi bi-bookmark-fill mb-2 text-primary"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M2 2v13.5a.5.5 0 0 0 .74.439L8 13.069l5.26 2.87A.5.5 0 0 0 14 15.5V2a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2"
+            />
+          </svg>
+          <h5 class="text-primary">Quality Code</h5>
+          <p class="small">
+            Practical training is provided from the basics, focusing on frameworks and ERP/SCM/CRM systems to develop high-quality applications.
+          </p>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="border p-3 h-100">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            class="bi bi-bookmark-fill mb-2 text-primary"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M2 2v13.5a.5.5 0 0 0 .74.439L8 13.069l5.26 2.87A.5.5 0 0 0 14 15.5V2a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2"
+            />
+          </svg>
+          <h5 class="text-primary">Superior Work</h5>
+          <p class="small">
+            Our developers have a proven track record of delivering top-quality work across educational, social media, CMS, and other domains.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <div class="d-flex justify-content-end p-4" appScollerAll class="scroll-button">
+    <!-- class="" -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" class="bi bi-arrow-up-circle" viewBox="0 0 16 16">
+        <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-7.5 3.5a.5.5 0 0 1-1 0V5.707L5.354 7.854a.5.5 0 1 1-.708-.708l3-3a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 5.707z"/>
+      </svg>
+  </div>
+</div>
+<app-footer></app-footer>

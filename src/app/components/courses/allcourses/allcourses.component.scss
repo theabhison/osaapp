@@ -1,0 +1,89 @@
+
+
+
+
+[mat-stroked-button]{
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: rgb(18, 18, 108);
+  color: white;
+}
+
+
+
+
+
+
+
+.card-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 10px;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.card-description {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+
+
+
+
+.container-fluid{
+  height: auto;
+  background-color:#dae1ed6c ;
+}
+
+.card {
+  width: 100%;
+  height: 60vh;
+  padding: 10px;
+  margin: 0 auto;
+  background-color: #F8FBFE;
+  border-radius: 20px;
+  z-index: 1;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s;
+  line-height: 18px;
+
+ }
+ .card:hover {
+    transform: scale(1.05);
+    box-shadow: rgba(100, 100, 111, 0.46) 0px 7px 29px 0px;
+
+  }
+
+ .tools {
+  display: flex;
+  align-items: center;
+  padding: 9px;
+ }
+
+ .circle {
+  padding: 0 4px;
+ }
+
+ .box {
+  display: inline-block;
+  align-items: center;
+  width: 10px;
+  height: 10px;
+  padding: 1px;
+  border-radius: 50%;
+ }
+
+

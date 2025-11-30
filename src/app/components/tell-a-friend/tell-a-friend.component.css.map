@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,MAAM,CAAC;EACL,gBAAgB,EAAE,6FAA4H;CAC/I;;AACD,AAAA,MAAM,CAAC;EACL,gBAAgB,EAAE,mIAAiL;CACpM;;AACD,AAAA,MAAM,CAAC;EACL,gBAAgB,EAAE,2EAAkG;CACrH;;AACD,AAAA,MAAM,CAAC;EACL,gBAAgB,EAAE,uDAAgF;CACnG",
+    "sources": [
+        "tell-a-friend.component.scss"
+    ],
+    "names": [],
+    "file": "tell-a-friend.component.css"
+}

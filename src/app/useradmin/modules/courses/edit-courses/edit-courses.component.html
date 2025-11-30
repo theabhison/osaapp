@@ -1,0 +1,124 @@
+
+<div class="container-fluid mt-3">
+    <mat-card>
+        <mat-card-content>
+            <div class="overflow-auto" style="max-height: 70vh; width: auto;">
+                <form [formGroup]="frmMainCourse" (ngSubmit)="onSave()">
+                    <h2>
+                        <mat-card-title>Edit Course</mat-card-title>
+                        <hr>
+                    </h2>
+                    <div class="row g-3">
+                      <div class="col-12 col-md-6">
+                        <mat-form-field appearance="fill" class="w-100">
+                          <mat-label>Course Name</mat-label>
+                          <input matInput formControlName="courseName" placeholder="Enter course name">
+                          <mat-error *ngIf="frmMainCourse.get('courseName')?.invalid">Course name is required</mat-error>
+                        </mat-form-field>
+                      </div>
+
+                      <div class="col-12 col-md-6">
+                        <mat-form-field appearance="fill" class="w-100">
+                          <mat-label>Course Type</mat-label>
+                          <input matInput formControlName="courseTypeId" placeholder="Enter course type">
+                          <mat-error *ngIf="frmMainCourse.get('courseTypeId')?.invalid">Course type is required</mat-error>
+                        </mat-form-field>
+                      </div>
+
+                      <div class="col-12 col-md-6">
+                        <mat-form-field appearance="fill" class="w-100">
+                          <mat-label>Course Sub-Type</mat-label>
+                          <input matInput formControlName="courseSubTypeId" placeholder="Enter course sub-type">
+                          <mat-error *ngIf="frmMainCourse.get('courseSubTypeId')?.invalid">Course sub-type is required</mat-error>
+                        </mat-form-field>
+                      </div>
+
+                      <div class="col-12 col-md-6">
+                        <mat-form-field appearance="fill" class="w-100">
+                          <mat-label>Price</mat-label>
+                          <input matInput formControlName="coursePrice" type="number" placeholder="Enter course price">
+                          <mat-error *ngIf="frmMainCourse.get('coursePrice')?.invalid">Enter a valid price</mat-error>
+                        </mat-form-field>
+                      </div>
+
+                      <div class="col-12 col-md-6">
+                        <mat-form-field appearance="fill" class="w-100">
+                          <mat-label>Discount</mat-label>
+                          <input matInput formControlName="courseDiscount" type="number" placeholder="Enter discount">
+                          <mat-error *ngIf="frmMainCourse.get('courseDiscount')?.invalid">Enter a valid discount</mat-error>
+                        </mat-form-field>
+                      </div>
+
+                      <div class="col-12">
+                        <mat-form-field appearance="fill" class="w-100">
+                          <mat-label>Course Link</mat-label>
+                          <input matInput formControlName="courseLink" placeholder="Enter course link">
+                          <mat-error *ngIf="frmMainCourse.get('courseLink')?.invalid">Enter a valid link</mat-error>
+                        </mat-form-field>
+                      </div>
+
+                      <div class="col-12">
+                        <mat-form-field appearance="fill" class="w-100">
+                          <mat-label>Description</mat-label>
+                          <textarea matInput rows="3" formControlName="courseDescription"></textarea>
+                          <mat-error *ngIf="frmMainCourse.get('courseDescription')?.invalid">Description is required</mat-error>
+                        </mat-form-field>
+                      </div>
+
+                      <div class="col-12 col-md-6">
+                        <mat-form-field appearance="fill" class="w-100">
+                          <mat-label>Start Date</mat-label>
+                          <input matInput formControlName="courseStartDate" type="date">
+                        </mat-form-field>
+                      </div>
+
+                      <div class="col-12 col-md-6">
+                        <mat-form-field appearance="fill" class="w-100">
+                          <mat-label>End Date</mat-label>
+                          <input matInput formControlName="courseEndDate" type="date">
+                        </mat-form-field>
+                      </div>
+
+                      <div class="col-12 col-md-6">
+                        <mat-form-field appearance="fill" class="w-100">
+                          <mat-label>Start Time</mat-label>
+                          <input matInput formControlName="courseStartTime" type="time">
+                        </mat-form-field>
+                      </div>
+
+                      <div class="col-12 col-md-6">
+                        <mat-form-field appearance="fill" class="w-100">
+                          <mat-label>End Time</mat-label>
+                          <input matInput formControlName="courseEndTime" type="time">
+                        </mat-form-field>
+                      </div>
+
+                      <div class="col-12">
+                        <mat-checkbox formControlName="isActive">Active</mat-checkbox>
+                      </div>
+
+                      <div class="d-flex justify-content-end gap-2 mt-3">
+                        <button mat-raised-button color="primary"
+                        (click)="onSave()"
+                        [disabled]="frmMainCourse.invalid || isSubmitting"
+                        class="save-button d-flex align-items-center justify-content-center">
+
+                        <ng-container *ngIf="!isSubmitting; else loading">
+                          Save
+                        </ng-container>
+
+                        <ng-template #loading>
+                          <div class="d-flex align-items-center justify-content-center gap-2">
+                            <mat-spinner diameter="20"></mat-spinner>
+                            <span>Saving...</span>
+                          </div>
+                        </ng-template>
+                      </button>
+                      <button mat-stroked-button color="warn" type="button" (click)="onCancel()" [disabled]="isSubmitting">Cancel</button>
+                      </div>
+                    </div>
+                </form>
+            </div>
+        </mat-card-content>
+    </mat-card>
+</div>

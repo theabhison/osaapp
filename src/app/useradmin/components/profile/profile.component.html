@@ -1,0 +1,72 @@
+
+
+<div *ngIf="isAdminActive" class="container">
+  <div class="row">
+    <div class="col-md ">
+      <div class="card">
+        <div class="img text-center"><i class="fa-solid fa-circle-user fs-1 py-4"></i></div>
+        <span>AdminLoggedIn-Details</span>
+        <p class="info">
+          <i class="fa-solid fa-user"></i> {{adminLogin.username}}
+
+        </p>
+
+          <p class="info">
+
+            <i class="fa-solid fa-envelope"></i> {{adminLogin.email}}
+          </p>
+          <p class="info">
+
+            <i class="fa-solid fa-key"></i> {{adminLogin.password}}
+          </p>
+
+
+          <p class="info">
+
+
+               For example, if you were asking about a web application, I could discuss how administrators typically navigate to specific sections of the admin panel, use search and filter functionalities, and view detailed records based on their assigned roles.
+
+            Looking forward to hearing more details so I can assist you better!
+
+          </p>
+
+
+        <button>logout</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+<!--  -->
+
+
+
+<div *ngIf="!isAdminActive" class="container">
+  <div class="row">
+    <div class="col-md ">
+      <div class="card">
+        <div class="img text-center"><i class="fa-solid fa-circle-user fs-1 py-4"></i></div>
+
+        <p class="info">
+
+          <span>Admin Not LoggedIn </span>
+          please Login....!
+         </p>
+          <p class="info">
+
+
+               For example, if you were asking about a web application, I could discuss how administrators typically navigate to specific sections of the admin panel, use search and filter functionalities, and view detailed records based on their assigned roles.
+
+            Looking forward to hearing more details so I can assist you better!
+
+          </p>
+
+
+        <button>Admin Login</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+

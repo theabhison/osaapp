@@ -1,0 +1,57 @@
+/* Container for the search bar */
+.search-bar {
+  position: relative;
+  width: 400px;
+  // max-width: 600px;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+/* Search input */
+.search-bar input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 24px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.search-bar input:focus {
+  border-color: #10b981; /* Angular Material blue */
+  box-shadow: 0 0 0 3px rgba(63, 81, 181, 0.1);
+}
+
+/* Dropdown results */
+.search-bar ul {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  max-height: 250px;
+  overflow-y: auto;
+  z-index: 10;
+  position: absolute;
+  width: 100%;
+}
+
+/* Individual result */
+.search-bar li {
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.search-bar li:hover {
+  background-color: #f5f5f5;
+}
+
+/* Optional: highlight icon */
+.search-bar li::before {
+  content: '';
+  margin-right: 8px;
+}

@@ -1,0 +1,63 @@
+.dialog-container {
+  padding: 16px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  -webkit-box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+          box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dialog-container .dialog-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.dialog-container .dialog-content {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.dialog-container .dialog-content p {
+  margin: 8px 0;
+}
+
+.dialog-container .dialog-content .price {
+  color: #4caf50;
+  font-weight: bold;
+}
+
+.dialog-container .dialog-content .description {
+  display: block;
+  margin-top: 8px;
+  font-style: italic;
+  color: #777;
+}
+
+.dialog-container .dialog-actions {
+  margin-top: 16px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+}
+
+.dialog-container .dialog-actions .close-button {
+  background-color: #f5f5f5;
+  color: #333;
+  border: 1px solid #ddd;
+  font-size: 0.9rem;
+  padding: 6px 16px;
+  border-radius: 8px;
+  -webkit-transition: background-color 0.2s ease;
+  transition: background-color 0.2s ease;
+}
+
+.dialog-container .dialog-actions .close-button:hover {
+  background-color: #e0e0e0;
+}
+/*# sourceMappingURL=coursedialogbox.component.css.map */

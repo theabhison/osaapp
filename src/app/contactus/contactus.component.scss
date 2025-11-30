@@ -1,0 +1,77 @@
+.map-container {
+  position: relative;
+  width: 100%;
+  // padding-bottom: 56.25%; /* Aspect ratio 16:9 */
+  // height: 50vh;
+}
+
+.map-container iframe {
+
+
+  width: 100%;
+
+}
+
+.card {
+  border-radius: 5px;
+  background-color: white;
+  overflow: hidden;
+}
+
+
+.card-body {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .card {
+    margin-bottom: 1rem;
+  }
+}
+
+[mat-raised-button]{
+  border-radius: 5px ;
+}
+
+.flip-card {
+  background-color: white;
+  width: 100%;
+  height: auto;
+  perspective: 1000px;
+  margin: 20px auto;
+}
+
+
+
+// img{
+//   height: 60vh;
+//   object-fit: cover;
+// }
+.textcontact{
+  position: relative;
+  height: 30vh;
+  width: 100%;
+
+
+  h2{
+    position: absolute;
+    color: rgba(133, 142, 144, 0.79);
+    bottom: -28%;
+    left: 38%;
+    font-size: 65px;
+    translate:(50%,50%);
+
+  }
+  h1{
+    position: absolute;
+    font-size: 50px;
+    color: white;
+    top: 40%;
+    left: 15%;
+  }
+}
+video {
+  width: 100%;
+  height: auto;
+}

@@ -1,0 +1,128 @@
+
+<div class="code-editor">
+  <div class="header">
+    <span class="title">CSS</span>
+
+  </div>
+  <div class="editor-content">
+    <code class="code">
+
+      <div class="container-fluid mt-5">
+        <div *ngIf="course" class="course-details-container mt-5">
+          <div class="coursebox mt-5 p-2">
+            <div class="card mt-5">
+              <h2 class="  mx-5 mt-4"> <span class="bg-secondary  rounded p-2 px-5">{{ course.course_name }}</span></h2>
+              <div class="row">
+                <div class="col-md-6 ">
+                  <p class="description mx-5 text-white mt-4">{{ course.description }}</p>
+
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-2 col-sm mx-5">
+                  <button class="btn backbtn text-white" routerLink="/courses">
+                    <i class="fa-solid fa-arrow-left text-white"></i>
+                    Back to Courses
+
+                  </button>
+                </div>
+              </div>
+
+              <div class="card2 p-2">
+                <div class="row">
+                  <div class="col-md">
+                    <div class="row lh-1">
+                      <div class="col-md">
+                        <img src="webcourse.jpg" alt="" width="100%" />
+                        <p class="course-id text-white mt-1">
+                          Course ID: {{ course.course_id }}
+                        </p>
+                        <p class="text-white">
+                          Price: <span class="text-success">${{ course.price }}</span>
+                        </p>
+                        <p class="text-white">
+                          Duration:
+                          <span class="text-primary">{{ course.duration }}</span>
+                        </p>
+                        <p class="text-white">
+                          Rating:<span class="text-warning">{{ course.rating }}</span>
+                        </p>
+                        <p class="text-primary">
+                          Certification:<span class="text-secondary">{{
+                            course.certification
+                          }}</span>
+                        </p>
+
+                        <button class="btn btn-warning w-100">Buy now</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div *ngIf="!course">
+            <p>Course not found.</p>
+          </div>
+        </div>
+
+        <div class="mt-5">
+          <div class="row">
+            <div class="col-md-8 p-4">
+
+              <mat-stepper orientation="vertical" [linear]="isLinear" #stepper >
+                @for (i of summaryPart; track $index) {
+                <mat-step>
+                  <ng-template matStepLabel ><span  class="text-white">{{ i.title }}</span> </ng-template>
+                  <p class="text-white">    {{i.details}}</p>
+
+                  <ul>
+                    <li class="text-white"> {{i.keywords}}</li>
+                  </ul>
+
+                 <p class="text-secondary"> {{i.localRelevance}}</p>
+
+
+
+                  <div>
+                    <button  class="btn btn-warning" matStepperPrevious>Back</button>
+                    <button class="btn btn-primary mx-1" matStepperNext>Next</button>
+                  </div>
+                </mat-step>
+
+              }
+              </mat-stepper>
+
+            </div>
+
+            <div class="col-md-4 mt-5">
+
+              <div class="row mt-5">
+                <div class="col-md mt-5">
+                  <div class="row mt-5">
+                    <div class="col-md-3 mt-5 col-sm-6 bottom-margin text-center counter-section wow fadeInUp sm-margin-bottom-ten animated" data-wow-duration="600ms" style="visibility: visible; animation-duration: 600ms; animation-name: fadeInUp;">
+                      <i class="fa fa-heart medium-icon text-danger"></i>
+                       <span class="timer text-white counter alt-font appear" data-to="180" data-speed="7000">205</span>
+                      <span class="counter-title text-white">Most viewers</span>
+                  </div>
+                  </div>
+
+
+
+                </div>
+              </div>
+
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </code>
+  </div>
+  <!-- From Uiverse.io by Li-Deheng -->
+
+</div>
+

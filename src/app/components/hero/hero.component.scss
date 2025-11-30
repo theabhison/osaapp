@@ -1,0 +1,56 @@
+.banner{
+  width: 100%;
+  height: 70vh;
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+  background-image: url('/assets/image/adobe.png');
+  object-fit: cover;
+  background-repeat: no-repeat;
+  // background-position:right;
+  background-position:center;
+  background-size: 60%;
+
+
+}
+.slider {
+
+  position: absolute;
+  width: 250px;
+  height: 200px;
+  top:30%;
+  left: calc(50% - 100px);
+  transform-style: preserve-3d;
+  transform: perspective(1000px);
+  animation: autoRun 20s linear infinite ;
+z-index: 2;
+background-color: transparent;
+// display: block;
+
+}
+
+@keyframes autoRun {
+  from{
+    transform: perspective(1000px) rotateX(-30deg) rotateY(0deg);
+  }
+to{
+  transform: perspective(1000px) rotateX(-30deg) rotateY(360deg);
+}
+}
+
+.banner .slider .item{
+  // background-color: red;
+  // width: 30px;
+
+  position: absolute;
+  inset: 0 0 0 0;
+  transform:
+  rotateY(calc( (var(--position) - 1) * (360 / var(--quantity)) * 1deg))
+  translateZ(250px);
+}
+img{
+  // width: 100%;
+  width: 60px;
+
+  object-fit: cover;
+}

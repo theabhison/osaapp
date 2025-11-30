@@ -1,0 +1,125 @@
+mat-form-field {
+  width: 100%;
+}
+
+button {
+  background-color: #002080;
+  color: white;
+}
+
+button:hover {
+  background-color: blue;
+  color: white;
+}
+
+.bottomside {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.card {
+  height: auto;
+}
+
+.alert-success {
+  width: 60%;
+  height: 10vh;
+  margin: auto;
+  position: absolute;
+  top: 12;
+  right: 12%;
+  z-index: 9999;
+}
+
+.notifty {
+  position: absolute;
+  background-color: white;
+  width: 28%;
+  height: 50px;
+  padding: 14px 0px;
+  right: 12px;
+  bottom: 85vh;
+  z-index: 999;
+  border: 1px solid lightgreen;
+  -webkit-box-shadow: 5px 5px 8px 1px rgba(59, 247, 97, 0.971);
+          box-shadow: 5px 5px 8px 1px rgba(59, 247, 97, 0.971);
+  border-radius: 5px;
+  -webkit-animation: bar 9s linear;
+          animation: bar 9s linear;
+}
+
+.notifty .fa-check {
+  color: green;
+}
+
+.notifty h6 {
+  color: green;
+}
+
+div.timebar {
+  width: 100%;
+  background-color: rgba(6, 205, 6, 0.981);
+  height: 5px;
+  border-radius: 5px;
+  -webkit-animation: anim 6s linear;
+          animation: anim 6s linear;
+}
+
+@-webkit-keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+@keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+@-webkit-keyframes bar {
+  0% {
+    right: 0;
+  }
+  50% {
+    right: 50px;
+  }
+}
+
+@keyframes bar {
+  0% {
+    right: 0;
+  }
+  50% {
+    right: 50px;
+  }
+}
+
+.addCard {
+  background-color: #fff;
+  -webkit-box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+          box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+  border-radius: 10px;
+}
+
+.boxcard {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  height: 95vh;
+}
+
+::ng-deep.mdc-text-field--filled {
+  background-color: #70707008 !important;
+}
+/*# sourceMappingURL=add-courses.component.css.map */

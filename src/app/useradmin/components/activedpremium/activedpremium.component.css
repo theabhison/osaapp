@@ -1,0 +1,33 @@
+.showsidebar {
+  position: absolute;
+  top: 20px;
+  height: 100vh;
+}
+
+.sidebar {
+  height: 100vh;
+  position: relative;
+  background-color: red;
+  overflow: scroll;
+}
+
+.sidebar::-webkit-scrollbar {
+  display: none;
+}
+
+::ng-deep.mdc-dialog__surface::-webkit-scrollbar {
+  display: none !important;
+}
+
+.bgchange:hover {
+  background-color: rgba(60, 69, 72, 0.958);
+  color: white;
+}
+
+.bgchange1:hover {
+  background-color: white !important;
+  border: 1px solid blue;
+  color: blue;
+  cursor: pointer;
+}
+/*# sourceMappingURL=activedpremium.component.css.map */

@@ -1,0 +1,14 @@
+
+<div class="container m-auto positive-relative">
+
+  <div *ngIf="show" class="early-bird-banner mt-5 d-flex align-items-center justify-content-center">
+
+    <h3>{{ title }}</h3>
+    <p>{{ message }}</p>
+    <small *ngIf="daysLeft > 0">
+      Offer expires in {{ daysLeft }} day{{ daysLeft > 1 ? 's' : '' }}!
+    </small>
+    <button mat-button class="text-dark" (click)="show=false"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+</div>
+

@@ -1,0 +1,184 @@
+
+<!-- <app-createtest (selec)></app-createtest> -->
+
+
+<div class="container">
+  <div class="row mt-4">
+    <div class="col-md">
+      <h3 class="text-center text-primary">Start your Onboarding Journey</h3>
+      <div class="progress " role="progressbar " aria-label="Example with label" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+        <div class="progress-bar " [ngStyle]="{'width': scorecard +'%'}">{{scorecard}}%  </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md">
+          Interview Schedule by Employer Name
+        </div>
+      </div>
+
+
+
+
+
+      <mat-stepper orientation="vertical" [linear]="isLinear" #stepper>
+        <mat-step [stepControl]="firstFormGroup">
+          <form [formGroup]="firstFormGroup">
+
+            <ng-template matStepLabel>
+              Personal Interview
+                <div class="scorecard">
+
+                  <p class="mt-3 ">{{firstscore}}%</p>
+                </div>
+
+            </ng-template>
+
+            <div class="card mt-3">
+              <div class="mac-header">
+                <span class="red"></span>
+                <span class="yellow"></span>
+                <span class="green"></span>
+              </div>
+              <p class="card-description">
+                <mat-form-field appearance="outline" class="w-100 mt-2">
+                  <mat-label>Feedback</mat-label>
+                  <input matInput placeholder="how was that !" formControlName="firstCtrl" required>
+                </mat-form-field>
+
+                <mat-radio-group aria-label="Select an option" formControlName="status">
+                  <mat-radio-button [value]="rejectvalue">Rejected</mat-radio-button>
+                  <mat-radio-button [value]="passedvalue">passed</mat-radio-button>
+                </mat-radio-group>
+              </p>
+
+            </div>
+            <div>
+              <button mat-button matStepperNext  (click)="addSorce()"    >Next</button>
+            </div>
+          </form>
+        </mat-step>
+        <mat-step [stepControl]="secondFormGroup">
+          <form [formGroup]="secondFormGroup">
+            <ng-template matStepLabel>Technical Interview
+
+              <div class="scorecard1">
+
+                <p class="mt-3 ">{{secondscore}}%</p>
+              </div>
+            </ng-template>
+
+            <div class="card mt-3">
+              <div class="mac-header">
+                <span class="red"></span>
+                <span class="yellow"></span>
+                <span class="green"></span>
+              </div>
+              <p class="card-description">
+                <mat-form-field appearance="outline" class="w-100 mt-2">
+                  <mat-label>Feedback</mat-label>
+                  <input matInput placeholder="how was that !" formControlName="secondCtrl" required>
+                </mat-form-field>
+                <mat-radio-group aria-label="Select an option" formControlName="status">
+                  <mat-radio-button [value]="rejectvalue">Rejected</mat-radio-button>
+                  <mat-radio-button [value]="passedvalue">passed</mat-radio-button>
+                </mat-radio-group>
+              </p>
+
+            </div>
+            <div>
+              <button mat-button matStepperPrevious>Back</button>
+              <button mat-button matStepperNext  (click)="technicalscore()" >Next</button>
+            </div>
+          </form>
+        </mat-step>
+        <mat-step [stepControl]="threeFormGroup">
+          <form [formGroup]="threeFormGroup">
+            <ng-template matStepLabel>Practical Interview
+              <div class="scorecard2">
+
+                <p class="mt-3 ">{{threescore}}%</p>
+              </div>
+            </ng-template>
+
+            <div class="card mt-3">
+              <div class="mac-header">
+                <span class="red"></span>
+                <span class="yellow"></span>
+                <span class="green"></span>
+              </div>
+              <p class="card-description">
+                <mat-form-field appearance="outline" class="w-100 mt-2">
+                  <mat-label>Feedback</mat-label>
+                  <input matInput placeholder="how was that !" formControlName="threeCtrl" required>
+                </mat-form-field>
+                <mat-radio-group aria-label="Select an option" formControlName="status">
+                  <mat-radio-button [value]="rejectvalue">Rejected</mat-radio-button>
+                  <mat-radio-button [value]="passedvalue">passed</mat-radio-button>
+                </mat-radio-group>
+              </p>
+
+            </div>
+            <div>
+              <button mat-button matStepperPrevious>Back</button>
+              <button mat-button matStepperNext (click)="practicalScore()">Next</button>
+            </div>
+          </form>
+        </mat-step>
+        <mat-step [stepControl]="fourFormGroup">
+          <form [formGroup]="fourFormGroup">
+            <ng-template matStepLabel>Hr Interview
+
+              <div class="scorecard3">
+
+                <p class="mt-3 ">{{fourscore}}%</p>
+              </div>
+
+            </ng-template>
+
+            <div class="card mt-3">
+              <div class="mac-header">
+                <span class="red"></span>
+                <span class="yellow"></span>
+                <span class="green"></span>
+              </div>
+              <p class="card-description">
+                <mat-form-field appearance="outline" class="w-100 mt-2">
+                  <mat-label>Feedback</mat-label>
+                  <input matInput placeholder="how was that !" formControlName="fourCtrl" required>
+                </mat-form-field>
+                <mat-radio-group aria-label="Select an option" formControlName="status">
+                  <mat-radio-button [value]="rejectvalue">Rejected</mat-radio-button>
+                  <mat-radio-button [value]="passedvalue">passed</mat-radio-button>
+                </mat-radio-group>
+              </p>
+
+            </div>
+            <div>
+              <button mat-button matStepperPrevious>Back</button>
+              <button mat-button matStepperNext (click)="hrScorce()" >submit</button>
+            </div>
+          </form>
+        </mat-step>
+        <mat-step *ngIf="offerLetterReleased">
+          <ng-template matStepLabel>Offer Letter</ng-template>
+          <div class="card">
+            <div class="card-body">
+              <p>Congratulations Dear,</p>
+              <p>We are pleased to offer you a position at our company. A formal offer letter has been sent to your email.</p>
+            </div>
+          </div>
+        </mat-step>
+        <mat-step *ngIf="scorecard <= 75 && disableAll">
+          <ng-template matStepLabel>Rejection Letter</ng-template>
+          <div class="card">
+            <div class="card-body">
+              <p>We regret to inform you that your application has been unsuccessful at this time.</p>
+            </div>
+          </div>
+        </mat-step>
+
+      </mat-stepper>
+
+    </div>
+  </div>
+</div>

@@ -1,0 +1,120 @@
+
+
+<section *ngIf="authService.isLoggedIn()" class="container bg-primary-subtle p-4">
+  <h2 class="text-center mb-3">Dashboard Overview</h2>
+
+  <div class="row g-4 d-flex flex-wrap justify-content-center">
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex">
+      <mat-card class="shadow-lg text-center d-flex flex-column justify-content-between w-100">
+        <div>
+          <mat-card-header class="d-flex justify-content-center">
+            <mat-icon style="font-size: 48px; color: #3f51b5;">group</mat-icon>
+          </mat-card-header>
+          <mat-card-title>Total Users</mat-card-title>
+          <mat-card-content>
+            <h3 class="text-primary">{{ userCount }}</h3>
+            <p>Registered Users</p>
+          </mat-card-content>
+        </div>
+        <mat-card-actions class="d-flex justify-content-center mt-auto">
+          <a routerLink="/useradmin/mainpanel/UserView">View Users</a>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex">
+      <mat-card class="shadow-lg p-3 text-center d-flex flex-column justify-content-between w-100">
+        <div>
+          <mat-card-header class="d-flex justify-content-center">
+            <mat-icon style="font-size: 48px; color: #4caf50;">verified_user</mat-icon>
+          </mat-card-header>
+          <mat-card-title>Active Employers</mat-card-title>
+          <mat-card-content>
+            <h3 class="text-success">{{ userLogin }}</h3>
+            <p>Currently Online</p>
+          </mat-card-content>
+        </div>
+        <mat-card-actions class="d-flex justify-content-center mt-auto">
+          <a routerLink="/useradmin/mainpanel/activate-user">View Activate</a>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex">
+      <mat-card class="shadow-lg p-3 text-center d-flex flex-column justify-content-between w-100">
+        <div>
+          <mat-card-header class="d-flex justify-content-center">
+            <mat-icon style="font-size: 48px; color: #ff9800;">shopping_cart</mat-icon>
+          </mat-card-header>
+          <mat-card-title>Total Courses</mat-card-title>
+          <mat-card-content>
+            <h3 class="text-warning">{{ courseLength }}</h3>
+            <p>Professional Courses : {{ professionalCourseCount }}</p>
+            <p>Crash Courses : {{ crashCourseCount }}</p>
+          </mat-card-content>
+        </div>
+        <mat-card-actions class="d-flex justify-content-center mt-auto">
+          <a routerLink="/useradmin/mainpanel/allCourses">View Courses</a>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex">
+      <mat-card class="shadow-lg p-3 text-center d-flex flex-column justify-content-between w-100">
+        <div>
+          <mat-card-header class="d-flex justify-content-center">
+            <mat-icon style="font-size: 48px; color: #e91e63;">attach_money</mat-icon>
+          </mat-card-header>
+          <mat-card-title>Interviewed Candidates</mat-card-title>
+          <mat-card-content>
+            <h3 class="text-danger">$0</h3>
+            <p></p>
+          </mat-card-content>
+        </div>
+        <mat-card-actions class="d-flex justify-content-center mt-auto">
+          <a routerLink="mainpanel/revenue">View Revenue</a>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex">
+      <mat-card class="shadow-lg p-3 text-center d-flex flex-column justify-content-between w-100">
+        <div>
+          <mat-card-header class="d-flex justify-content-center">
+            <mat-icon style="color: #e91e63;">card_membership</mat-icon>
+          </mat-card-header>
+          <mat-card-title>Premium Employers</mat-card-title>
+          <mat-card-content>
+            <h3 class="text-danger">$0</h3>
+            <p></p>
+          </mat-card-content>
+        </div>
+        <mat-card-actions class="d-flex justify-content-center mt-auto">
+          <a routerLink="/useradmin/mainpanel/activepremium">View Revenue</a>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+    <div class="col-md-3 col-sm-6 d-flex">
+      <mat-card class="shadow-lg p-3 rounded-3 text-center d-flex flex-column w-100 h-100">
+        <mat-card-header class="d-flex justify-content-center pb-2">
+          <mat-icon style="font-size: 48px; height: 48px; width: 48px; color: #3cff00;">person</mat-icon>
+        </mat-card-header>
+        <mat-card-content class="flex-grow-1 d-flex flex-column justify-content-center">
+          <mat-card-title class="fs-5 fw-semibold mb-2">Interviewed</mat-card-title>
+          <a routerLink="/useradmin/mainpanel/premium-candidates/view-premium-candidate"
+             class="text-decoration-none text-primary mb-1 d-block">
+            Premium: {{ premiumCandidatesCount }}
+          </a>
+          <p class="text-muted mb-0">All: {{ candidatesCounts }}</p>
+        </mat-card-content>
+        <mat-card-actions class="pt-3">
+          <a routerLink="/useradmin/mainpanel/candidates/view-candidate"
+             class="text-decoration-none text-primary fw-medium">View Candidates</a>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+  </div>
+</section>
+
+<app-adminfooter></app-adminfooter>
+

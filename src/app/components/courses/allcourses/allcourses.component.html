@@ -1,0 +1,76 @@
+<div class="row mt-5">
+  <div class="container-fluid mt-4">
+    <div class="container mt-xxl-5">
+
+    </div>
+    <div class="col-12 text-center mb-4">
+      <h2 class="fw-semibold text-primary-emphasis p-2 rounded">
+        <i class="fas fa-laptop me-2 text-warning"></i>
+        Explore Our Best Courses
+      </h2>
+      <p class="text-muted lead">
+          <i class="fas fa-laptop me-2 text-success"></i>
+          Unlock your potential with our curated selection of top-rated courses
+      </p>
+    </div>
+
+    <div class="container">
+      <ul class="nav justify-content-center custom-list">
+
+        <li class="nav-item p-2 border me-2">
+          <a class="nav-link custom-link" routerLink="/software-courses/professional-course" routerLinkActive="active-link">Professional Course</a>
+        </li>
+        <li class="nav-item p-2 border me-2">
+          <a class="nav-link custom-link" routerLink="/software-courses/crash-course" routerLinkActive="active-link">Crash Course</a>
+        </li>
+      </ul>
+    </div>
+
+
+  </div>
+</div>
+
+<div class="row">
+  <h2 class="text-center p-3 text-primary">What would you like to learn?</h2>
+  <div class="col-lg-10 col-md-10 col-sm m-auto">
+    <div class="row p-2">
+      @for (i of courses; track $index) {
+
+      <div class="col-lg-3 ">
+        <div class="card mt-2 mb-2 "  (click)="  selectCourseBy(i)">
+
+          <img class="card-image" src="/assets/image/Angular.webp" alt="Card Image" />
+          <div class="card-content">
+            <div class="card__content">
+              <h2 class="card-title fw-medium">
+                <i class="fas fa-book me-1"></i> {{ i.course_name }}
+                <p class="mb-1 text-warning">
+                  <i class="fas fa-star"></i> {{ i.rating }}
+                </p>
+              </h2>
+              <p class="card-text text-muted">{{ i.description }}</p>
+              <p class="mb-0 text-truncate">
+                <i class="fas fa-certificate"></i> {{ i.certification }}
+              </p>
+              <div class="mt-2 d-flex justify-content-between align-items-center">
+                <p class="mb-1 text-success fs-6">
+                  <i class="fas"></i>Price :  {{ i.price  }}
+                </p>
+
+                <button mat-stroked-button color="primary" class="w-50">
+                  <i class="fa fa-shopping-cart"></i> Buy Now
+                </button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      }
+    </div>
+  </div>
+</div>
+
+<app-instructor></app-instructor>
+

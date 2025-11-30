@@ -1,0 +1,106 @@
+// 
+section.bg-light {
+  background-color: transparent !important;
+  color: #333;
+}
+
+/* Global text accents */
+.text-success {
+  color: #28a745 !important;
+}
+.text-muted {
+  color: #6c757d !important;
+}
+
+
+.text-accent-blue {
+  color: #007bff;
+  // border: 2px solid  #007bff !important;
+  box-shadow: 0px 0px 15px 0px  #007bff !important;
+}
+.text-accent-orange {
+  color: #fd7e14;
+  // border: 2px solid  #fd7e14 !important;
+  box-shadow: 0px 0px 15px 0px  #fd7e14 !important;
+}
+.text-accent-pink {
+  color: #e83e8c;
+  // border: 2px solid  #e83e8c !important;
+  box-shadow: 0px 0px 15px 0px  #e83e8c !important;
+}
+
+
+.card {
+  border-radius: 1rem;
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(40, 167, 69, 0.15);
+}
+
+
+mat-icon {
+  font-size: 2.5rem;
+  color: #28a745;
+  transition: transform 0.3s ease;
+}
+.card:hover mat-icon {
+  transform: scale(1.1);
+}
+
+
+h1, h3, h5 {
+  font-weight: 600;
+}
+
+
+h3.text-success {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+#testimonialCarousel .card {
+  border-left: 5px solid #28a745;
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.7s ease forwards;
+}
+.fade-in-up.delay-1 { animation-delay: 0.2s; }
+.fade-in-up.delay-2 { animation-delay: 0.4s; }
+.fade-in-up.delay-3 { animation-delay: 0.6s; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #28a745;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+/* Responsive Image Styling */
+img.img-fluid {
+  border-radius: 1rem;
+  border: 2px solid #28a745;
+}
+
+/* Section spacing overrides if needed */
+section.bg-light .row {
+  margin-bottom: 2rem;
+}
+
+/* Footer */
+app-footer {
+  margin-top: 3rem;
+}

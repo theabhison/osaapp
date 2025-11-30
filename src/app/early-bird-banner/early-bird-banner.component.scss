@@ -1,0 +1,71 @@
+.early-bird-banner {
+  background: linear-gradient(135deg, #d6edd9, #ebffe6);
+  border: 1px solid #3dd406;
+  border-left: 3px solid #32fa1c;
+  border-radius: 12px;
+  padding: 5px 20px;
+  margin: 40px auto;
+  // max-width: 700px;
+  width: auto;
+
+  font-family: 'Georgia', serif;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  position: absolute;
+  z-index: 99999;
+  // left: 18px;
+  top: 10px;
+  animation: fadeInSlide 0.6s ease-in-out;
+}
+
+.early-bird-banner h3 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: #04410b;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.early-bird-banner p {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  color: #ec0909;
+  line-height: 1.5;
+}
+
+.early-bird-banner small {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 0.95rem;
+  color: #26f00f;
+  background-color: #0b0b0b;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-style: italic;
+  border: 1px solid #91ff97;
+}
+
+/* Dismiss Button */
+.early-bird-banner .text-end {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.2rem;
+  color: #999;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.early-bird-banner .text-end:hover {
+  color: #ff4d4f;
+}
+
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

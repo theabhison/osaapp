@@ -1,0 +1,25 @@
+.admin-footer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: end;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 100%;
+  font-size: 14px;
+  background: #222;
+  color: #ccc;
+}
+
+.admin-footer a {
+  text-decoration: none;
+  color: #f8d210;
+}
+
+.admin-footer a:hover {
+  color: #f39c12;
+}
+/*# sourceMappingURL=adminfooter.component.css.map */

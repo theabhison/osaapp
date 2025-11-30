@@ -1,0 +1,1152 @@
+<div class="container ">
+
+  <div class="row mt-4">
+    <div class="col-md-10 m-auto position-relative">
+      <span class="mt-2 text-end backview"> <button mat-fab routerLink="/useradmin/mainpanel/employers/view-employer" ><i class="fa-solid fa-backward"></i></button></span>
+      <mat-accordion class="example-headers-align">
+        <mat-expansion-panel
+        [expanded]="step() === 0" (opened)="setStep(0)"
+
+
+          class="banner"
+        >
+          <mat-expansion-panel-header>
+            <mat-panel-title> Employer Registration </mat-panel-title>
+            <mat-panel-description> </mat-panel-description>
+          </mat-expansion-panel-header>
+
+          <div class="container cardEm m-auto">
+            <div class="row mt-2 px-2 m-auto">
+              <div>
+                <div class="innerFrm">
+                  <div class="row empCard">
+                    <div class="col-lg col-sm frmCard">
+                      <form [formGroup]="empolyerFrm">
+                        <div class="row m-auto">
+                          <div class="col-lg-3 px-1 py-1">
+                            <mat-form-field appearance="outline">
+                              <mat-label
+                                >Employer name <span class="text-danger"></span
+                              ></mat-label>
+                              <input matInput formControlName="employername" />
+                            </mat-form-field>
+                          </div>
+
+                          <div class="col-lg-3 px-1 py-1">
+                            <mat-form-field appearance="outline">
+                              <mat-label
+                                >Email <span class="text-danger"></span
+                              ></mat-label>
+                              <input
+                                matInput
+                                placeholder="abc@gmail.com"
+                                formControlName="email"
+                              />
+
+                              <mat-error>Email is required...</mat-error>
+                            </mat-form-field>
+                          </div>
+
+                          <div class="col-lg-3 px-1 py-1">
+                            <mat-form-field appearance="outline">
+                              <mat-label
+                                >Password <span class="text-danger"> </span
+                              ></mat-label>
+                              <input
+                              type="password"
+                                matInput
+                                placeholder="password"
+                                formControlName="password"
+                              />
+                              <mat-error>password is required...</mat-error>
+                            </mat-form-field>
+                          </div>
+                          <div class="col-lg-3 px-1 py-1">
+                            <mat-form-field appearance="outline">
+                              <mat-label
+                                >Confirm Password
+                                <span class="text-danger"> </span
+                              ></mat-label>
+                              <input
+                                matInput
+                                type="password"
+                                placeholder="confirm password "
+                                formControlName="confirmpassword"
+                              />
+                              <mat-error>Confrim password...</mat-error>
+                            </mat-form-field>
+                          </div>
+                        </div>
+
+                        <div class="row m-auto">
+                          <div class="col-lg-3 px-1 py-1">
+                            <mat-form-field appearance="outline">
+                              <mat-label> Industry Type</mat-label>
+                              <mat-select
+                                placeholder="Selected industry type"
+                                formControlName="industryType"
+                              >
+                                @for (i of options; track i) {
+                                <mat-option [value]="i.name">{{
+                                  i.name
+                                }}</mat-option>
+                                }
+                              </mat-select>
+                              <mat-error></mat-error>
+                            </mat-form-field>
+                          </div>
+
+                          <div class="col-lg-3 px-1 py-1">
+                            <mat-form-field appearance="outline">
+                              <mat-label> Company Type</mat-label>
+                              <mat-select
+                                placeholder="Selected company type"
+                                formControlName="companyType"
+                              >
+                                @for (i of companies1; track i) {
+                                <mat-option [value]="i.name">{{
+                                  i.name
+                                }}</mat-option>
+                                }
+                              </mat-select>
+                            </mat-form-field>
+                          </div>
+                          <div class="col-lg-3 px-1 py-1">
+                            <mat-form-field appearance="outline">
+                              <mat-label
+                                >Pin Code <span class="text-danger"> </span
+                              ></mat-label>
+                              <input
+                                matInput
+                                placeholder=""
+                                formControlName="pinCode"
+                              />
+                              <mat-error>pin code is not valid...</mat-error>
+                            </mat-form-field>
+                          </div>
+                          <div class="col-lg-3 px-1 py-1">
+                            <mat-form-field appearance="outline">
+                              <mat-label
+                                >Country <span class="text-danger"></span
+                              ></mat-label>
+                              <input
+                                matInput
+                                placeholder=""
+                                formControlName="country"
+                              />
+                            </mat-form-field>
+                          </div>
+                        </div>
+
+                        <div class="row m-auto">
+                          <div class="col-lg-3 px-1 py-1">
+                            <mat-form-field appearance="outline">
+                              <mat-label
+                                >State <span class="text-danger"> </span
+                              ></mat-label>
+                              <input
+                                matInput
+                                placeholder=""
+                                formControlName="state"
+                              />
+                            </mat-form-field>
+                          </div>
+                          <div class="col-lg-3 px-1 py-1">
+                            <mat-form-field appearance="outline">
+                              <mat-label
+                                >City <span class="text-danger"> </span
+                              ></mat-label>
+                              <input
+                                matInput
+                                placeholder=""
+                                formControlName="city"
+                              />
+                              <mat-error>City is required...</mat-error>
+                            </mat-form-field>
+                          </div>
+                          <div class="col-lg-3 px-1 py-1">
+                            <mat-form-field appearance="outline">
+                              <mat-label
+                                >Contact No. <span class="text-danger"> </span
+                              ></mat-label>
+                              <input
+                                matInput
+                                placeholder=""
+                                formControlName="contactNumber"
+                              />
+                              <mat-error>phone no is required...</mat-error>
+                            </mat-form-field>
+                          </div>
+                          <div class="col-lg-3 px-1 py-1">
+                            <mat-form-field appearance="outline">
+                              <mat-label
+                                >Contact Person
+                                <span class="text-danger"> </span
+                              ></mat-label>
+                              <input
+                                matInput
+                                placeholder=""
+                                formControlName="contactPerson"
+                              />
+                            </mat-form-field>
+                          </div>
+                        </div>
+
+                        <div class="row m-auto"></div>
+
+                        <div class="row m-auto">
+                          <div class="col-lg px-1 py-1">
+                            <mat-form-field appearance="outline">
+                              <mat-label
+                                >Address <span class="text-danger"> </span
+                              ></mat-label>
+                              <textarea
+                                matInput
+                                placeholder="Enter Address.."
+                                formControlName="address"
+                              ></textarea>
+                            </mat-form-field>
+                          </div>
+                        </div>
+                        <!--  -->
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row px-5">
+            <div class="col-lg d-flex justify-content-end">
+              <button mat-fab (click)="nextStep()">
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </mat-expansion-panel>
+
+        <mat-expansion-panel
+          [expanded]="step() === 1"
+          (opened)="setStep(1)"
+          hideToggle
+        >
+          <mat-expansion-panel-header>
+            <mat-panel-title> Professional details </mat-panel-title>
+            <mat-panel-description>
+              <p></p>
+
+              <mat-icon color="primary">{{step()==1?'done':'add'}}</mat-icon>
+            </mat-panel-description>
+          </mat-expansion-panel-header>
+
+          <form [formGroup]="professionalDetailsForm" (ngSubmit)="onSubmit()">
+
+              <mat-card-header>
+                <mat-card-title>Professional Details</mat-card-title>
+              </mat-card-header>
+              <mat-card-content>
+                <div class="row">
+                  <div class="col-md-3">
+                    <mat-form-field appearance="outline" class="w-100">
+                      <mat-label>GST Number</mat-label>
+                      <input matInput formControlName="gstNumber" required />
+                      <mat-error
+                        *ngIf="
+                          professionalDetailsForm
+                            .get('gstNumber')
+                            ?.hasError('required')
+                        "
+                      >
+                        GST Number is required
+                      </mat-error>
+                    </mat-form-field>
+                  </div>
+                  <div class="col-md-3">
+                    <mat-form-field appearance="outline" class="w-100">
+                      <mat-label>Number of Employees</mat-label>
+                      <input
+                        matInput
+                        type="number"
+                        formControlName="employeeCount"
+                        required
+                      />
+                      <mat-error
+                        *ngIf="
+                          professionalDetailsForm
+                            .get('employeeCount')
+                            ?.hasError('required')
+                        "
+                      >
+                        Number of Employees is required
+                      </mat-error>
+                      <mat-error
+                        *ngIf="
+                          professionalDetailsForm
+                            .get('employeeCount')
+                            ?.hasError('min')
+                        "
+                      >
+                        Number of Employees must be at least 1
+                      </mat-error>
+                    </mat-form-field>
+                  </div>
+                  <div class="col-md-3">
+                    <mat-form-field appearance="outline" class="w-100">
+                      <mat-label>Company Type</mat-label>
+                      <mat-select formControlName="companyType" required>
+                        <mat-option value="privateLimited"
+                          >Private Limited</mat-option
+                        >
+                        <mat-option value="publicLimited"
+                          >Public Limited</mat-option
+                        >
+                        <mat-option value="proprietorship"
+                          >Proprietorship</mat-option
+                        >
+                      </mat-select>
+                      <mat-error
+                        *ngIf="
+                          professionalDetailsForm
+                            .get('companyType')
+                            ?.hasError('required')
+                        "
+                      >
+                        Company Type is required
+                      </mat-error>
+                    </mat-form-field>
+                  </div>
+                  <div class="col-md-3">
+                    <mat-form-field appearance="outline" class="w-100">
+                      <mat-label>Industry</mat-label>
+                      <input matInput formControlName="industry" required />
+                      <mat-error
+                        *ngIf="
+                          professionalDetailsForm
+                            .get('industry')
+                            ?.hasError('required')
+                        "
+                      >
+                        Industry is required
+                      </mat-error>
+                    </mat-form-field>
+                  </div>
+                </div>
+
+                <div class="row">
+                  <div class="col-md">
+                    <div formGroupName="proprietor">
+                      <h4>Proprietor Details</h4>
+                      <div class="row">
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Name</mat-label>
+                            <input matInput formControlName="name" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Email</mat-label>
+                            <input
+                              matInput
+                              type="email"
+                              formControlName="email"
+                            />
+                          </mat-form-field>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <h4>Founder</h4>
+                  <mat-checkbox color="primary" color="primary" color="primary" formControlName="is_founder"
+                    >Is Founder</mat-checkbox
+                  >
+                  <div
+                    formArrayName="founder_details"
+                    *ngIf="professionalDetailsForm.get('is_founder')?.value"
+                  >
+                    <div
+                      *ngFor="
+                        let founder of founder_details.controls;
+                        let i = index
+                      "
+                      [formGroupName]="i"
+                    >
+                      <h5>Founder {{ i + 1 }}</h5>
+                      <div class="row">
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Name</mat-label>
+                            <input matInput formControlName="name" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Email</mat-label>
+                            <input
+                              matInput
+                              type="email"
+                              formControlName="email"
+                            />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Password</mat-label>
+                            <input matInput formControlName="password" />
+                          </mat-form-field>
+                        </div>
+                        </div>
+                        <div class="row">
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Status</mat-label>
+                            <input matInput formControlName="status" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Joining Date</mat-label>
+                            <input matInput formControlName="joining_Date" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>End Date</mat-label>
+                            <input matInput formControlName="endDate" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-12">
+                          <button
+                            mat-icon-button
+                            type="button"
+                            (click)="removeFounder(i)"
+                          >
+                            <mat-icon>delete</mat-icon>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <button
+                      mat-raised-button
+                      type="button"
+                      (click)="addFounder()"
+                    >
+                      Add Founder
+                    </button>
+                  </div>
+                </div>
+
+                <div>
+                  <h4>Co-Founder</h4>
+                  <mat-checkbox color="primary" color="primary" color="primary" color="primary" formControlName="is_co_founder"
+                    >Is Co-Founder</mat-checkbox
+                  >
+                  <div
+                    formArrayName="co_founder_details"
+                    *ngIf="professionalDetailsForm.get('is_co_founder')?.value"
+                  >
+                    <div
+                      *ngFor="
+                        let coFounder of co_founder_details.controls;
+                        let i = index
+                      "
+                      [formGroupName]="i"
+                    >
+                      <h5>Co-Founder {{ i + 1 }}</h5>
+                      <div class="row">
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Name</mat-label>
+                            <input matInput formControlName="name" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Email</mat-label>
+                            <input
+                              matInput
+                              type="email"
+                              formControlName="email"
+                            />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Password</mat-label>
+                            <input matInput formControlName="password" />
+                          </mat-form-field>
+                        </div>
+                        </div>
+                        <div class="row">
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Status</mat-label>
+                            <input matInput formControlName="status" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Joining Date</mat-label>
+                            <input matInput formControlName="joining_Date" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>End Date</mat-label>
+                            <input matInput formControlName="endDate" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-12">
+                          <button
+                            mat-icon-button
+                            type="button"
+                            (click)="removeCoFounder(i)"
+                          >
+                            <mat-icon>delete</mat-icon>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <button
+                      mat-raised-button
+                      type="button"
+                      (click)="addCoFounder()"
+                    >
+                      Add Co-Founder
+                    </button>
+                  </div>
+                </div>
+
+                <div>
+                  <h4>VP</h4>
+                  <mat-checkbox color="primary" color="primary" color="primary" color="primary" formControlName="Isvp">Is VP</mat-checkbox>
+                  <div
+                    formArrayName="vp_details"
+                    *ngIf="professionalDetailsForm.get('Isvp')?.value"
+                  >
+                    <div
+                      *ngFor="let vp of vp_details.controls; let i = index"
+                      [formGroupName]="i"
+                    >
+                      <h5>VP {{ i + 1 }}</h5>
+                      <div class="row">
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Name</mat-label>
+                            <input matInput formControlName="name" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Email</mat-label>
+                            <input
+                              matInput
+                              type="email"
+                              formControlName="email"
+                            />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Password</mat-label>
+                            <input matInput formControlName="password" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Status</mat-label>
+                            <input matInput formControlName="status" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Joining Date</mat-label>
+                            <input matInput formControlName="joining_Date" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>End Date</mat-label>
+                            <input matInput formControlName="endDate" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-12">
+                          <button
+                            mat-icon-button
+                            type="button"
+                            (click)="removeVP(i)"
+                          >
+                            <mat-icon>delete</mat-icon>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <button mat-raised-button type="button" (click)="addVP()">
+                      Add VP
+                    </button>
+                  </div>
+                </div>
+
+                <div>
+                  <h4>CTO</h4>
+                  <mat-checkbox color="primary" color="primary" color="primary" formControlName="is_cto">Is CTO</mat-checkbox>
+                  <div
+                    formArrayName="ctodetails"
+                    *ngIf="professionalDetailsForm.get('is_cto')?.value"
+                  >
+                    <div
+                      *ngFor="let cto of cto_details.controls; let i = index"
+                      [formGroupName]="i"
+                    >
+                      <h5>CTO {{ i + 1 }}</h5>
+                      <div class="row">
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Name</mat-label>
+                            <input matInput formControlName="name" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Email</mat-label>
+                            <input
+                              matInput
+                              type="email"
+                              formControlName="email"
+                            />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Password</mat-label>
+                            <input matInput formControlName="password" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Status</mat-label>
+                            <input matInput formControlName="status" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>Joining Date</mat-label>
+                            <input matInput formControlName="joining_Date" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-4">
+                          <mat-form-field appearance="outline" class="w-100">
+                            <mat-label>End Date</mat-label>
+                            <input matInput formControlName="endDate" />
+                          </mat-form-field>
+                        </div>
+                        <div class="col-md-12">
+                          <button
+                            mat-icon-button
+                            type="button"
+                            (click)="removeCTO(i)"
+                          >
+                            <mat-icon>delete</mat-icon>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="d-flex justify-content-end align-items-center mb-3">
+
+                      <button mat-raised-button type="button" (click)="addCTO()">
+                        <i class="fa-solid fa-plus"></i>
+
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div formArrayName="directors">
+                  <h4 class="d-flex justify-content-between">Directors  <button
+                    class="text-end "
+                      mat-fab
+                      type="button"
+                      (click)="addDirector()"
+                    >
+                    <i class="fa-solid fa-plus"></i>
+                    </button></h4>
+                  <div
+                    *ngFor="let director of directors.controls; let i = index"
+                    [formGroupName]="i"
+                  >
+                    <div class="row">
+                      <div class="col-md-5">
+                        <mat-form-field appearance="outline" class="w-100">
+                          <mat-label>Name</mat-label>
+                          <input matInput formControlName="name" />
+                        </mat-form-field>
+                      </div>
+                      <div class="col-md-5">
+                        <mat-form-field appearance="outline" class="w-100">
+                          <mat-label>Email</mat-label>
+                          <input
+                            matInput
+                            type="email"
+                            formControlName="email"
+                          />
+                        </mat-form-field>
+                      </div>
+                      <div class="col-md-2">
+                        <button
+                          mat-icon-button
+                          type="button"
+                          (click)="removeDirector(i)"
+                        >
+                          <mat-icon>delete</mat-icon>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+
+                </div>
+
+                <div formGroupName="hrDetails">
+                  <h4>HR Details</h4>
+                  <div class="row">
+                    <div class="col-md-4">
+                      <mat-form-field appearance="outline" class="w-100">
+                        <mat-label>Name</mat-label>
+                        <input matInput formControlName="name" />
+                      </mat-form-field>
+                    </div>
+                    <div class="col-md-4">
+                      <mat-form-field appearance="outline" class="w-100">
+                        <mat-label>Department</mat-label>
+                        <input matInput formControlName="department" />
+                      </mat-form-field>
+                    </div>
+                  </div>
+                </div>
+
+                <mat-form-field appearance="outline" class="w-100">
+                  <mat-label>Company Established Year</mat-label>
+                  <input
+                    matInput
+                    type="number"
+                    formControlName="establishedYear"
+                    required
+                  />
+                  <mat-error
+                    *ngIf="
+                      professionalDetailsForm
+                        .get('establishedYear')
+                        ?.hasError('required')
+                    "
+                  >
+                    Established Year is required
+                  </mat-error>
+                  <mat-error
+                    *ngIf="
+                      professionalDetailsForm
+                        .get('establishedYear')
+                        ?.hasError('min')
+                    "
+                  >
+                    Established Year must be at least 1900
+                  </mat-error>
+                  <mat-error
+                    *ngIf="
+                      professionalDetailsForm
+                        .get('establishedYear')
+                        ?.hasError('max')
+                    "
+                  >
+                    Established Year cannot be in the future
+                  </mat-error>
+                </mat-form-field>
+              </mat-card-content>
+            <div class="row">
+              <div class="col-md d-flex justify-content-end">
+                <button mat-fab type="submit">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+
+              </div>
+            </div>
+
+          </form>
+        </mat-expansion-panel>
+
+        <mat-expansion-panel
+          [expanded]="step() === 2"
+          (opened)="setStep(2)"
+          hideToggle
+        >
+          <mat-expansion-panel-header>
+            <mat-panel-title>Package Details </mat-panel-title>
+            <mat-panel-description>
+              <p></p>
+              <mat-icon color="primary">{{step()==2?'done':'add'}}</mat-icon>
+            </mat-panel-description>
+          </mat-expansion-panel-header>
+          <form [formGroup]="packageDetailsForm" (ngSubmit)="onSubmit1()">
+
+              <mat-card-header>
+                <mat-card-title>Package Details</mat-card-title>
+              </mat-card-header>
+              <mat-card-content>
+                <div class="row">
+
+                  <div class="col-12 col-md-3">
+                    <mat-form-field appearance="outline" class="w-100">
+                      <mat-label>Package Name</mat-label>
+                      <input  matInput formControlName="package_name" required />
+                      <mat-error *ngIf="packageDetailsForm.get('package_name')?.hasError('required')">
+                        Package Name is required
+                      </mat-error>
+                    </mat-form-field>
+                  </div>
+
+                  <div class="col-12 col-md-3">
+                    <mat-form-field appearance="outline" class="w-100">
+                      <mat-label>Package Start Date</mat-label>
+                      <input matInput type="number" formControlName="package_start_date" required />
+                      <mat-error *ngIf="packageDetailsForm.get('package_start_date')?.hasError('required')">
+                        Package Start Date is required
+                      </mat-error>
+                      <mat-error *ngIf="packageDetailsForm.get('package_start_date')?.hasError('min')">
+                        Package Start Date must be at least 1900
+                      </mat-error>
+                      <mat-error *ngIf="packageDetailsForm.get('package_start_date')?.hasError('max')">
+                        Package Start Date cannot be in the future
+                      </mat-error>
+                    </mat-form-field>
+                  </div>
+                  <div class="col-12 col-md-3">
+                    <mat-form-field appearance="outline" class="w-100">
+                      <mat-label>Package End Date</mat-label>
+                      <input matInput type="number" formControlName="package_end_date" required />
+                      <mat-error *ngIf="packageDetailsForm.get('package_end_date')?.hasError('required')">
+                        Package End Date is required
+                      </mat-error>
+                      <mat-error *ngIf="packageDetailsForm.get('package_end_date')?.hasError('min')">
+                        Package End Date must be at least 1900
+                      </mat-error>
+                    </mat-form-field>
+                  </div>
+
+                </div>
+
+
+
+                <div class="row">
+                  <div class="col-12 col-md-3">
+                    <mat-checkbox color="primary" color="primary" color="primary" formControlName="is_expired">Is Expired</mat-checkbox>
+                  </div>
+                  <div class="col-12 col-md-3">
+                    <mat-checkbox color="primary" color="primary" color="primary" formControlName="send_weekly_mail_remainder">Send Weekly Mail Reminder</mat-checkbox>
+                  </div>
+                </div>
+
+
+              </mat-card-content>
+
+              <div class="row">
+                <div class="col-md d-flex justify-content-end">
+                  <button mat-fab  type="submit">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+
+                </div>
+              </div>
+
+          </form>
+        </mat-expansion-panel>
+        <mat-expansion-panel
+          [expanded]="step() === 3"
+          (opened)="setStep(3)"
+          hideToggle
+        >
+          <mat-expansion-panel-header>
+            <mat-panel-title>Previous Company Details </mat-panel-title>
+            <mat-panel-description>
+              <p></p>
+              <mat-icon color="primary">{{step()==3?'done':'add'}}</mat-icon>
+            </mat-panel-description>
+          </mat-expansion-panel-header>
+
+          <form [formGroup]="hiredDetailsForm" (ngSubmit)="onSubmit2()">
+            <h4>Previous Company Details</h4>
+
+            <mat-form-field appearance="outline" class="w-100">
+              <mat-label>Total Candidates</mat-label>
+              <input matInput type="number" formControlName="total_candidates" required />
+            </mat-form-field>
+
+            <div formArrayName="experience_Level">
+              <h4 class="d-flex justify-content-between">
+                Experience Levels
+                <button
+                  mat-fab
+                  color="primary"
+                  type="button"
+                  (click)="addExperienceLevel()"
+                >
+                <i class="fa-solid fa-plus"></i>
+                </button>
+              </h4>
+              <div
+                *ngFor="let level of experienceLevelFormArray.controls; let i = index"
+                [formGroupName]="i"
+              >
+
+                  <mat-card-content>
+                    <div class="row">
+                      <div class="col-md-4">
+                        <mat-form-field appearance="outline" class="w-100">
+                          <mat-label>Level</mat-label>
+                          <input matInput formControlName="level" required />
+                        </mat-form-field>
+                        <mat-checkbox color="primary" color="primary" color="primary" formControlName="isActive">Is Active</mat-checkbox>
+                      </div>
+                      <div class="col-md-4">
+                        <div formGroupName="months">
+                          <div>
+                            <mat-form-field appearance="outline" class="w-100">
+                              <mat-label>Months</mat-label>
+                              <input matInput type="number" formControlName="value" />
+                            </mat-form-field>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-md-4">
+                        <div formGroupName="years">
+                          <div>
+                            <mat-form-field appearance="outline" class="w-100">
+                              <mat-label>Years</mat-label>
+                              <input matInput type="number" formControlName="value" />
+                            </mat-form-field>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </mat-card-content>
+
+              </div>
+            </div>
+
+            <div formArrayName="candidates_details">
+              <h4 class="d-flex justify-content-between">
+                Candidates Details
+                <button
+                  mat-fab
+                  color="primary"
+                  type="button"
+                  (click)="addCandidatesDetails()"
+                >
+                <i class="fa-solid fa-plus"></i>
+                </button>
+              </h4>
+              <div
+                *ngFor="
+                  let candidate of candidatesDetailsFormArray.controls;
+                  let i = index
+                "
+                [formGroupName]="i"
+              >
+
+                  <mat-card-content>
+                    <mat-form-field appearance="outline" class="w-100">
+                      <mat-label>Name</mat-label>
+                      <input matInput formControlName="name" required />
+                    </mat-form-field>
+
+                    <div formArrayName="offer_letters_generated">
+                      <h5 class="d-flex justify-content-between">
+                        Offer Letters Generated
+                        <button
+                        [disabled]="true"
+                          mat-fab
+                          color="primary"
+                          type="button"
+                          (click)="addOfferLettersGenerated(i)"
+                        >
+                        <i class="fa-solid fa-plus"></i>
+                        </button>
+                      </h5>
+                      <div
+                        *ngFor="
+                          let offerLetter of getOfferLettersGeneratedFormArray(i)
+                            .controls;
+                          let j = index
+                        "
+                        [formGroupName]="j"
+                      >
+
+                          <mat-card-content>
+                            <mat-form-field appearance="outline" class="w-100">
+                              <mat-label>Joining Date</mat-label>
+                              <input
+                                matInput
+                                formControlName="Generated_Date"
+                                type="date"
+                              />
+                            </mat-form-field>
+
+                            <div formGroupName="probession_Period">
+                              <h5>Probation Period</h5>
+
+                              <div class="row">
+                                <div class="col-md-4">
+                                  <mat-form-field appearance="outline" class="w-100">
+                                    <mat-label>Value</mat-label>
+                                    <input
+                                      matInput
+                                      type="number"
+                                      formControlName="value"
+                                    />
+                                  </mat-form-field>
+                                </div>
+                                <div class="col-md-4">
+                                  <mat-form-field appearance="outline" class="w-100">
+                                    <mat-label>Joining Date</mat-label>
+                                    <input
+                                      matInput
+                                      formControlName="joining_Date"
+                                      type="date"
+                                    />
+                                  </mat-form-field>
+                                </div>
+                                <div class="col-md-4">
+                                  <mat-form-field appearance="outline" class="w-100">
+                                    <mat-label>Designation</mat-label>
+                                    <input matInput formControlName="designation" />
+                                  </mat-form-field>
+                                </div>
+                              </div>
+                            </div>
+
+                            <div formGroupName="notice_period">
+                              <div class="row">
+                                <h5>Notice Period</h5>
+                                <div class="col-md-3">
+                                  <mat-form-field appearance="outline" class="w-100">
+                                    <mat-label>Value</mat-label>
+                                    <input
+                                      matInput
+                                      type="number"
+                                      formControlName="value"
+                                    />
+                                  </mat-form-field>
+                                </div>
+                                <div class="col-md-3">
+                                  <mat-form-field appearance="outline" class="w-100">
+                                    <mat-label>Salary</mat-label>
+                                    <input
+                                      matInput
+                                      type="number"
+                                      formControlName="salary"
+                                    />
+                                  </mat-form-field>
+                                </div>
+                                <div class="col-md-3">
+                                  <mat-form-field appearance="outline" class="w-100">
+                                    <mat-label>Location</mat-label>
+                                    <input matInput formControlName="location" />
+                                  </mat-form-field>
+                                </div>
+                                <div class="col-md-3">
+                                  <div formGroupName="status">
+                                    <mat-form-field appearance="outline" class="w-100">
+                                      <mat-label>Status</mat-label>
+                                      <input matInput formControlName="value" />
+                                    </mat-form-field>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </mat-card-content>
+
+                      </div>
+                    </div>
+                  </mat-card-content>
+
+              </div>
+            </div>
+
+            <div formArrayName="sendtenure">
+              <h4 class="d-flex justify-content-between">
+                Send Tenure
+                <button
+                  mat-fab
+                  color="primary"
+                  type="button"
+                  (click)="addSendTenure()"
+                >
+                <i class="fa-solid fa-plus"></i>
+                </button>
+              </h4>
+              <div
+                *ngFor="let tenure of sendTenureFormArray.controls; let i = index"
+                [formGroupName]="i"
+              >
+
+                  <mat-card-content>
+                    <mat-form-field appearance="outline" class="w-100">
+                      <mat-label>Type</mat-label>
+                      <input matInput formControlName="type" />
+                    </mat-form-field>
+                  </mat-card-content>
+
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-md-6">
+                <mat-form-field appearance="outline" class="w-100">
+                  <mat-label>Start Date</mat-label>
+                  <input
+                    matInput
+                    formControlName="startDate"
+                    [matDatepicker]="startDatepicker"
+                  />
+                  <mat-datepicker-toggle
+                    matSuffix
+                    [for]="startDatepicker"
+                  ></mat-datepicker-toggle>
+                  <mat-datepicker #startDatepicker></mat-datepicker>
+                </mat-form-field>
+              </div>
+              <div class="col-md-6">
+                <mat-form-field appearance="outline" class="w-100">
+                  <mat-label>End Date</mat-label>
+                  <input
+                    matInput
+                    formControlName="endDate"
+                    [matDatepicker]="endDatepicker"
+                  />
+                  <mat-datepicker-toggle
+                    matSuffix
+                    [for]="endDatepicker"
+                  ></mat-datepicker-toggle>
+                  <mat-datepicker #endDatepicker></mat-datepicker>
+                </mat-form-field>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-md text-end">
+
+                <button mat-raised-button color="primary" type="submit">Submit</button>
+              </div>
+            </div>
+          </form>
+
+        </mat-expansion-panel>
+      </mat-accordion>
+    </div>
+  </div>
+</div>
+
+
+
